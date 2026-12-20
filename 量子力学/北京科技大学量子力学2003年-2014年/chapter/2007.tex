@@ -1,0 +1,69 @@
+% =====================================================================
+%  北京科技大学 2007 年招收硕士研究生入学考试量子力学试题
+%  原图：原始截图/qz2007_p1.png
+% =====================================================================
+\yearhead{2007}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{算符运算（30 分）}\quad 在坐标表象中位置算符：$\hat{x}=x$，动量算符：$\hat{p}_x=\dfrac{\hbar}{\ii}\dfrac{\partial}{\partial x}$.
+\begin{wen}
+  \item {[10 分]} 计算：$[\hat{x},\hat{p}_x]$；
+  \item {[10 分]} 利用 $[\hat{x},\hat{p}_x]$ 的结果，计算角动量算符对易关系：$[\hat{L}_x,\hat{L}_y]$，$[\hat{L}_y,\hat{L}_z]$，$[\hat{L}_z,\hat{L}_x]$；
+  \item {[10 分]} 利用 $[\hat{L}_x,\hat{L}_y]$，$[\hat{L}_y,\hat{L}_z]$，$[\hat{L}_z,\hat{L}_x]$ 的结果，计算 $[\hat{L}^2,\hat{L}_x]$（$\hat{L}^2=\hat{L}_x^2+\hat{L}_y^2+\hat{L}_z^2$）.
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{有限深势阱（30 分）}\quad 粒子在如图深度为 $V_0$，宽度为 $a$ 的有限深势阱中运动。（原卷此处提及「如图」，但扫描件未附示意图）
+\begin{wen}
+  \item {[20 分]} 求当阱口恰好有一个束缚态能级（即：$E\to V_0-0^+$）
+  \item {[10 分]} 不考虑归一化，定性地画出此时波函数的曲线.
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{一维线性谐振子（30 分）}
+
+$\hat{H}=\dfrac{\hat{p}^2}{2m}+\dfrac{m\omega^2\hat{x}^2}{2}$。使用占有数表象，哈密顿可写为：$\hat{H}=\hbar\omega\left(\hat{a}^\dagger\hat{a}+\frac{1}{2}\right)$。这里 $\hat{a}$ 是湮灭算符，$\hat{a}^\dagger$ 是产生算符：
+\[
+  \hat{a} = \sqrt{\frac{m\omega}{2\hbar}}\left(\hat{x} + \frac{\ii}{m\omega}\hat{p}\right), \quad
+  \hat{a}^\dagger = \sqrt{\frac{m\omega}{2\hbar}}\left(\hat{x} - \frac{\ii}{m\omega}\hat{p}\right)
+\]
+\begin{wen}
+  \item {[10 分]} 把位置算符 $\hat{x}$，动量算符 $\hat{p}$ 表示为产生算符 $\hat{a}^\dagger$，湮灭算符 $\hat{a}$ 的形式；
+  \item {[10 分]} 考虑一维线性谐振子的基态 $\ket{0}$，使用占有数表象求：$\expv{\hat{x}}$，$\expv{\hat{p}}$，$\expv{\hat{x}^2}$，$\expv{\hat{p}^2}$；
+  \item {[10 分]} 使用占有数表象分别对一维线性谐振子的基态和激发态，验证它们都满足海森堡不确定关系：$\expv{(\Delta\hat{x})^2}\expv{(\Delta\hat{p})^2}\ \dfrac{\hbar^2}{4}$（原卷此处漏印「$\ge$」号，应为 $\ge\dfrac{\hbar^2}{4}$）
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{角动量（30 分）}\quad 角动量为 $1$（$l=1$），$(\hat{L}^2,\hat{L}_z)$ 的共同本征函数是：
+\[
+  \begin{cases}
+    Y_{11} = -\sqrt{\dfrac{3}{8\pi}}\sin\theta e^{\ii\varphi} = -\sqrt{\dfrac{3}{8\pi}}\dfrac{x+\ii y}{r} \\[8pt]
+    Y_{10} = \sqrt{\dfrac{3}{4\pi}}\cos\theta = \sqrt{\dfrac{3}{4\pi}}\dfrac{z}{r} \\[8pt]
+    Y_{1-1} = \sqrt{\dfrac{3}{8\pi}}\sin\theta e^{-\ii\varphi} = \sqrt{\dfrac{3}{8\pi}}\dfrac{x-\ii y}{r}
+  \end{cases}
+\]
+\begin{wen}
+  \item {[15 分]} 求 $(\hat{L}^2,\hat{L}_x)$ 的共同本征函数，并把它们表示为 $Y_{11}, Y_{10}, Y_{1-1}$ 的线性叠加.
+  \item {[15 分]} 对于 $Y_{10}$，求力学量 $\hat{L}_x$ 的可能测量值及相应概率.
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{自旋—轨道耦合（30 分）}\quad 考虑在二维电子系统中存在自旋—轨道耦合：$H=H_0+H_{s-o}$。$H_0$ 是二维自由电子哈密顿量：$H_0=\dfrac{\hat{p}_x^2}{2m}+\dfrac{\hat{p}_y^2}{2m}$。假设电子的轨道运动被限制在 $x-y$ 平面内。$H_{s-o}$ 表示电子自旋运动与轨道运动的耦合：
+\[
+  H_{s-o} = \frac{\lambda}{\hbar}(\hat{p}_y\hat{\sigma}_x - \hat{p}_x\hat{\sigma}_y) \quad
+  \left(\text{泡利矩阵：}\ \sigma_x=\begin{pmatrix}0&1\\1&0\end{pmatrix},\ \sigma_y=\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix},\ \sigma_z=\begin{pmatrix}1&0\\0&-1\end{pmatrix},\ I=\begin{pmatrix}1&0\\0&1\end{pmatrix}\right)
+\]
+电子波函数可表示为自旋运动波函数与轨道运动波函数的直积形式：$\psi(k,s_z)=\psi(k)\chi(s_z)$ $\psi(k)=\dfrac{1}{\sqrt{A}}e^{\ii\vec{k}\vec{r}}=\dfrac{1}{\sqrt{A}}e^{\ii(k_x x+k_y y)}$（$A$ 为二维电子系统的面积），$\chi\left(s_z=\frac{\hbar}{2}\right)=\begin{pmatrix}1\\0\end{pmatrix}$，$\chi\left(s_z=-\frac{\hbar}{2}\right)=\begin{pmatrix}0\\1\end{pmatrix}$。
+\begin{wen}
+  \item {[10 分]} 对哈密顿 $\hat{H}_0$ 求解本征值问题，并说明对 $s_z=\pm\frac{\hbar}{2}$，能量是简并的.
+  \item {[20 分]} 对哈密顿 $\hat{H}=H_0+H_{s-o}$ 求解本征值问题，求出本征值及对应本征函数.
+\end{wen}
+\end{minipage}\vfill
+\end{timu}

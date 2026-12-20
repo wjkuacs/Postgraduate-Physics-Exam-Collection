@@ -1,0 +1,132 @@
+% =====================================================================
+%  北京科技大学 2005 年招收硕士研究生入学考试量子力学试题
+%  原图：原始截图/qz2005_p1.png, qz2005_p2.png
+% =====================================================================
+\yearhead{2005}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{[30 分]：有限深势井}
+
+质量为 $m$ 粒子在深度为 $V_0$，宽度为 $a$ 的有限深势井中运动：
+\[
+  V(x) = \begin{cases}
+    0, & x\in\left[-\dfrac{a}{2},\,\dfrac{a}{2}\right] \\[6pt]
+    V_0, & \text{others}
+  \end{cases}
+\]
+求井口恰好出现一个束缚态（$E\to V_0-\varepsilon$，$\varepsilon$ 是正的无穷小量）时，$V_0, a$ 应当满足的条件；
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{[30 分]：一维线性谐振子}
+
+一维线性谐振子哈密顿量为：$H=\dfrac{p^2}{2m}+\dfrac{m\omega^2 x^2}{2}$，动量算符：$p=\dfrac{\hbar}{\ii}\dfrac{\partial}{\partial x}$，满足基本对易关系：
+\[
+  [x, p] = \ii\hbar.
+\]
+引入线性变换：
+\[
+  \xi = x\sqrt{\frac{m\omega}{\hbar}},
+\]
+定义：
+\[
+  \begin{cases}
+    a = \dfrac{1}{\sqrt{2}}\left(\xi + \dfrac{\partial}{\partial \xi}\right) \\[6pt]
+    a^+ = \dfrac{1}{\sqrt{2}}\left(\xi - \dfrac{\partial}{\partial \xi}\right)
+  \end{cases}
+\]
+\begin{wen}
+  \item {[10 分]} 计算对易关系 $\left[\xi, \dfrac{\hbar}{\ii}\dfrac{\partial}{\partial \xi}\right]$
+  \item {[10 分]} 计算对易关系 $[a, a^+]$
+  \item {[10 分]} 将哈密顿量用 $a, a^+$ 表示.
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{[30 分]：中微子振荡的简化模型}
+
+考虑一个中微子振荡的简化模型，态矢 $\ket{1}$ 表示电子中微子，态矢 $\ket{2}$ 表示缪子（muon）中微子。如果哈密顿量含有非对角项，中微子将在电子中微子态 $\ket{1}$ 和缪子中微子态 $\ket{2}$ 间振荡。假设 $\ket{1}$、$\ket{2}$ 是两个线性无关的态矢，并将其记为：
+\[
+  \ket{1} = \begin{pmatrix} 1 \\ 0 \end{pmatrix}, \quad
+  \ket{2} = \begin{pmatrix} 0 \\ 1 \end{pmatrix}
+\]
+以 $\ket{1}$、$\ket{2}$ 为基矢张成的希尔伯特空间中任意归一化态矢可表示为：
+\[
+  \ket{\psi} = a\ket{1} + b\ket{2} = \begin{pmatrix} a \\ b \end{pmatrix}, \quad |a|^2 + |b|^2 = 1
+\]
+假设含有非对角项的哈密顿量为：
+\[
+  H = \begin{pmatrix} \varepsilon & g \\ g & \varepsilon \end{pmatrix}
+\]
+矩阵元 $\varepsilon$ 和 $g$ 都是实数。波函数随时间演化满足薛定谔方程：
+\[
+  \ii\hbar\frac{\dd}{\dd t}\ket{\psi} = H\ket{\psi}
+\]
+\begin{wen}
+  \item {[15 分]} 对本征值问题 $H\ket{\psi}=\lambda\ket{\psi}$，求本征值及对应本征矢；
+  \item {[15 分]} 假设 $t=0$ 时，全部是电子中微子，即：
+  \[
+    \ket{\psi(0)} = \ket{1}
+  \]
+  证明 $t=t$ 时，中微子波函数为：
+  \[
+    \ket{\psi(t)} = e^{-\frac{\ii\varepsilon t}{\hbar}}
+    \begin{pmatrix}
+      \cos\left(\dfrac{gt}{\hbar}\right) \\[6pt]
+      -\ii\sin\left(\dfrac{gt}{\hbar}\right)
+    \end{pmatrix}
+  \]
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{[30 分]：角动量算符}
+
+角动量算符 $(L^2, L_z)$ 的共同本征态是球谐函数 $\ket{l,m}=Y_{l,m}(\theta,\varphi)$，满足：
+\[
+  L^2\ket{l,m} = l(l+1)\hbar^2\ket{l,m}, \quad L_z\ket{l,m} = m\hbar\ket{l,m}
+\]
+定义：$L_+=L_x+\ii L_y$，$L_-=L_+^\dagger=(L_x+\ii L_y)^\dagger=L_x-\ii L_y$，
+\begin{wen}
+  \item {[10 分]} 证明：$[L^2, L_\pm]=0$，$[L_z, L_\pm]=\pm\hbar L_\pm$；
+  \item {[10 分]} 证明：
+  \[
+    L^2 L_\pm\ket{l,m} = l(l+1)\hbar^2 L_\pm\ket{l,m}, \quad
+    L_z L_\pm\ket{l,m} = (m\pm 1)\hbar L_\pm\ket{l,m}
+  \]
+  可见波函数 $L_\pm\ket{l,m}$ 仍然是 $L^2, L_z$ 的共同本征态，$L^2$ 的本征值不变，$L_z$ 的本征值增加或减少 $\hbar$，$L_+$ 可解释为升算符，使 $L_z$ 本征值增加 $\hbar$，$L_-$ 可解释为降算符，使 $L_z$ 本征值减少 $\hbar$.
+  \item {[10 分]} 计算 $\bra{l,m}L_+^\dagger L_+\ket{l,m}$.
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{[30 分]：$l=1$ 的角动量算符}
+
+对于 $l=1$，有 $m=0,\pm 1$：
+\[
+  Y_{1,1} = -\sqrt{\frac{3}{8\pi}}\sin\theta e^{\ii\varphi}, \quad
+  Y_{1,0} = \sqrt{\frac{3}{4\pi}}\cos\theta, \quad
+  Y_{1,-1} = \sqrt{\frac{3}{8\pi}}\sin\theta e^{-\ii\varphi}
+\]
+假设：$\psi_1=Y_{1,1}$，$\psi_0=Y_{1,0}$，$\psi_{-1}=Y_{1,-1}$。以 $\{\psi_1, \psi_0, \psi_{-1}\}$ 为基矢张成希尔伯特空间。算符 $L_z$ 的矩阵表示为：
+\[
+  \begin{pmatrix}
+    \hbar & 0 & 0 \\
+    0 & 0 & 0 \\
+    0 & 0 & -\hbar
+  \end{pmatrix}
+\]
+满足本征方程：$L_z\ket{l,m}=m\hbar\ket{l,m}$，称其为 $L_z$ 表象。已知在 $L_z$ 表象下：
+\[
+  L_x = \frac{\hbar}{\sqrt{2}}\begin{pmatrix} 0 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix}, \quad
+  L_y = \frac{\hbar}{\sqrt{2}}\begin{pmatrix} 0 & -\ii & 0 \\ \ii & 0 & -\ii \\ 0 & \ii & 0 \end{pmatrix}
+\]
+\begin{wen}
+  \item {[15 分]} 求在 $L_z$ 表象下 $L_x$ 的本征值问题，求出本征值及对应本征矢.
+  \item {[15 分]} 考虑斯特恩-盖拉赫实验，一束原子（总自旋角动量为 0，总轨道角动量为 1）通过 $z$ 方向不均匀磁场，在 $z$ 方向分裂为几束？现在选取中间的一束原子继续通过 $x$ 方向不均匀磁场，分裂为几束，每束原子的比例是多少？
+\end{wen}
+\end{minipage}\vfill
+\end{timu}

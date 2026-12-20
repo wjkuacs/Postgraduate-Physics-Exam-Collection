@@ -1,0 +1,76 @@
+% 温州大学 2025 年招收硕士研究生入学考试量子力学试题
+% 原图：原始截图/qz2025_p1.png, qz2025_p2.png
+
+\yearhead{2025}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）简述题：
+\begin{wen}[label=(\alph*)]
+  \item 简述波函数 $\psi(x,y,z,t)$ 的统计解释；
+  \item 简述量子态叠加原理。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）一维无限深势阱
+\[U(x) = \begin{cases}
+  \infty, & (x < 0 \text{ 或 } x > a) \\
+  0, & (0 \le x \le a)
+\end{cases}\]
+中运动的粒子的能量本征函数为
+\[\psi_n = \begin{cases}
+  \sqrt{\dfrac{2}{a}}\sin\dfrac{n\pi x}{a}, & (0 \le x \le a) \\
+  0, & (x < 0 \text{ 或 } x > a)
+\end{cases}\]
+相应的能量本征值为 $E_n = \dfrac{\pi^2\hbar^2 n^2}{2\mu a^2}\;(n=1,2,\cdots)$。若粒子初始状态的波函数为
+\[\psi(x) = A\cos\frac{\pi x}{a}\sin\frac{2\pi x}{a}\]
+求：
+\begin{wen}
+  \item 归一化常数 $A$；
+  \item 粒子能量的可能取值；
+  \item 粒子能量的平均值。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）已知角动量算符关系式
+\[\hat{l}^2 = \hat{l}_x^2 + \hat{l}_y^2 + \hat{l}_z^2\]
+以及角动量各分量间的对易关系
+\[[\hat{l}_\alpha,\hat{l}_\beta] = \varepsilon_{\alpha\beta\gamma}\ii\hbar\hat{l}_\gamma,\quad \alpha,\beta,\gamma \in \{x,y,z\}\]
+其中 Levi-Civita 符号 $\varepsilon_{\alpha\beta\gamma}$ 在下标为 $xyz$ 时等于 1，即 $\varepsilon_{xyz} = 1$，当任何两个相邻下标交换位置时改变正负号（例如：$\varepsilon_{zyx} = -\varepsilon_{xyz}$），有两个下标相同时为 0（例如：$\varepsilon_{xxz} = 0$）。请证明：$[\hat{l}^2,\hat{l}_\alpha] = 0,\;\alpha = x,y,z$。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）一维线性谐振子的哈密顿算符可表示为
+\[\hat{H} = \hbar\omega\left(\hat{a}^+\hat{a} + \frac{1}{2}\right)\]
+其本征方程为
+\[\hat{H}\ket{n} = \hbar\omega\left(\hat{a}^+\hat{a} + \frac{1}{2}\right)\ket{n} = \hbar\omega\left(n + \frac{1}{2}\right)\ket{n}\]
+其中产生算符 $\hat{a}^+$ 与消灭算符 $\hat{a}$ 满足以下关系式：
+\[[\hat{a},\hat{a}^+] = 1,\quad \hat{a}\ket{n} = \sqrt{n}\ket{n-1},\quad \hat{a}^+\ket{n} = \sqrt{n+1}\ket{n+1}\]
+且与坐标算符及动量算符之间满足如下关系：
+\[\hat{x} = \frac{1}{\sqrt{2}}\left(\hat{a} + \hat{a}^+\right),\quad \hat{p} = \frac{1}{\ii\sqrt{2}}\left(\hat{a} - \hat{a}^+\right)\]
+能量本征态之间满足正交归一性关系 $\braket{n}{n'} = \delta_{nn'}$。请计算以下算符矩阵元：
+\[\bra{n}\hat{H}\ket{n'};\quad \bra{n}\hat{x}\ket{n'};\quad \bra{n}\hat{x}^2\ket{n'}\]
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）若函数 $f(x)$ 存在任意阶导数，则对应的算符函数可有以下泰勒展开式：
+\[f(\hat{A}) = \sum_{n=0}^\infty \frac{f^{(n)}(0)}{n!}\hat{A}^n\]
+其中上标 $(n)$ 表示 $n$ 阶导数。已知
+\[\sigma_z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix},\quad \cos x = \sum_{n=0}^\infty \frac{(-1)^n}{(2n)!}x^{2n},\quad \sin x = \sum_{n=0}^\infty \frac{(-1)^n}{(2n+1)!}x^{2n+1},\; x \in (-\infty,\infty)\]
+请证明：
+\[e^{\ii\lambda\sigma_z} = \cos\lambda + \ii\sigma_z\sin\lambda\quad (\lambda\text{ 为常数})\]
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）角动量 $z$ 分量算符为
+\[\hat{l}_z = -\ii\hbar\frac{\partial}{\partial\varphi}\]
+求 $\hat{l}_z$ 的本征态和本征值（提示：体系的状态在绕 $z$ 轴旋转 $2\pi$ 后保持不变）。
+\end{minipage}\vfill
+
+\end{timu}

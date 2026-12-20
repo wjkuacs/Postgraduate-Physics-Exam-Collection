@@ -1,0 +1,73 @@
+% =====================================================================
+%  北京科技大学 2008 年招收硕士研究生入学考试量子力学试题
+%  原图：原始截图/qz2008_p1.png
+% =====================================================================
+\yearhead{2008}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{黑体辐射（30 分）}
+
+假设恒星可按绝对黑体处理，估算恒星表面温度为多少时，恒星发出的辐射可使其周围的氢电离.（维恩位移定律：$\lambda_{\max}T=2.9\times 10^{-3}\,\mathrm{m\cdot K}$，氢原子第一电离能：$13.6\,\mathrm{eV}$）
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{角动量（30 分）}
+
+对于 $L^2, L_z$ 的共同本征态 $\ket{l,m}$.
+\begin{wen}[label=(\roman*)]
+  \item 计算 $\expv{L_x}$；$\expv{L_y}$；$\expv{L_x^2}$；$\expv{L_y^2}$；
+  \item 验证不确定关系：
+  \[
+    \sqrt{\expv{(\Delta L_x)^2}\expv{(\Delta L_y)^2}} \ge \frac{1}{2}\left|\expv{[L_x, L_y]}\right|
+  \]
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{泡利矩阵（30 分）}\quad 单位向量 $\hat{n}$ 位于 $x\text{-}z$ 平面上与 $z$ 轴成 $\theta$ 角.
+\begin{wen}[label=(\roman*)]
+  \item 求：$\sigma_n=\vec{\sigma}\cdot\hat{n}$ 的本征值及本征函数（取 $\sigma_z$ 表象）；
+  \item 对自旋向上的态 $\chi_+(\sigma_z=1)$，求 $\sigma_n$ 的可能测量值及相应概率.
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{占有数表象（30 分）}
+
+假设 $a, b$ 是两种湮灭算符，都满足玻色型对易关系：
+\[
+  [a, a^\dagger] = 1, \quad [b, b^\dagger] = 1
+\]
+$a, b$ 之间无耦合，即：
+\[
+  [a, b] = [a, b^\dagger] = [b, a^\dagger] = 0.
+\]
+\begin{wen}
+  \item 定义：$S^+=\hbar a^\dagger b$，$S^-=\hbar b^\dagger a$，$S_z=\dfrac{\hbar}{2}(a^\dagger a - b^\dagger b)$. 求证：$[S_z, S^\pm]=\pm\hbar S^\pm$，$[S^+, S^-]=2\hbar S_z$.
+  \item 定义算符：$N=a^\dagger a + b^\dagger b$. 求证：
+  \[
+    S^2 = S_z^2 + \frac{1}{2}(S^+ S^- + S^- S^+) = \frac{\hbar^2}{2}N\left(\frac{N}{2} + 1\right)
+  \]
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{三自旋系统（30 分）}
+
+考虑三个自旋 $1/2$ 组成的系统，哈密顿为：$H=J(S_1\cdot S_2 + S_2\cdot S_3 + S_1\cdot S_3)$，$J>0$.
+\begin{wen}[label=(\roman*)]
+  \item 利用：$S_1\cdot S_2 + S_2\cdot S_3 + S_1\cdot S_3 = \dfrac{(S_1+S_2+S_3)^2 - S_1^2 - S_2^2 - S_3^2}{2}$，求三自旋系统的能级和简并度；
+  \item 假设三自旋系统中 1、2 两个自旋组成自旋单态，第 3 个自旋向上或向下；波函数可表示为：
+  \[
+    \ket{\psi_1} = \frac{1}{\sqrt{2}}(\ket{+}_1\ket{-}_2 - \ket{-}_1\ket{+}_2)\ket{+}_3,
+  \]
+  \[
+    \ket{\psi_2} = \frac{1}{\sqrt{2}}(\ket{+}_1\ket{-}_2 - \ket{-}_1\ket{+}_2)\ket{-}_3,
+  \]
+  定义总自旋：$S_{\mathrm{tot}}=S_1+S_2+S_3$，求：$\bra{\psi_1}S_{\mathrm{tot}}^2\ket{\psi_1}$；$\bra{\psi_2}S_{\mathrm{tot}}^2\ket{\psi_2}$；$\bra{\psi_1}H\ket{\psi_1}$；$\bra{\psi_2}H\ket{\psi_2}$.
+\end{wen}
+\end{minipage}\vfill
+\end{timu}

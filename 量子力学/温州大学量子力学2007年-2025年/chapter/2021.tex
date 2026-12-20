@@ -1,0 +1,79 @@
+% 温州大学 2021 年招收硕士研究生入学考试量子力学试题
+% 原图：原始截图/qz2021_p1.png, qz2021_p2.png
+
+\yearhead{2021}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+填空题（每题 5 分，共 20 分）
+\begin{wen}[label=(\alph*)]
+  \item 粒子的波函数为 $\psi(x,y,z)$，则 $\dd x\int_{-\infty}^{\infty}\dd y\int_{-\infty}^{\infty}\dd z|\psi(x,y,z)|^2$ 表示\underline{\hspace{2.5cm}}。
+  \item 在量子力学中描述力学量的算符一般都为厄米算符，厄米算符平均值是\underline{\hspace{2cm}}（选实数或虚数），本征值是\underline{\hspace{2cm}}（选实数或虚数）。
+  \item 在不考虑电子自旋的情况下，描述氢原子的波函数为 $\psi_{nlm}(r,\theta,\varphi)$，其中 $m$ 表示\underline{\hspace{2cm}}，其取值范围为\underline{\hspace{2cm}}。
+  \item 由费米子所组成的全同粒子体系的波函数是\underline{\hspace{2cm}}（选对称或反对称）的，他们\underline{\hspace{2cm}}（选遵守或不遵守）费米统计。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+简答题（每题 10 分，共 30 分）
+\begin{wen}[label=(\alph*)]
+  \item 试述“轨道”和“电子云”的概念。
+  \item 简述波函数的统计解释。
+  \item 叙述量子力学的态叠加原理。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+证明题（每题 10 分，共 20 分）
+\begin{wen}[label=(\alph*)]
+  \item 已知厄米算符 $\hat{F}$ 满足本征方程
+  \[\hat{F}\phi_n(x) = \lambda_n\phi_n(x)\]
+  且 $\hat{F}$ 在归一化波函数 $\psi(x)$ 中的平均值为
+  \[\overline{F} = \int \psi^*(x)\hat{F}\psi(x)\dd x\]
+  证明
+  \[\overline{F} = \int \psi^*(x)\hat{F}\psi(x)\dd x = \sum_n \lambda_n|c_n|^2\]
+  其中展开系数
+  \[c_n = \int \phi_n^*(x)\psi(x)\dd x\]
+  \item 在 $\hat{\sigma}_z$ 表象中 $\hat{\sigma}_x = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \hat{\sigma}_y = \begin{pmatrix} 0 & -\ii \\ \ii & 0 \end{pmatrix}$，证明 $\hat{\sigma}_x\hat{\sigma}_y\hat{\sigma}_z = \ii$。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+计算题（本题 20 分）粒子在一维势场
+\[U(x) = \begin{cases}
+  0, & 0 \le x \le 2a \\
+  +\infty, & x > 2a, x < 0
+\end{cases}\]
+中运动，试从薛定谔方程出发求出粒子的定态能级和归一化波函数。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+计算题（本题 20 分）在坐标表象中，一维线性谐振子的基态波函数为
+\[\psi(x) = \sqrt{\frac{\alpha}{\pi^{\frac{1}{2}}}}e^{-\frac{1}{2}\alpha^2 x^2}\]
+动量算符的本征态为
+\[\psi_p(x) = \frac{1}{\sqrt{2\pi\hbar}}e^{\frac{\ii px}{\hbar}}\]
+求该谐振子的基态在动量表象中的波函数。（提示：$\int_{-\infty}^{\infty}e^{-x^2}\dd x = \sqrt{\pi}$）
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+计算题（本题 20 分）在 $\hat{\sigma}_z$ 表象中 $\hat{\sigma}_x = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$，
+\begin{wen}[label=(\alph*)]
+  \item 求出 $\hat{\sigma}_x$ 的本征值和本征态；
+  \item 求在态 $\begin{pmatrix} \cos\alpha \\ \sin\alpha \end{pmatrix}$ 中测得 $\sigma_x = -1$ 的几率。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+计算题（本题 20 分）一量子体系没有受微扰作用时有三个非简并能级 $E_1^{(0)}\;E_2^{(0)}\;E_3^{(0)}$，假设微扰矩阵为：
+\[H' = \begin{pmatrix} b & 0 & a \\ 0 & b & 0 \\ a & 0 & b \end{pmatrix}\]
+试用微扰论计算体系的能级至二级修正。已知修正到二级的能级公式为：
+\[E_n = E_n^{(0)} + H'_{nn} + \sum_{m\ne n}\frac{|H'_{mn}|^2}{E_n^{(0)} - E_m^{(0)}},\quad n = 1,2,3\]
+\end{minipage}\vfill
+
+\end{timu}

@@ -1,0 +1,74 @@
+% 温州大学 2015 年招收硕士研究生入学考试量子力学试题
+% 原图：原始截图/qz2015_p1.png, qz2015_p2.png
+
+\yearhead{2015}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+填空题（每题 5 分，共 20 分）
+\begin{wen}[label=(\alph*)]
+  \item 如果某一粒子处于 $\psi(x,t)$ 所描述的量子态，根据波函数的统计解释，$|\psi(x,t)|^2$ 的物理意义为\underline{\hspace{2.5cm}}。
+  \item 量子力学中表示力学量的算符都为\underline{\hspace{2cm}}算符，其特点是本征值都为\underline{\hspace{2cm}}（选实数或复数）。
+  \item 不考虑自旋情况下描述氢原子的波函数为 $\Psi_{nlm}(r,\theta,\varphi)$，其中三个量子数 $n,l,m$ 的物理含义分别为：\underline{\hspace{1.8cm}}、\underline{\hspace{1.8cm}}、\underline{\hspace{1.8cm}}。
+  \item 费米子所组成的全同粒子体系的波函数是\underline{\hspace{2cm}}（选对称或反对称）的，同时对费米子还应满足泡利原理，其内容为\underline{\hspace{2.5cm}}。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+简答题（每题 10 分，共 30 分）
+\begin{wen}[label=(\alph*)]
+  \item 什么是微观粒子的波粒二象性？如何理解波粒二象性（可举例说明）？
+  \item 简述态叠加原理。
+  \item 请给出算符 $\hat{F}$ 的本征值方程，并说明力学量用算符表示的含义。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+证明题（每题 10 分，共 20 分）
+\begin{wen}[label=(\alph*)]
+  \item 归一化函数的推导：
+  \[\psi_n(x) = \begin{cases}
+    A\sin\dfrac{n\pi}{a}(x+a), & \text{当 } x \ge |a| \\
+    0, & \text{当 } x < |a|
+  \end{cases}\]
+  （注：原卷如此，疑为 $|x|\le a$ 与 $|x|>a$ 之笔误）求归一化波函数。
+  \item 从动量和坐标的对易关系出发，证明：$[\phi(\hat{x}),\hat{p}_x] = \ii\hbar\dfrac{\partial\phi}{\partial x}$。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+计算题（本题 20 分）有一个质量为 $m$ 的粒子在一维无限深势阱
+\[V(x) = \begin{cases}
+  \infty, & x < 0 \\
+  0, & 0 \le x \le a \\
+  \infty, & x > a
+\end{cases}\]
+中运动，基于薛定谔方程和边界条件求粒子的能级和对应的波函数。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+计算题（本题 20 分）设 $t=0$ 时刻，一微观粒子的状态为 $\psi = A\left[\sin^2 kx + \dfrac{1}{2}\cos kx\right]$，
+\begin{wen}[label=(\alph*)]
+  \item 将波函数用动量的本征态展开，分析粒子动量的可能值及其相应的几率；
+  \item 计算粒子动量的期望值和动能的期望值。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+计算题（本题 20 分）设已知在 $\hat{L}^2$ 和 $\hat{L}_z$ 的共同表象中，算符 $\hat{L}_x$ 的矩阵为 $\hat{L}_x = \dfrac{\sqrt{2}}{2}\hbar\begin{pmatrix} 0 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix}$，求它们的本征值和归一化的本征函数，并求 $\hat{L}_x$ 的对角化矩阵。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+计算题（本题 20 分）设体系的哈密顿量可写为 $\hat{H} = \hat{H}_0 + \hat{H}'$，其中 $\hat{H}'$ 为微扰，$\hat{H}_0$ 的本征能量为 $E_n^{(0)}, n = 1,2,3,\dots$。现已知该体系未受微扰作用时只有两个能级：$E_0^{(1)}$ 和 $E_0^{(2)}$（注：原卷如此，疑为 $E_1^{(0)}$ 和 $E_2^{(0)}$ 之笔误），在能量表象中微扰矩阵元为 $H'_{11} = H'_{22} = b, H'_{12} = H'_{21} = a$；$a,b$ 都是实数。写出体系哈密顿量 $\hat{H}$ 在能量表象中的矩阵表示，并用微扰法求能量至二级修正值。
+
+提示：若体系的能量是非简并的，则基于定态非简并微扰论，该定态的能量精确到二级近似的表达式为
+\[E_n = E_n^{(0)} + E_n^{(1)} + E_n^{(2)} = E_n^{(0)} + H'_{nn} + \sum_{m\ne n} \frac{|H'_{mn}|^2}{E_n^{(0)} - E_m^{(0)}}\]
+\end{minipage}\vfill
+
+\end{timu}
