@@ -1,0 +1,98 @@
+% 来源：分类后原件/北京化工大学/量子力学/北京化工大学量子力学.pdf（第 1--2 页）
+% 原始截图：原始截图/qz2005_p1.png, qz2005_p2.png
+
+\yearhead{2005}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{概念解释}（本部分共计 30 分，每个概念 6 分）
+\begin{wen}[label=\arabic*.]
+  \item 波函数
+  \item 简并
+  \item 算符
+  \item 力学量完全集
+  \item 电子的自旋
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{简述题}（本部分共两小题，共计 20 分，每小题 10 分）
+\begin{wen}[label=\arabic*.]
+  \item 简单论述两个算符对易的物理意义.
+  \item 简述态叠加原理的内容，并且简单论述此原理对于构造描述微观粒子的动力学方程的限制.
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{证明题}（本部分共三小题，共计 40 分）
+\begin{wen}[label=\arabic*.]
+  \item 证明（15 分）：对于单粒子，在全空间找到它的几率总和不随时间改变，即
+  \[
+    \frac{\dd}{\dd t}\int_{-\infty}^{+\infty}\psi^*(\vec{r},t)\psi(\vec{r},t)\,\dd^3 r = 0
+  \]
+  （原卷写作单重积分号 $\int_{-\infty}^{+\infty}$ 配 $\dd^3 r$）
+  \item 证明（15 分）：厄密算符的本征值为实数，并且属于不同本征值的本征函数彼此正交.
+  \item 证明（10 分）：处于一定状态 $\psi(\vec{r},t)$ 下的体系，力学量 $F$（假设其不显含时间）的平均值 $\overline{F}=(\psi(\vec{r},t),\hat{F}\psi(\vec{r},t))$ 随时间的演化规律为
+  \[
+    \frac{\dd}{\dd t}\overline{F}=\frac{1}{\ii\hbar}\bigl(\psi(\vec{r},t),[\hat{F},\hat{H}]\psi(\vec{r},t)\bigr)
+  \]
+  其中 $\hat{H}$ 为系统的哈密顿算符.
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{计算题}（本部分共三小题，共计 60 分，每小题 20 分）
+\begin{wen}[label=\arabic*.]
+  \item 一粒子在二维无限深的方势阱
+  \[
+    V(x,y)=\begin{cases}
+      0, & x\in[0,a],\; y\in[0,b],\\
+      \infty, & x\notin[0,a],\; y\notin[0,b].
+    \end{cases}
+  \]
+  （原卷第二行写作“$x\notin[0,a],\; y\notin[0,b]$”，严格应为“或”）中运动，计算其能量的本征值和本征函数.
+  \item 设在一维无限深势阱
+  \[
+    V(x)=\begin{cases}
+      0, & x\in[0,a],\\
+      \infty, & x\notin[0,a].
+    \end{cases}
+  \]
+  中运动，求其能量的本征值和本征函数. 若粒子的运动状态用
+  \[
+    \psi(x)=\frac{4}{\sqrt{a}}\sin\frac{\pi x}{a}\cos^2\frac{\pi x}{a}
+  \]
+  描述，求粒子能量的可能测量值及其相应的几率.
+  \item 已知一维线性谐振子的哈密顿量为
+  \[
+    \hat{H}=\frac{\hat{p}^2}{2m}+\frac{1}{2}m\omega^2\hat{x}^2
+  \]
+  其能级为
+  \[
+    E_n=\hbar\omega\left(n+\frac{1}{2}\right),\quad n=0,1,\ldots
+  \]
+  对应的本征函数为：
+  \[
+    \varphi_n=N_n\exp\left(-\frac{\xi^2}{2}\right)H_n(\xi)
+  \]
+  其中
+  \[
+    N_n=\left(\frac{\alpha}{\pi^{\frac{1}{2}}2^n n!}\right)^{\frac{1}{2}},\quad \alpha=\sqrt{\frac{m\omega}{\hbar}},\quad \xi=\alpha x
+  \]
+  现在假设此谐振子带电荷 $e$，并且将此谐振子放入弱电场 $E$ 中，电场沿 $x$ 轴正向. 此时的哈密顿量为
+  \[
+    \hat{H}=\frac{\hat{p}^2}{2m}+\frac{1}{2}m\omega^2\hat{x}^2-eE\hat{x}
+  \]
+  \begin{wen}[label=(\alph*)]
+    \item 请用微扰法（$E$ 较小）求体系的定态能量和波函数（能级精确到二级，波函数到一级）.
+    \item 求此问题的精确解.
+  \end{wen}
+  厄密函数的性质：
+  \[
+    \xi H_n(\xi)=\frac{1}{2}H_{n+1}(\xi)+nH_{n-1}(\xi)
+  \]
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}
