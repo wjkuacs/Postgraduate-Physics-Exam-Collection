@@ -1,0 +1,82 @@
+% 北京理工大学 2015 年量子力学真题
+% 来源：原始截图/qz2015_p1.png、qz2015_p2.png（共 2 页，6 大题）
+\yearhead{2015}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）Compton 散射实验中，入射的高能入射线与金属材料中的自由粒子（可视为静止）发生散射。由于散射细节不同，出射光线与电子散射运动方向不同而导致不同的能量交换情况。假设在某次 Compton 散射实验中，入射光线给电子的最大能量值为 $E_k$，电子的静止质量为 $m_0$。求入射光的频率。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+对于在一维无限深势阱 $V(x)$ 中运动的粒子，已知
+\[
+  V(x) = \begin{cases}
+    0, & 0 < x < a; \\
+    \infty, & \text{otherwise.}
+  \end{cases}
+\]
+\begin{wen}[label=\arabic*.]
+  \item （10 分）求系统的能量本征值和能量本征态（写出求解过程）；
+  \item （10 分）若系统处于基态，现将势阱宽突然加倍变为
+  \[
+    V(x) = \begin{cases}
+      0, & 0 < x < 2a; \\
+      \infty, & \text{otherwise.}
+    \end{cases}
+  \]
+  求之后瞬间系统处于各本征态的几率；
+  \item （10 分）求势阱加倍的瞬间系统能量的平均值及能量的不确定度。
+
+  提示：$\sin\alpha\sin\beta = [\cos(\alpha + \beta) - \cos(\alpha - \beta)]/2$（原卷如此，标准三角恒等式为 $[\cos(\alpha - \beta) - \cos(\alpha + \beta)]/2$）。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）某质量为 $m$ 的粒子处于一维线性势 $V(x)$ 中，$V(x) = -fx$，在 Heisenberg Picture 下写出坐标算符 $\hat{x}(t)$ 和动量算符 $\hat{p}_x(t)$ 随时间 $t$ 的演化方程并求解 Heisenberg 方程。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）已知谐振子的 Hamilton 量为 $H = \hat{p}_x^2/(2m) + m\omega^2 x^2/2$，其中 $\hat{p}_x$ 是谐振子的动量算符，$m$ 是谐振子的质量，$\omega$ 是谐振子的角频率，$x$ 为谐振子的坐标。定义以下算符：
+\[
+  \hat{a} = \frac{1}{\sqrt{2m\hbar\omega}}(m\omega x + \ii\hat{p}_x), \qquad
+  \hat{a}^+ = \frac{1}{\sqrt{2m\hbar\omega}}(m\omega x - \ii\hat{p}_x)
+\]
+\begin{wen}[label=\arabic*.]
+  \item （5 分）证明 $[\hat{a}, \hat{a}^+] = 1$；
+  \item （10 分）请用 $\hat{a}$ 和 $\hat{a}^+$ 表示谐振子的 Hamilton 量；
+  \item （10 分）定义算符 $\hat{N} = \hat{a}^+\hat{a}$，记其本征方程为 $\hat{N}\ket{n} = n\ket{n}$，其中 $\ket{n}$ 代表相应于本征值 $n$ 的归一化的本征态。请证明 $n$ 必为非负整数；
+  \item （5 分）请利用 (3) 的结论求谐振子的能量本征值。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）考虑两个电子的自旋角动量 $\hat{\boldsymbol{S}}_1$ 和 $\hat{\boldsymbol{S}}_2$ 的耦合，其总自旋角动量为 $\hat{\boldsymbol{S}} = \hat{\boldsymbol{S}}_1 + \hat{\boldsymbol{S}}_2$。回答下列问题：
+\begin{wen}[label=\arabic*.]
+  \item （10 分）写出 $\hat{\boldsymbol{S}}$ 各分量之间的对易关系；证明 $[\hat{S}^2, \hat{S}_z] = 0$ 并求解 $\hat{S}^2$ 和 $\hat{S}_z$ 的共同本征态 $\chi_{s,m_s}$ 以及相应的本征值；
+  \item （10 分）定义以下算符 $\hat{P}_{12} = (1 + \hat{\boldsymbol{\sigma}}_1 \cdot \hat{\boldsymbol{\sigma}}_2)/2$，其中 $\hat{\boldsymbol{\sigma}}_1$ 和 $\hat{\boldsymbol{\sigma}}_2$ 分别为第一、二个电子的自旋角动量的 Pauli 矩阵。通过该算符对二自旋耦合的直积空间中的四个基矢的作用效果来验证 $\hat{P}_{12}$ 为自旋交换算符。
+  \item （10 分）证明 $\hat{P}_{12}\chi_{1m_s} = \chi_{1m_s}$ 和 $\hat{P}_{12}\chi_{00} = -\chi_{00}$，其中 $\chi_{1m_s}$ 为自旋三重态，$\chi_{00}$ 为自旋单态。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）质量为 $m$ 的粒子处于宽为 $a$ 的一维无限深方势阱 $V(x)$ 中。现对其施加微扰 $V'(x)$，试计算体系基态能级的一级微扰修正，其中
+\[
+  V(x) = \begin{cases}
+    +\infty, & 0 < x < a/2; \\
+    0, & \text{otherwise;}
+  \end{cases}
+  \qquad
+  V'(x) = \begin{cases}
+    2c\dfrac{x}{a}, & 0 < x < a/2; \\[1ex]
+    2c\left(1 - \dfrac{x}{a}\right), & a/2 < x < a.
+  \end{cases}
+\]
+（注：$V(x)$ 原卷如此，疑为 $0 < x < a$ 时 $V(x) = 0$，其余区域为 $+\infty$。）
+\end{minipage}\vfill
+
+\end{timu}

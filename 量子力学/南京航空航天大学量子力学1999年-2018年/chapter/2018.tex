@@ -1,0 +1,74 @@
+% =====================================================================
+%  南京航空航天大学 2018 年招收硕士研究生入学考试量子力学试题
+%  原图：原始截图/qz2018_p1.png
+% =====================================================================
+\yearhead{2018}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+简答题（30 分，每题 10 分）
+\begin{wen}[label=\arabic*.]
+\item 若两个算符有一个共同本征态，这两个算符是否彼此对易？若两个算符彼此不对易，是否会有共同本征态？举例说明。
+\item $c_1$、$c_2$ 是彼此不相等的两个复数，波函数 $\psi$ 与 $c_1\psi$ 是否描述同一状态？波函数 $\psi_1 + \psi_2$ 与 $c_1\psi_1 + c_2\psi_2$ 是否描述同一状态？举例说明。
+\item 一中性原子束通过 Stern-Gerlach 装置后，变为五束等间距原子束，解释该现象。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+已知 $\hat{a}_1^+$、$\hat{a}_1$、$\hat{a}_2^+$、$\hat{a}_2$ 分别为两谐振子的升降算符，满足 $[\hat{a}_1, \hat{a}_2] = [\hat{a}_1^+, \hat{a}_2] = 0$，由此构造
+\[
+\hat{J}_x \equiv \frac{1}{2}(\hat{a}_1^+\hat{a}_2 + \hat{a}_2^+\hat{a}_1),\quad
+\hat{J}_y \equiv \frac{1}{2}(\hat{a}_1^+\hat{a}_2 - \hat{a}_2^+\hat{a}_1),\quad
+\hat{J}_z \equiv \frac{1}{2}(\hat{a}_2^+\hat{a}_2 - \hat{a}_1^+\hat{a}_1)
+\]
+（注：原卷 $\hat{J}_y$ 缺因子 $-\ii$，疑为 $\hat{J}_y \equiv \frac{1}{2\ii}(\hat{a}_1^+\hat{a}_2 - \hat{a}_2^+\hat{a}_1)$；且 $\hat{J}_z$ 通常定义为 $\frac{1}{2}(\hat{a}_1^+\hat{a}_1 - \hat{a}_2^+\hat{a}_2)$。）求：
+\begin{wen}[label=\arabic*.]
+\item 求 $\hat{J}_x$、$\hat{J}_y$、$\hat{J}_z$ 两两之间的对易关系。（20 分）
+\item 用 $\hat{a}_1^+$、$\hat{a}_1$、$\hat{a}_2^+$、$\hat{a}_2$ 表示 $\hat{J}^2 = \hat{J}_x^2 + \hat{J}_y^2 + \hat{J}_z^2$（10 分）
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+中微子的两种能量本征态为 $\psi_1$ 和 $\psi_2$，对应能量本征值分别为
+\[
+E_i = \frac{p^2 c^2 + m_i^2 c^4}{pc}
+\]
+（原卷如此，疑为 $E_i = \sqrt{p^2 c^2 + m_i^2 c^4}$）（$i = 1, 2$），电子中微子本征态为 $\psi_e = \cos\theta\,\psi_1 + \sin\theta\,\psi_2$，$\mu$ 子中微子本征态为 $\psi_\mu = -\sin\theta\,\psi_1 + \cos\theta\,\psi_2$，其中 $\theta$ 是混合角。某体系在 $t = 0$ 时处于电子中微子态 $\psi_e$。求：
+\begin{wen}[label=\arabic*.]
+\item $t$ 时刻中微子所处的状态；（15 分）
+\item $t$ 时刻体系仍处于电子中微子态的概率。（15 分）
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+计算氢原子分别处于 $\psi_1$、$\psi_2$、$\psi_3$ 态下的电矩平均值，其中
+\[
+\psi_1 = e^{-r/2}(r - 2),\quad \psi_2 = e^{-r/2}\cos\theta,\quad \psi_3 = \psi_1 + \psi_2
+\]
+这里采用原子单位制，电矩算符 $\hat{\vec{D}} \equiv -e\vec{r}$，$e$ 为电子电量绝对值。（30 分）可能用到伽玛函数
+\[
+\Gamma(n) = \int_0^\infty x^{n-1} e^{-x}\,\dd x = (n-1)!
+\]
+（原卷积分式漏写 $\dd x$。）注意波函数归一化，以及 $\psi_1$、$\psi_2$、$\psi_3$ 与 $\psi_{nlm}$ 关系。
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一维无限深势阱
+\[
+V = \begin{cases}
+0, & 0 < x < a \\
+\infty, & x > a \text{ 或 } x < 0
+\end{cases}
+\]
+中的粒子受到微扰
+\[
+H'(x) = \begin{cases}
+2\lambda x / a, & 0 \le x \le a/2 \\
+2\lambda (1 - x/a), & a/2 \le x \le a
+\end{cases}
+\]
+作用，试求基态能级的一级修正。（30 分）
+\end{minipage}\vfill
+\end{timu}
