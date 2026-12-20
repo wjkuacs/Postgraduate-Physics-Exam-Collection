@@ -1,0 +1,108 @@
+% =====================================================================
+%  北京航空航天大学  量子力学  历年真题重制版（2001--2014）
+% =====================================================================
+\documentclass[11pt,a4paper]{ctexart}
+
+\usepackage[margin=2.25cm,top=2.4cm,bottom=2.2cm]{geometry}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,patterns,decorations.pathmorphing,
+  decorations.markings,angles,quotes,positioning}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,urlcolor=blue]{hyperref}
+
+\tikzset{
+  fig/.style={line width=0.55pt,>=Stealth,font=\small},
+  dim/.style={<->,>=Stealth,line width=0.4pt},
+  ax/.style={->,>=Stealth,line width=0.55pt},
+  dashl/.style={dashed,line width=0.4pt},
+  thinl/.style={line width=0.4pt},
+  ground/.style={line width=1pt},
+  wall/.style={pattern=north east lines,pattern color=black!50,line width=0.4pt},
+  ball/.style={circle,draw,line width=0.55pt,inner sep=0pt},
+  lbl/.style={font=\small,inner sep=1pt},
+  smlbl/.style={font=\footnotesize,inner sep=0.5pt},
+}
+\newenvironment{figbox}[1][]
+  {\par\addvspace{0.5ex}\begin{center}\begin{tikzpicture}[fig,#1]}
+  {\end{tikzpicture}\end{center}\par\addvspace{0.2ex}}
+
+\renewcommand{\cfttoctitlefont}{\hfill\Large\bfseries}
+\renewcommand{\cftaftertoctitle}{\hfill}
+\renewcommand{\contentsname}{目\quad 录}
+\setlength{\cftbeforesecskip}{2pt}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small 北京航空航天大学\quad 量子力学}
+\fancyhead[R]{\small 历年真题（2001--2014）}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.4ex}
+\linespread{1.35}
+
+\newcommand{\ket}[1]{\left| #1 \right\rangle}
+\newcommand{\bra}[1]{\left\langle #1 \right|}
+\newcommand{\braket}[2]{\left\langle #1 \middle| #2 \right\rangle}
+\newcommand{\ketbra}[2]{\left| #1 \right\rangle\!\left\langle #2 \right|}
+\newcommand{\expv}[1]{\left\langle #1 \right\rangle}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\ii}{\mathrm{i}}
+
+\ctexset{section/format=\Large\bfseries\raggedright}
+\newcommand{\yearhead}[1]{%
+  \clearpage
+  \phantomsection
+  \addcontentsline{toc}{section}{#1\ 年}%
+  \section*{#1 年}%
+  \vspace{-1.2ex}%
+  {\color{blue!45!black}\hrule height 0.8pt}%
+  \vspace{0.6ex}%
+}
+
+\newlist{timu}{enumerate}{1}
+\setlist[timu]{label=\textbf{\arabic*．},leftmargin=2.6em,itemsep=0.7ex,
+  topsep=0.35ex,parsep=0pt,labelsep=0.6em}
+\newlist{wen}{enumerate}{2}
+\setlist[wen,1]{label=(\arabic*),leftmargin=2.2em,itemsep=0.5ex,topsep=0.45ex,parsep=0pt}
+\setlist[wen,2]{label=(\alph*),leftmargin=2.0em,itemsep=0.35ex,topsep=0.3ex,parsep=0pt}
+
+\setlength{\emergencystretch}{2.5em}
+\tolerance=2000
+\hbadness=10000
+
+\title{\vspace{-1.6cm}
+  {\Huge\bfseries 北京航空航天大学\quad 量子力学}\\[3mm]
+  {\LARGE 历年真题重制版（2001--2014）}\\[2mm]
+  {\large 收录 2001--2014（共 10 年（缺 2009--2012 年））}}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+\clearpage
+\input{说明.tex}
+\clearpage
+\tableofcontents
+
+\input{chapter/2001.tex}
+\input{chapter/2002.tex}
+\input{chapter/2003.tex}
+\input{chapter/2004.tex}
+\input{chapter/2005.tex}
+\input{chapter/2006.tex}
+\input{chapter/2007.tex}
+\input{chapter/2008.tex}
+\input{chapter/2013.tex}
+\input{chapter/2014.tex}
+\end{document}
