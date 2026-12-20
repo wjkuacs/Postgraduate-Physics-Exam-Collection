@@ -1,0 +1,84 @@
+% =====================================================================
+%  浙江工业大学 2019 年量子力学真题
+%  来源：原始截图/qz2019_p1.png
+% =====================================================================
+\yearhead{2019}
+\begin{timu}
+  \item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+    （25 分）
+    \begin{wen}
+      \item 设一个质量为 $m$ 的粒子，沿 $x$ 轴运动，势能为 $V(x)$.
+      \begin{wen}[label=\alph*.]
+        \item 写出体系的哈密顿算符 $\hat{H}$ 和定态薛定谔方程.
+        \item 计算 $[\hat{H}, x]$.
+        \item 对于定态，求动量的平均值 $\expv{p}$（仅考虑平方可积的态）.
+      \end{wen}
+      \item 考虑下面算符
+      \[
+        \hat{A}\psi(x) = x^3\psi(x), \quad \hat{B}\psi(x) = x\frac{\dd\psi(x)}{\dd x}
+      \]
+      其中 $\psi(x)$ 是任意波函数，求对易式 $[\hat{A}, \hat{B}]$.
+    \end{wen}
+  \end{minipage}\vfill
+
+  \item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+    （25 分）设粒子在下面势阱中运动，
+    \[
+      V(x) = \begin{cases}
+        V_0(\text{常数}), & 0 \le x \le a \\
+        \infty,           & \text{其余区域}
+      \end{cases}
+    \]
+    \begin{wen}
+      \item 求粒子的能量本征值和归一化本征函数.
+      \item 设 $t=0$ 时其波函数是
+      \[
+        \psi(x, t=0) = \sqrt{\frac{4}{5}}\psi_1 + \sqrt{\frac{1}{5}}\psi_2
+      \]
+      其中 $\psi_1, \psi_2$ 分别是基态和第一激发态的波函数. 求 $t$ 时刻的波函数 $\psi(x,t)$.
+    \end{wen}
+  \end{minipage}\vfill
+  \newpage
+
+  \item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+    （25 分）
+    \begin{wen}
+      \item 写出轨道角动量算符各分量（$\hat{L}_x, \hat{L}_y, \hat{L}_z$）的对易式.
+      \item 设粒子处于 $Y_{lm}(\theta,\varphi)$ 状态下，求 $L_x, L_y, L_x^2, L_y^2$ 各量的平均值.
+    \end{wen}
+  \end{minipage}\vfill
+
+  \item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+    （25 分）考虑一个二维物理系统，其态空间的正交归一基为 $\ket{\psi_1}$ 和 $\ket{\psi_2}$. 算符 $\hat{Q}$ 在以 $\ket{\psi_1}, \ket{\psi_2}$ 为基矢的表象中表示为
+    \[
+      \hat{Q} = \begin{pmatrix} 1 & \varepsilon \\ \varepsilon & 1 \end{pmatrix}
+    \]
+    \begin{wen}
+      \item 求 $\hat{Q}$ 的本征值.
+      \item 现定义新的基矢：
+      \[
+        \ket{\phi_1} = \frac{1}{\sqrt{2}}(\ket{\psi_1} + \ket{\psi_2}), \quad
+        \ket{\phi_2} = \frac{1}{\sqrt{2}}(\ket{\psi_1} - \ket{\psi_2})
+      \]
+      计算 $\hat{Q}$ 在以 $\ket{\phi_1}, \ket{\phi_2}$ 为基矢表象中的矩阵，并评论 $\hat{Q}$ 和 $\ket{\phi_i}$ 的关系.
+    \end{wen}
+  \end{minipage}\vfill
+  \newpage
+
+  \item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+    （25 分）考虑被严格限制在范围 $0 \le x \le a$（即无限深势阱，阱内势能为零）的两个全同玻色子体系.
+    \begin{wen}
+      \item 如果两个粒子无相互作用，求基态和第一激发态的波函数和对应的能量.
+      \item 如果两粒子通过势 $V(x_1 - x_2) = aV_0\delta(x_1 - x_2)$（$V_0$ 是常数）有微弱的相互作用，利用微扰论计算能量的一级修正值.
+    \end{wen}
+  \end{minipage}\vfill
+
+  \item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+    （25 分）
+    \begin{wen}
+      \item 证明：厄米算符的本征值必为实数.
+      \item 证明：厄米算符的属于不同本征值的本征函数彼此正交.
+      \item 证明：在一维的情况下，$\frac{\dd\expv{p}}{\dd t} = \expv{-\frac{\partial V}{\partial x}}$，其中 $\expv{p}$ 是动量的平均值，$V$ 是势能.
+    \end{wen}
+  \end{minipage}\vfill
+\end{timu}

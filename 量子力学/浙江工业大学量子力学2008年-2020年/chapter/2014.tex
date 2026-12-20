@@ -1,0 +1,80 @@
+% =====================================================================
+%  浙江工业大学 2014 年量子力学真题
+%  来源：原始截图/qz2014_p1.png, qz2014_p2.png
+% =====================================================================
+\yearhead{2014}
+\begin{timu}
+  \item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+    （30 分）简答
+    \begin{wen}
+      \item 写出轨道角动量算符 $L_x, L_y, L_z$ 之间的对易关系，并计算对易子 $[x, L_z]$，以及 $[p_y, L_x]$.
+      \item 请根据全同性原理分析：氢分子基态中，两个电子处于自旋单态还是自旋三重态？这时，这两个电子的总自旋是多少？
+      \item 请简要分析：为什么在束缚定态下，动量的平均值一定等于零？
+    \end{wen}
+  \end{minipage}\vfill
+
+  \item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+    （24 分）一维简谐振子
+    \[
+      H = \frac{p^2}{2m} + \frac{1}{2}m\omega^2 x^2
+    \]
+    第一激发态归一化的定态波函数为
+    \[
+      \psi_1(x) = \left(\frac{m\omega}{\pi\hbar}\right)^{1/4}\sqrt{\frac{2m\omega}{\hbar}}\, x e^{-\frac{m\omega}{2\hbar}x^2}
+    \]
+    已知 $t=0$ 时，粒子的初始波函数为
+    \[
+      \Psi(x,0) = \begin{cases}
+        A\psi_1(x), & x \ge 0 \\
+        0,          & x < 0
+      \end{cases}
+    \]
+    \begin{wen}
+      \item 求归一化常数 $A$；
+      \item 求 $t=0$ 时位置的平均值；
+      \item 求 $t=0$ 时能量的平均值. 能量平均值随时间变化吗？
+    \end{wen}
+  \end{minipage}\vfill
+  \newpage
+
+  \item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+    （24 分）质量为 $m$，能量为 $E$ 的粒子从左向右射向势阱 $V(x) = -\alpha\delta(x)$. 这里 $E$ 和 $\alpha$ 都为正的常量，$\delta(x)$ 为狄拉克德尔塔函数.
+    \begin{wen}
+      \item 按照经典力学，粒子的反射几率等于多少？
+      \item 求量子力学中粒子的反射几率.
+    \end{wen}
+  \end{minipage}\vfill
+
+  \item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+    （24 分）已知在三维中心势 $V(r)$ 中，一个质量为 $m$ 的粒子处于定态，定态波函数为
+    \[
+      \psi(r,\theta,\varphi) = \frac{e^{-r/a}}{\sqrt{\pi a^3}}, \quad a\text{ 为常量}
+    \]
+    \begin{wen}
+      \item 这个粒子的轨道角动量等于多少？
+      \item 如果在无穷远处 $V(r)$ 趋于零，求该粒子的定态能量，并确定 $V(r)$ 的函数形式.
+      \item 求该粒子动能的平均值，势能的平均值.
+    \end{wen}
+  \end{minipage}\vfill
+  \newpage
+
+  \item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+    （24 分）对于静止在 $x$ 方向均匀磁场 $B_0$ 中的电子，将描写其自旋状态演化的哈密顿量写成矩阵形式为
+    \[
+      H = \frac{eB_0}{m}S_x = \frac{eB_0\hbar}{2m}\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}
+    \]
+    \begin{wen}
+      \item 如果 $t=0$ 时自旋状态为 $\chi(0) = \begin{pmatrix} 0.6 \\ 0.8 \end{pmatrix}$，求 $t$ 时刻的自旋态 $\chi(t)$；
+      \item 求 $t$ 时刻 $S_x$（自旋角动量 $x$ 分量）的测量值及其几率.
+    \end{wen}
+  \end{minipage}\vfill
+
+  \item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+    （24 分）一个二能级量子体系，其哈密顿量的矩阵形式为 $H = \begin{pmatrix} \varepsilon_1 & 0 \\ 0 & \varepsilon_2 \end{pmatrix} + \begin{pmatrix} a & b \\ b & a \end{pmatrix}$，这里矩阵元均为正的常量，且 $a$ 和 $b$ 均远小于 $\varepsilon_1$ 和 $\varepsilon_2$.
+    \begin{wen}
+      \item 如果 $\varepsilon_1$ 和 $\varepsilon_2$ 不相等，且 $a$ 和 $b$ 均远小于 $|\varepsilon_1 - \varepsilon_2|$，用非简并微扰论求体系的能级（准确到二阶）；
+      \item 如果 $\varepsilon_1$ 和 $\varepsilon_2$ 相等，用简并微扰论求体系的能级（准确到一阶）；
+      \item 精确求解体系能级，并与微扰论的结果作比较.
+    \end{wen}
+  \end{minipage}\vfill
+\end{timu}
