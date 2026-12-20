@@ -1,0 +1,128 @@
+% =====================================================================
+%  东南大学  2016 年量子力学真题
+%  来源：原始截图/qz2016_p1.png -- qz2016_p2.png
+% =====================================================================
+\yearhead{2016}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）以下叙述是否正确：
+\begin{wen}
+  \item 宇称算符既是厄米算符，也是么正算符；（注：原卷作“么正算符”，标准写法为“幺正算符”）
+  \item 束缚态波函数一定是可归一化的；
+  \item 时间反演对称性导致能量守恒；
+  \item 自旋角动量是量子力学中特有的力学量，在经典力学中没有对应的力学量；
+  \item 角动量算符 $\hat{l}_x$ 和 $\hat{l}_y$ 存在共同本征态。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）设质量为 $m$ 的粒子在势场 $V(r)$ 中运动，波函数为 $\psi(\vec{r},t)$。
+\begin{wen}
+  \item 试证明粒子的能量平均值为
+  \[
+    E(t) = \int \dd^3 r\, \omega(r,t),\qquad
+    \omega = \frac{\hbar^2}{2m}(\nabla\psi^*\cdot\nabla\psi + \psi^*\nabla\psi)
+  \]
+  （注：原卷如此，此处第二项疑为笔误，应含势能项 $V(r)|\psi|^2$，即 $\omega = \frac{\hbar^2}{2m}\nabla\psi^*\cdot\nabla\psi + V(r)|\psi|^2$）
+  \item 试证明能量守恒公式
+  \[
+    \frac{\partial\omega}{\partial t} + \nabla\cdot\vec{S} = 0,\qquad
+    \vec{S}(r,t) = -\frac{\hbar^2}{2m}\left(\frac{\partial\psi^*}{\partial t}\nabla\psi + \frac{\partial\psi}{\partial t}\nabla\psi^*\right)
+  \]
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）粒子的轨道角动量算符定义为：$\hat{l}_x = y\hat{p}_z - z\hat{p}_y$，$\hat{l}_y = z\hat{p}_x - x\hat{p}_z$，$\hat{l}_z = x\hat{p}_y - y\hat{p}_x$。试利用基本对易关系 $[\hat{x}_\alpha,\hat{p}_\beta] = \ii\hbar\delta_{\alpha\beta}$ 求对易式：$[\hat{l}_x,\hat{y}]$，$[\hat{l}_x,\hat{p}_y]$，$[\hat{l}_x,\hat{l}_y]$。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）质量为 $\mu$ 的粒子处于二维无限深方势阱中，即
+\[
+  V(x,y) = \begin{cases}0, & 0<x<a\ \text{且}\ 0<y<b\\ \infty, & \text{else}\end{cases}
+\]
+试求：
+\begin{wen}
+  \item 粒子能量本征值和本征函数；
+  \item $a=b$ 时最低 4 个能级的简并度。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）质量为 $m$ 的粒子以一定的能量 $E(E>0)$ 沿 $x$ 轴正方向入射，碰到如下的势场
+\[
+  V(x) = \begin{cases}0, & x<0\\ V_0\cdot x/a, & 0\le x\le a\\ V_0, & x>a\end{cases}
+\]
+\begin{wen}
+  \item 分别写出入射区 ($x<0$) 和透射区 ($x>a$) 的定态 Schrödinger 方程，并给出定态解 $\psi(x)$ 的形式；
+  \item 利用几率流密度公式
+  \[
+    j = -\frac{\ii\hbar}{2m}\left(\psi^*\frac{\dd\psi}{\dd x} - \psi\frac{\dd\psi^*}{\dd x}\right)
+  \]
+  求出入射波几率流密度 $j_i$、反射波几率流密度 $j_r$ 及透射波几率流密度 $j_t$ 的表达式，并写出反射系数 $r$ 和透射系数 $t$ 的表达式；
+  \item 利用几率守恒定理证明：$r+t=1$。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（10 分）设体系的哈密顿算符 $\hat{H}(\lambda)$ 含有一个实参量 $\lambda$，其束缚态能级 $E_n(\lambda)$，归一化能量本征态为 $\ket{\psi_n(\lambda)}$。试证明：
+\[
+  \frac{\partial E_n}{\partial\lambda} = \bra{\psi_n}\frac{\partial\hat{H}}{\partial\lambda}\ket{\psi_n}
+\]
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）质量为 $\mu$ 电荷为 $q$ 的粒子限制在半径为 $R$ 的圆环上运动，环心处通有一条细长的磁通管，磁场限制在细管内，圆环上及其近邻区域的磁场为 $0$。设通过圆环的磁通量为 $\Phi$，则圆环近邻区域的矢量势可取为（在柱坐标系中）
+\[
+  \vec{A}(\rho,\phi,z) = \frac{\Phi}{2\pi\rho}\vec{e}_\phi
+\]
+\begin{wen}
+  \item 写出粒子的哈密顿算符；
+  \item 求能量本征函数，并讨论能级简并情况。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）设粒子的波函数为
+\[
+  \psi(\theta,\varphi) = a Y_{11}(\theta,\varphi) + b Y_{20}(\theta,\varphi)
+\]
+其中 $Y_{lm}(\theta,\varphi)$ 为球谐函数，并且 $|a|^2 + |b|^2 = 1$。试求：
+\begin{wen}
+  \item 角动量 $\hat{l}_z$ 的可能测量值及平均值；
+  \item $\hat{l}^2$ 的可能测量值及相应的几率。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）设碱金属原子的价电子处于中心力场 $V(r)$ 中，哈密顿算符为
+\[
+  \hat{H}_0 = \frac{\hat{p}^2}{2\mu} + V(r)
+\]
+守恒量完全集 $\{\hat{H}_0,\hat{l}^2,\hat{l}_z\}$ 的共同本征态为 $\ket{nlm}$，能量本征值为 $E_{nl}$。
+\begin{wen}
+  \item 若沿 $z$ 方向外加磁场 $B$，则价电子的哈密顿算符变为 $\hat{H} = \hat{H}_0 + \omega_L\hat{l}_z$，$(\omega_L = eB/2\mu c)$。试求相应的能量本征态和能量本征值；
+  \item 求存在强磁场 $B$ 时，原子从 $p$ 态 ($l=1$) 跃迁到 $s$ 态 ($l=0$) 的光谱线频率（跃迁过程保持 $n$ 不变）。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）设质量为 $m$ 的粒子作一维谐振子运动，圆频率为 $\omega$，能量本征值为
+\[
+  E_n^{(0)} = (n+1/2)\hbar\omega,\ (n=0,1,2,\cdots)
+\]
+微扰哈密顿量为 $\hat{H}' = -k\hat{x}$。试用微扰论求能级的修正（准确到二级近似）。提示：非简并微扰论的能级修正公式为：
+\[
+  E_k = E_k^{(0)} + H'_{kk} + \sum_{n\neq k}\frac{H'_{kn}H'_{nk}}{E_k^{(0)} - E_n^{(0)}}
+\]
+\[
+  x_{kn} = \sqrt{\frac{\hbar}{m\omega}}\left(\sqrt{\frac{n+1}{2}}\delta_{k,n+1} + \sqrt{\frac{n}{2}}\delta_{k,n-1}\right)
+\]
+\end{minipage}\vfill
+
+\end{timu}

@@ -1,0 +1,133 @@
+% =====================================================================
+%  东南大学 2013 年 量子力学 真题
+%  来源：原始截图/qz2013_p1.png，原始截图/qz2013_p2.png
+% =====================================================================
+\yearhead{2013}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）以下叙述是否正确：
+\begin{wen}[label=\arabic*.]
+  \item 若厄米算符 $\hat{A}$ 与 $\hat{B}$ 对易，则它们必有共同本征态；
+  \item 仅当体系处在定态时，守恒量的平均值才不随时间变化；
+  \item 一维谐振子的能量本征态既有束缚态，也有散射态；
+  \item 厄米算符的本征值必为正数；
+  \item 空间平移对称性导致动量守恒。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）质量为 $m$ 的粒子处于 $\delta$ 势阱中，$V(x)=-\gamma\delta(x), (\gamma>0)$。
+\begin{wen}
+  \item 试根据 Schr\"{o}dinger 方程证明 $x=0$ 处波函数的跃变条件为：
+  \[
+    \psi'(0^+)-\psi'(0^-) = -(2m\gamma/\hbar^2)\cdot\psi(0)
+  \]
+  \item 试求束缚态能级和相应的归一化能量本征函数。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）一质量为 $m$ 的粒子以能量 $E$ 从右往左入射，受到以下势场的散射
+\[
+  V(x) = \begin{cases}
+    V_0, & x < 0 \\
+    0, & x > 0
+  \end{cases}
+  \qquad (V_0 > 0)
+\]
+在以下两种情形下计算反射系数和透射系数：
+\begin{wen}
+  \item $E > V_0$；
+  \item $0 < E < V_0$。
+\end{wen}
+提示：一维几率流密度公式为 $j(x)=(\hbar/\ii 2m)(\psi^*\cdot\partial\psi/\partial x-\psi\cdot\partial\psi^*/\partial x)$。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）试证 Bloch 函数
+\[
+  \psi_k(\vec{r}) = \exp(\ii\vec{k}\cdot\vec{r})\phi_k(\vec{r}) \qquad \phi_k(\vec{r}) = \phi_k(\vec{r}+\vec{a})
+\]
+是平移算符
+\[
+  \hat{D}(\vec{a}) = \exp(-\ii\vec{a}\cdot\hat{\vec{p}}/\hbar)
+\]
+的本征态，相应的本征值为 $\exp(-\ii\vec{k}\cdot\vec{a})$。
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）设体系的 $2$ 个粒子可处于 $3$ 个单粒子态 $\phi_i(q), \phi_j(q), \phi_k(q)$。在以下三种情况下求体系可能的量子态数目：
+\begin{wen}
+  \item 不同粒子；
+  \item 全同玻色子；
+  \item 全同费米子。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）一质量为 $m$ 带电量为 $q$ 的粒子在均匀电场 $\vec{E}=(0,\varepsilon,0)$ 和均匀磁场 $\vec{B}=(0,0,B)$ 中运动，磁场的矢量势选为 $\vec{A}=(-By,0,0)$。
+\begin{wen}
+  \item 写出粒子的哈密顿算符 $\hat{H}$，并证明动量 $\hat{p}_x$ 和 $\hat{p}_z$ 均为守恒量；
+  \item 求守恒量完全集 $\{\hat{H},\hat{p}_x,\hat{p}_z\}$ 的共同本征函数及相应的本征值。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）两个电子的总角动量为 $\hat{\vec{S}}=\hat{\vec{S}}_1+\hat{\vec{S}}_2$，令 $\hat{P}_{12}=(1+\vec{\sigma}_1\cdot\vec{\sigma}_2)/2$，试求：
+\begin{wen}
+  \item $\hat{P}_{12}^2$；
+  \item $\hat{P}_{12}-\hat{\vec{S}}^2/\hbar^2$；
+  \item $\hat{P}_{12}\ket{SM}$，其中 $\ket{SM}$ 为 $\hat{\vec{S}}^2$ 和 $\hat{S}_z$ 的共同本征态。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）某一维简单晶格的原子总数为 $N$，相邻原子间距为 $a$，在简谐近似下的哈密顿算符可表为：
+\[
+  \hat{H} = \sum_k \left(\hat{a}_k^+\hat{a}_k + \frac{1}{2}\right)\hbar\omega_k
+\]
+其中 $\hat{a}_k$ 为声子的湮灭算符，$[\hat{a}_k,\hat{a}_{k'}^+]=\delta_{kk'}$。已知声子的色散关系为：
+\[
+  \omega_k = \omega_0|\sin(ka/2)| \qquad (-\pi/a \le k \le \pi/a)
+\]
+试求：
+\begin{wen}
+  \item 体系的基态能 $E_0$；
+  \item 声子的态密度 $g(\omega)$。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）设一维谐振子能量本征态为 $\ket{n}, (n=0,1,2,\cdots)$。微扰哈密顿为 $\hat{H}'=-k\hat{x}$。试用微扰论求能级的修正（准确到二级近似）。提示：非简并微扰论的能级修正公式为：
+\[
+  E_k = E_k^{(0)} + \bra{k}\hat{H}'\ket{k} + \sum_{n\neq k}\frac{|\bra{k}\hat{H}'\ket{n}\bra{n}\hat{H}'\ket{k}|}{E_k^{(0)}-E_n^{(0)}}
+\]
+（原卷如此，分子外层绝对值符号疑多加或应为 $|\bra{n}\hat{H}'\ket{k}|^2$）
+\[
+  \bra{n'}\hat{x}\ket{n} = \sqrt{\frac{\hbar}{m\omega}}\left(\sqrt{\frac{n+1}{2}}\delta_{n',n+1}+\sqrt{\frac{n}{2}}\delta_{n',n-1}\right)
+\]
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）一量子体系的哈密顿算符为 $\hat{H}_0, \hat{H}_0\ket{n}=E_n\ket{n}, \braket{n}{n'}=\delta_{nn'}, \sum_n\ketbra{n}{n}=1$。$t=0$ 时刻体系处于 $\ket{k}$ 态，受到以下微扰作用：
+\[
+  \hat{H}'(t) = \begin{cases}
+    0, & t < 0 \\
+    \hat{H}', & t > 0
+  \end{cases}
+\]
+试在一级近似下求 $t\to\infty$ 时的跃迁速率 $\omega_{k'k}$。提示：量子跃迁几率公式
+\[
+  P_{k'k}(t) = \frac{1}{\hbar^2}\left|\int_0^t \dd t'\, H''_{k'k}\exp(\ii\omega_{k'k}t')\right|^2, \qquad \omega_{k'k}=(E_{k'}-E_k)/\hbar
+\]
+（原卷如此，积分内 $H''_{k'k}$ 疑为 $H'_{k'k}$）
+\[
+  \frac{\sin^2\alpha x}{x^2} \to \pi\alpha\delta(x), \qquad \alpha\to\infty
+\]
+\end{minipage}\vfill
+\end{timu}

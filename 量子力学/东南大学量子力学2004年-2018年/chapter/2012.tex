@@ -1,0 +1,129 @@
+% =====================================================================
+%  东南大学 2012 年 量子力学 真题
+%  来源：原始截图/qz2012_p1.png，原始截图/qz2012_p2.png
+% =====================================================================
+\yearhead{2012}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）以下叙述是否正确：
+\begin{wen}[label=\arabic*.]
+  \item 电子的自旋态空间是三维的；
+  \item 全同玻色子体系的波函数具有交换反对称性；
+  \item 时间反演对称性导致能量守恒；
+  \item 三维各向同性谐振子的所有能级均是非简并的；
+  \item 处于中心力场中的无自旋单粒子的角动量一定是守恒量。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）质量为 $m$ 的粒子处于以下势阱中：
+\[
+  V(x) = \begin{cases}
+    \infty, & x < 0 \\
+    \frac{1}{2}m\omega^2 x^2, & x > 0
+  \end{cases}
+\]
+试求能量本征值。
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）质量为 $m$ 的粒子以能量 $E>0$ 从左入射，碰到势 $V(x)=\gamma\delta(x), \gamma>0$。
+\begin{wen}
+  \item 用公式
+  \[
+    j(x) = -(\hbar/2m)\left(\psi^*\cdot\frac{\partial\psi}{\partial x}-\psi\cdot\frac{\partial\psi^*}{\partial x}\right)
+  \]
+  （原卷如此，分母疑漏虚数单位 $\ii$）求入射几率流密度 $j_i$、反射几率流密度 $j_r$、透射几率流密度 $j_t$ 的表达式；
+  \item 试证波函数 $\psi$ 满足
+  \[
+    \psi'(0^+)-\psi'(0^-) = (2m\gamma/\hbar^2)\cdot\psi(0)
+  \]
+  \item 求透射系数 $t$。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）利用测不准关系估算：
+\begin{wen}
+  \item 一维谐振子的基态能；
+  \item 氢原子的基态能。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）粒子的轨道角动量算符定义为：
+\[
+  \hat{L}_x = y\hat{p}_z - z\hat{p}_y \qquad
+  \hat{L}_y = z\hat{p}_x - x\hat{p}_z \qquad
+  \hat{L}_z = x\hat{p}_y - y\hat{p}_x
+\]
+试利用基本对易关系 $[\hat{x}_\alpha,\hat{p}_\beta]=\ii\hbar\delta_{\alpha\beta}$ 求对易式：$[\hat{L}_x,\hat{y}], [\hat{L}_x,\hat{p}_y], [\hat{L}_x,\hat{L}_y]$。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）二维各向同性谐振子的哈密顿算符为：
+\[
+  \hat{H} = -\frac{\hbar^2}{2m}\left(\frac{\partial^2}{\partial x^2}+\frac{\partial^2}{\partial y^2}\right) + \frac{1}{2}m\omega^2(x^2+y^2)
+\]
+试求能量本征值及简并度。
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）一质量为 $m$、空间位置固定的电子处于沿 $x$ 方向的均匀磁场 $B$ 中，其哈密顿算符（不计轨道运动）为
+\[
+  \hat{H} = (eB/mc)\hat{s}_x
+\]
+其中 $\hat{s}$ 为电子自旋角动量算符。已知 $t=0$ 时电子的自旋态为 $\hat{s}_z$ 的本征态，本征值为 $\hbar/2$，试求：
+\begin{wen}
+  \item $t>0$ 时刻该电子的自旋态；
+  \item $t>0$ 时刻 $\hat{s}$ 的平均值。
+\end{wen}
+提示：泡利矩阵为 $\sigma_x=\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \sigma_y=\begin{pmatrix} 0 & -\ii \\ \ii & 0 \end{pmatrix}, \sigma_z=\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）设碱金属原子价电子的哈密顿算符为：
+\[
+  \hat{H}_0 = \frac{\hat{\vec{p}}^2}{2\mu} + V(r)
+\]
+守恒量完全集 $\{\hat{H}_0,\hat{l}^2,\hat{l}_z\}$ 的共同本征态为 $\ket{nlm}$，能量本征值为 $E_{nl}$。
+\begin{wen}
+  \item 若沿 $z$ 方向外加磁场 $B$，则价电子的哈密顿算符变为
+  \[
+    \hat{H} = \hat{H}_0 + \omega_L\hat{l}_z \qquad (\omega_L = eB/2\mu c)
+  \]
+  试求相应的能量本征态和能量本征值；
+  \item 求存在强磁场 $B$ 时，原子从 $p$ 态（$l=1$）跃迁到 $s$ 态（$l=0$）的光谱线频率（跃迁过程中 $n_r$ 不变）。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）体系未微扰哈密顿量为 $\hat{H}_0$，微扰哈密顿量为
+\[
+  \hat{H}'(t) = \hat{A}\cdot e^{-t/T}\quad (T>0) \qquad \hat{H}_0\ket{n}=E_n\ket{n} \qquad \braket{n}{n'}=\delta_{nn'} \qquad \sum_n\ketbra{n}{n}=1
+\]
+（原卷指数如此；在 $t\to-\infty$ 时 $e^{-t/T}$ 发散，疑为 $e^{-|t|/T}$。）已知 $t=-\infty$ 时体系处在 $\hat{H}_0$ 的非简并本征态 $\ket{k}$，即 $\ket{\psi(-\infty)}=\ket{k}$。试利用一级近似下量子跃迁的几率幅公式：
+\[
+  C_{nk}^{(1)}(t) = \frac{1}{\ii\hbar}\int_{-\infty}^{t}\dd t'\, H'_{nk}(t')\exp(\ii\omega_{nk}t') \qquad \hbar\omega_{nk}=E_n-E_k, \text{ 且 } n\neq k
+\]
+\begin{wen}
+  \item 求 $t=0$ 时刻体系跃迁到本征态 $\ket{n}(n\neq k)$ 的几率幅 $C_{nk}^{(1)}(0)$；
+  \item 求 $t=+\infty$ 时刻体系跃迁到本征态 $\ket{n}(n\neq k)$ 的几率幅 $C_{nk}^{(1)}(+\infty)$；
+  \item 求 $t=+\infty$ 时刻的态 $\ket{\psi(+\infty)}$，在此小题中 $T\to\infty$。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）某量子体系的哈密顿算符为 $\hat{H}$，基态为 $\ket{0}$，基态能为 $E_0$。定义 $\ket{n}=\hat{A}^n\ket{0}, (n=1,2,\cdots)$，其中算符 $\hat{A}$ 满足对易关系：$[\hat{H},\hat{A}]=\hbar\omega\hat{A}, (\omega>0)$。试证：
+\begin{wen}
+  \item $\ket{1}$ 也是该体系的能量本征态，并求相应的能量本征值 $E_1$；
+  \item $\ket{2}$ 也是该体系的能量本征态，并求相应的能量本征值 $E_2$；
+  \item $\ket{n}$ 也是该体系的能量本征态，并求相应的能量本征值 $E_n$。
+\end{wen}
+\end{minipage}\vfill
+\end{timu}

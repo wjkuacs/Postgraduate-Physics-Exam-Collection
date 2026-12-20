@@ -1,0 +1,106 @@
+% =====================================================================
+%  东南大学  2015 年量子力学真题
+%  来源：原始截图/qz2015_p1.png -- qz2015_p2.png
+% =====================================================================
+\yearhead{2015}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）以下对称性是否意味着体系有一个守恒量，如果是，请指出相应的守恒量：
+\begin{wen}
+  \item 空间反演对称性；
+  \item 空间平移对称性；
+  \item 空间转动对称性；
+  \item 时间反演对称性；
+  \item 时间平移对称性。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）以下叙述是否正确：
+\begin{wen}
+  \item 一维谐振子的量子态空间是无穷维的；
+  \item 全同玻色子体系的波函数具有交换反对称性；
+  \item 若厄米算符 $\hat{A}$ 与 $\hat{B}$ 不对易，则它们一定没有共同本征态；
+  \item 三维各向同性谐振子的所有能级均是非简并的；
+  \item 处于中心力场中的无自旋单粒子的角动量一定是守恒量。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）Bloch 函数为：
+\[
+  \psi_{\vec{k}}(\vec{r}) = \exp(\ii\vec{k}\cdot\vec{r})\phi_{\vec{k}}(\vec{r})
+\]
+其中
+\[
+  \phi_{\vec{k}}(\vec{r}) = \phi_{\vec{k}}(\vec{r}+\vec{a})
+\]
+试证 $\psi_{\vec{k}}(\vec{r})$ 是平移算符 $\hat{D}(\vec{a}) = \exp(-\ii\vec{a}\cdot\hat{\vec{p}}/\hbar)$ 的本征函数，本征值为 $\exp(-\ii\vec{k}\cdot\vec{a})$。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）一质量为 $m$ 带电量为 $q$ 的粒子在均匀磁场 $\vec{B}=(0,0,B)$ 中运动，磁场的矢量势选为 $\vec{A}=(-By,0,0)$。
+\begin{wen}
+  \item 写出粒子的哈密顿算符 $\hat{H}$，并证明动量 $\hat{p}_x$ 和 $\hat{p}_z$ 均为守恒量；
+  \item 求守恒量完全集 $\{\hat{H},\hat{p}_x,\hat{p}_z\}$ 的共同本征函数及相应的本征值。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）设 $\vec{\sigma}$ 为泡利算符，$\sigma_z$ 的归一化本征态为 $\ket{\pm}$，即 $\sigma_z\ket{\pm} = \pm\ket{\pm}$。
+\begin{wen}
+  \item 利用 $\sigma_z\sigma_x = -\sigma_x\sigma_z = \ii\sigma_y$ 和 $\sigma_x^2 = 1$，证明：$\sigma_x\ket{+} = \exp(\ii a)\ket{-}$，$(a^* = a)$；
+  \item 取 $a=0$，求 $\sigma_x\ket{-}$ 和 $\sigma_y\ket{\pm}$。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）设一维谐振子的振动频率为 $\omega$，初态为 $\psi(x,0) = \sum_{n=0}^{\infty} a_n \psi_n(x)$，其中 $\psi_n(x)$ 为能量本征函数，$\sum_{n=0}^{\infty}|a_n|^2 = 1$。
+\begin{wen}
+  \item 试求：$\psi(x,t)$；
+  \item 试证：$\psi(x,\tau) = -\psi(x,0)$，$(\tau = 2\pi/\omega)$。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）质量为 $m$ 的粒子受到势场 $V(\vec{r})$ 的作用，其中 $V(\vec{r}) = V(-\vec{r})$。已知 $\psi(\vec{r})$ 是能量本征值 $E$ 所对应的一个能量本征函数。
+\begin{wen}
+  \item 证明 $\psi(-\vec{r})$ 也是与 $E$ 对应的本征函数，能级 $E$ 一定是简并的吗？
+  \item 试找出一个与能级 $E$ 对应的本征函数 $\phi(\vec{r})$，要求它具有确定的宇称。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）一量子体系的未微扰哈密顿矩阵和微扰哈密顿矩阵分别为
+\[
+  H_0 = \begin{pmatrix}\omega_1 & 0\\ 0 & \omega_2\end{pmatrix}\ (\omega_1\neq\omega_2);\qquad
+  H' = \begin{pmatrix}a & b\\ b^* & a\end{pmatrix}\ (a^*=a)
+\]
+试用微扰论求能级的修正（准确到二级近似）。提示：能级修正公式为
+\[
+  E_k = E_k^{(0)} + H'_{kk} + \sum_{n\neq k}\frac{|H'_{nk}|^2}{E_k^{(0)} - E_n^{(0)}}
+\]
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）质量为 $m$ 的粒子以能量 $E$ 从左入射，受势场的散射：
+\[
+  V(x) = \begin{cases}0, & x<0\\ V_0, & x>0\end{cases}
+\]
+其中 $E>V_0>0$。计算反射系数和透射系数。提示：几率流密度公式为 $j(x) = (\hbar/\ii 2m)(\psi^*\cdot\psi' - \psi'\cdot\psi^*)$。（注：原卷如此，后一项疑为笔误，应为 $\psi\cdot\psi'^*$）
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）某量子体系的哈密顿算符为 $\hat{H}$，基态为 $\ket{0}$，基态能为 $E_0$。定义 $\ket{n} = \hat{A}^n\ket{0}$，$(n=1,2,\cdots)$，其中算符 $\hat{A}$ 满足对易关系 $[\hat{H},\hat{A}] = \omega\hat{A}$，$(\omega>0)$。
+\begin{wen}
+  \item 试证 $\ket{1}$ 也是该体系的能量本征态，并求相应的能量本征值 $E_1$；
+  \item 试证 $\ket{n}$ 也是该体系的能量本征态，并求相应的能量本征值 $E_n$。
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}

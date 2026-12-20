@@ -1,0 +1,132 @@
+% =====================================================================
+%  东南大学 2011 年 量子力学 真题
+%  来源：原始截图/qz2011_p1.png，原始截图/qz2011_p2.png
+% =====================================================================
+\yearhead{2011}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）以下叙述是否正确：
+\begin{wen}[label=\arabic*.]
+  \item 仅当体系处在定态时，守恒量的平均值才不随时间变化；
+  \item 若厄米算符 $\hat{A}$ 与 $\hat{B}$ 不对易，则它们一定没有共同本征态；
+  \item 一维谐振子的量子态空间是无穷维的；
+  \item 如果体系处于力学量 $\hat{A}$ 的本征态，则测量 $\hat{A}$ 必会得到一个确定值；
+  \item 空间平移对称性导致宇称守恒。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）质量为 $m$ 的粒子处于一维无限深方势阱中：
+\[
+  V(x) = \begin{cases}
+    0, & |x| < a/2 \\
+    \infty, & |x| > a/2
+  \end{cases}
+\]
+试求能量本征值和归一化的本征函数。
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）一维谐振子哈密顿量为
+\[
+  \hat{H} = \hat{p}^2/2m + m\omega^2\hat{x}^2/2
+\]
+定义
+\[
+  \hat{a} \equiv (\alpha\hat{x}+\ii\hat{p}/\hbar\alpha)/\sqrt{2} \quad (\alpha=\sqrt{m\omega/\hbar})
+\]
+试证明：
+\begin{wen}
+  \item $[\hat{a},\hat{a}^+] = 1$；
+  \item $\hat{H}=(\hat{N}+1/2)\hbar\omega$，其中 $\hat{N}$ 定义为 $\hat{N}=\hat{a}^+\hat{a}$；
+  \item 若 $\ket{n}$ 为 $\hat{N}$ 的本征态，即 $\hat{N}\ket{n}=n\ket{n}$，则 $\hat{a}^+\ket{n}$ 也是 $\hat{N}$ 的本征态，并求相应的本征值。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）一维谐振子哈密顿量为
+\[
+  \hat{H} = \hat{p}^2/2m + m\omega^2\hat{x}^2/2
+\]
+定义
+\[
+  \hat{X}(t) = e^{\ii\hat{H}t/\hbar}\hat{x}e^{-\ii\hat{H}t/\hbar}, \qquad
+  \hat{P}(t) = e^{\ii\hat{H}t/\hbar}\hat{p}e^{-\ii\hat{H}t/\hbar}
+\]
+试证明：
+\begin{wen}
+  \item $\dd\hat{X}(t)/\dd t = \hat{P}(t)/m, \qquad \dd\hat{P}(t)/\dd t = -m\omega^2\hat{X}(t)$
+  \item $\hat{X}(t) = \hat{x}\cos(\omega t)+(\hat{p}/m\omega)\sin(\omega t), \qquad \hat{P}(t) = \hat{p}\cos(\omega t)-m\omega\hat{x}\sin(\omega t)$
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）设 $\ket{n}$ 是某体系的一个非简并的能量本征态，试证明 $\ket{n}$ 一定是该体系所有守恒量的共同本征态。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）一质量为 $m$ 带电量为 $q$ 的粒子在均匀磁场 $B=(0,0,B)$ 中运动，磁场的矢量势选为 $\vec{A}=(-By,0,0)$。粒子的哈密顿量算符为
+\[
+  \hat{H} = (\hat{\vec{p}}-q\vec{A}/c)^2/2m
+\]
+\begin{wen}
+  \item 动量 $\hat{p}_x,\hat{p}_y,\hat{p}_z$ 中哪些是守恒量；
+  \item 求粒子的能量本征值。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）质量为 $m$ 的粒子以能量 $E$ 从左入射，受势场的散射：
+\[
+  V(x) = \begin{cases}
+    0, & x < 0 \\
+    V_0, & x > 0
+  \end{cases}
+\]
+其中 $E>V_0>0$。计算反射系数和透射系数。提示：几率流密度公式为 $j(x)=(\hbar/\ii 2m)(\psi'\psi^*-\psi'^*\psi)$。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）两个全同粒子组成体系的哈密顿量为
+\[
+  \hat{H} = \hat{h}_1+\hat{h}_2,\quad \hat{h}_i = \hat{p}_i^2/2m+m\omega^2\hat{x}_i^2/2, (i=1,2),\quad \hat{h}_i\phi_n(x_i)=\varepsilon_n\phi_n(x_i)
+\]
+\[
+  \varepsilon_n = (n+1/2)\hbar\omega, (n=0,1,\cdots)
+\]
+分以下两种情况写出体系的基态波函数和基态能：
+\begin{wen}
+  \item 玻色子；
+  \item 费米子。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）设 $\vec{\sigma}$ 为泡利算符，$\sigma_z$ 的归一化本征态为 $\ket{\pm}$，即 $\sigma_z\ket{\pm}=\pm\ket{\pm}$。
+\begin{wen}
+  \item 利用 $\sigma_z\sigma_x=-\sigma_x\sigma_z=\ii\sigma_y$ 和 $\sigma_x^2=1$ 证明：$\sigma_x\ket{+}=e^{\ii\alpha}\ket{-}, (\alpha^*=\alpha)$；
+  \item 取 $\alpha=0$，求：$\sigma_x\ket{-}, \sigma_y\ket{\pm}$。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）一维谐振子能量本征方程为
+\[
+  \hat{H}\ket{n} = E_n^{(0)}\ket{n}
+\]
+其中
+\begin{gather*}
+  \hat{H} = \hat{p}^2/2m+m\omega^2\hat{x}^2/2, \qquad E_n^{(0)} = (n+1/2)\hbar\omega \\
+  \bra{n}\hat{x}\ket{k} = \left[\sqrt{(k+1)/2}\delta_{n,k+1}+\sqrt{k/2}\delta_{n,k-1}\right]/\alpha
+\end{gather*}
+体系受到微扰哈密顿量 $\hat{H}'=\lambda\hat{x}$ 的作用，试用以下公式计算能级 $E_k^{(0)}$ 的修正。
+\[
+  E_k \approx E_k^{(0)} + \bra{k}\hat{H}'\ket{k} + \sum_{n\neq k}\frac{|\bra{n}\hat{H}'\ket{k}|^2}{E_k^{(0)}-E_n^{(0)}}
+\]
+\end{minipage}\vfill
+\end{timu}
