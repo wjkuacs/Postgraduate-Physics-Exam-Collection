@@ -1,0 +1,97 @@
+% 来源：原始截图/qz2023_p1.png, qz2023_p2.png（qz2023_p3.png 为空白页）
+\yearhead{2023}
+\begin{timu}
+
+\item
+\begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{简答题（每题 5 分，共计 50 分）}
+\begin{wen}[label=\arabic*.]
+  \item 算符 $\hat{A}\hat{B}$（注：原卷如此，疑指算符 $\hat{A}$、$\hat{B}$）有共同本征函数系的条件是？不对易的力学量是否一定没有共同本征函数系？
+  \item 光子与非相对论电子德布罗意波长 $\lambda$ 为比较，他们的能量动量大小是否相同？
+  \item 波函数 $\Psi(\vec{r},t)$ 用来描述？满足什么样的条件？$|\Psi(\vec{r},t)|^2$ 的物理意义是什么？
+  \item 力学量算符的本征值方程，本征态和本征函数是？
+  \item 表示表象变化的矩阵是什么？矩阵有什么特征（写出两点即可）。
+  \item 什么是隧道效应？实验现象和应用有哪些？哪些参量影响透射率？
+  \item $\Psi_{32m} = R_{32}(r)Y_{2m}(\theta,\varphi)$，$\hat{L}^2$ 测量值是？测量 $\hat{L}_z$ 可能取得的值有？
+  \item 周期为 $W$（注：原卷如此，疑为“频率为 $\omega$”之笔误）的微扰能级产生在 $E_m E_k$ 对应两态 $\Phi_m \Phi_n$（注：原卷下标 $E_m E_k$ 与 $\Phi_m \Phi_n$ 不一致）的跃迁条件是？
+  \item 什么是复杂（反常）塞曼效应，产生的条件是什么？
+  \item 什么是全同性原理？
+\end{wen}
+\end{minipage}\vfill
+
+\item
+\begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{证明题（每题 10 分，共计 20 分）}
+\begin{wen}[label=\arabic*.]
+  \item $\hat{Q}$ 的本征值方程
+  \[
+    \hat{Q} u_n(x) = Q_n u_n(x)
+  \]
+  算符 $\hat{F}$ 的平均值
+  \[
+    \bar{F} = \int \Psi(x,t) \hat{F}\!\left(x, \frac{\hbar}{\ii}\frac{\partial}{\partial x}\right) \Psi(x,t)\dd x
+  \]
+  （注：原卷第一个 $\Psi(x,t)$ 漏写共轭号 $*$）证明 $\bar{F}$ 在 $\hat{Q}$ 表象下的矩阵表示为
+  \[
+    \bar{F} = \sum_{mn} a_m^*(t) F_{mn} a_n(t)
+  \]
+  已知
+  \[
+    F_{mn} = \int u_m^*(x)\hat{F}u_n(x)\dd x,\quad
+    a_n(t) = \int u_n^*(x)\Psi(x,t)\dd x
+  \]
+  \item 力学量算符满足
+  \[
+    \hat{F}\hat{G} - \hat{G}\hat{F} = \ii\hat{k}
+  \]
+  $k$ 为实数或者算符，那么 $(\Delta \hat{F})^2(\Delta \hat{G})^2 \ge \frac{(\bar{k})^2}{4}$，利用这种测不准关系，证明在 $\hat{L}_z\hat{L}^2$ 的共同本征态 $Y_{lm}$ 下 $\expv{\hat{L}_x} = \expv{\hat{L}_y} = 0$。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item
+\begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{计算题（$20\times 4$ 分）}
+\begin{wen}[label=\arabic*.]
+  \item 一维谐振子波函数
+  \[
+    \Psi(x) = \sqrt{\frac{\alpha}{\sqrt{\pi}}}\exp\!\left(-\frac{1}{2}\alpha^2 x^2\right),\quad
+    \alpha = \sqrt{\frac{m\omega}{\hbar}}
+  \]
+  \begin{wen}
+    \item 求势能平均值 $\bar{V} = \frac{1}{2}m\omega^2\overline{x^2}$；
+    \item 求动量的概率密度分布函数。
+  \end{wen}
+  \item 在 $x \in [0,a]$ 内，一维无限深势阱
+  \[
+    \Psi_n(x) = \sqrt{\frac{2}{a}}\sin\frac{n\pi x}{a},\quad n = 1,2,3\ldots
+  \]
+  求在能量表象下：
+  \begin{wen}
+    \item 坐标算符 $x$ 的矩阵；
+    \item 动量算符 $p$ 的矩阵。
+  \end{wen}
+  \item \[
+    \hat{H} = \hat{H}_0 + \hat{H}^{(1)}
+    = \begin{pmatrix}
+      \varepsilon_1 & 0 & 0 \\
+      0 & \varepsilon_2 & 0 \\
+      0 & 0 & \varepsilon_3
+    \end{pmatrix}
+    + \begin{pmatrix}
+      a_1 & b & 0 \\
+      b & a_2 & c \\
+      0 & c & a_3
+    \end{pmatrix}
+  \]
+  其中 $\hat{H}^{(1)} \ll \hat{H}_0$，$\varepsilon_1 \neq \varepsilon_2 \neq \varepsilon_3$。用微扰理论求出能量的二级近似。
+  \item $\hat{S}_z$ 表象下，
+  \begin{wen}
+    \item $\hat{S}_y$ 的本征值和本征矢为？
+    \item 自旋态 $\chi = \frac{1}{2}\begin{pmatrix} 1 \\ \sqrt{3} \end{pmatrix}$ 下测得 $\hat{S}_y$ 的可能值，对应的几率和平均值是？
+  \end{wen}
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}
