@@ -1,0 +1,84 @@
+% =====================================================================
+%  南开大学  量子力学  2014 年 B 卷
+%  来源：原始截图/qz2014B_p1.png
+% =====================================================================
+\yearhead{2014}
+\subsection*{量子力学 B 试题}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（10 分）波长为 $450\,\mathrm{nm}$ 的单色光照射到纯钠的表面上（钠的逸出功为 $2.29\,\mathrm{eV}$）。求：
+\begin{wen}
+  \item 这种光的光子能量和动量；
+  \item 电子逸出钠表面时的动能。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+证明（每题 5 分，共 15 分）
+\begin{wen}[label=\arabic*.]
+  \item $\hat{p}\times\hat{L} + \hat{L}\times\hat{p} = 2\ii\hbar\hat{p}$
+  \item $e^{\ii\lambda\sigma_z} = \cos\lambda + \ii\sigma_z\sin\lambda$（其中 $\sigma$ 为泡利算符，$\lambda$ 为常量）
+  \item 对于任意算符 $\hat{A}$ 和 $\hat{B}$，式子 $(\hat{A}\hat{B})^+ = \hat{B}^+\hat{A}^+$ 成立
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（10 分）带电粒子在威尔逊云室中的轨迹是一串小雾滴，雾滴的线度约为 $1\,\mathrm{m}$，当观察能量为 $1\,\mathrm{keV}$ 的电子，其动量与经典力学动量的相对偏差不少于多少？
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）如果需要观测一个大小为 $0.25\,\mathrm{nm}$ 的物体，所用的光子的最小能量是多少？若把光子改为电子，则电子的最小动能是多少？
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）考虑自旋为 $1/2$ 的系统，设 $\hat{S}_y$ 和 $\hat{S}_z$ 是角动量算符，$A$ 和 $B$ 为实常数。
+\begin{wen}
+  \item 求算符 $A\hat{S}_y + B\hat{S}_z$ 的本征值及归一化的本征函数；
+  \item 假设此系统正处在算符 $A\hat{S}_y + B\hat{S}_z$ 的一个本征态中，求测量 $\hat{S}_y$ 的结果为 $\dfrac{\hbar}{2}$ 的几率。
+\end{wen}
+其中泡利矩阵为 $\sigma_x = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$，$\sigma_y = \begin{pmatrix} 0 & -\ii \\ \ii & 0 \end{pmatrix}$，$\sigma_z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）粒子在二维无限深方势阱中运动
+\[
+  V = \begin{cases}
+    0, & 0 < x,y < a \\
+    \infty, & \text{其他区域}
+  \end{cases}
+\]
+\begin{wen}
+  \item 试写出能级和能量本征函数
+  \item 现加上微扰 $H' = \lambda xy$，求最低的两个能级的一级微扰。
+\end{wen}
+（提示：$\displaystyle\int x\sin^2(ax)\,\dd x = \frac{x^2}{4} - \frac{x}{4a}\sin 2ax - \frac{1}{8a}\cos 2ax$（注：原卷末尾分母印为 $8a$，应为 $8a^2$））
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（40 分）在 $t=0$ 的氢原子的波函数为：
+\[
+  \varphi(\vec{r},0) = \frac{1}{\sqrt{10}}\bigl(2\varphi_{100} + \varphi_{210} + \sqrt{2}\varphi_{211} + \sqrt{3}\varphi_{21-1}\bigr)
+\]
+其中下标是量子数 $n,l,m$ 的值，忽略自旋和辐射跃迁。求：
+\begin{wen}
+  \item 该体系能量的期望值；
+  \item 在 $t$ 时刻体系处于 $l=1, m=1$ 态的概率；
+  \item 波函数怎样随时间变化？即求 $\varphi(\vec{r},t)$；
+  \item 假设一次测量发现 $l=1, l_z=1$，用上面的 $\varphi_{nlm}$ 描述这一测量后瞬间的波函数。
+\end{wen}
+（提示：氢原子基态能量为 $E_1 = -13.6\,\mathrm{eV}$，$\hat{L}_\pm\ket{nlm} = \sqrt{(l\mp n)(l\pm m+1)}\hbar\ket{nlm\pm 1}$（注：原卷根号内印为 $l\mp n$，应为 $l\mp m$），$\hat{L}_x = \dfrac{\hat{L}_+ + \hat{L}_-}{2}$）
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）对于一维谐振子的基态：$\varphi_0(x) = (x_0\cdot\sqrt{\pi})^{-\frac{1}{2}}\exp\!\left(-\dfrac{x^2}{2x_0^2}\right)$，其中 $x_0^2 = \dfrac{\hbar}{m\omega}$，求：
+\begin{wen}
+  \item 计算动量、动能、位置均值和势能的平均值；
+  \item 计算粒子在经典振幅以外出现的几率。
+\end{wen}
+（提示：误差函数 $\mathrm{erf}(\beta) = \dfrac{2}{\sqrt{\pi}}\displaystyle\int_0^\beta e^{-x^2}\,\dd x$，当 $\beta=1$，$\mathrm{erf}(1)\approx 0.84$）
+\end{minipage}\vfill
+\end{timu}
