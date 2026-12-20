@@ -1,0 +1,71 @@
+% 来源：分类后原件/宁波大学/量子力学/（历年汇总 PDF）
+% 原始截图：原始截图/qz2019_p1.png，qz2019_p2.png
+\yearhead{2019}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{一、简答题（每小题 6 分，共 30 分）}
+\begin{wen}[label=\arabic*.]
+  \item 将波函数 $\psi=A\exp\left(-\dfrac{1}{2}\alpha^2 x^2\right)$ 归一化.
+  \item 力学量 $\hat{G}$ 在其自身表象下的矩阵一定是对角矩阵吗？举一个例.
+  \item 若表征角动量 $\hat{J}_1$ 的量子数为 $j_1$，表征角动量 $\hat{J}_2$ 的量子数为 $j_2$，求两个角动量之和的量子数的取值.
+  \item 写一个量子相干叠加态，写一个量子纠缠态（都可以用 ket-bra 表示）.
+  \item 若 $\hat{p}_x=-\ii\hbar\dfrac{\partial}{\partial x}$，则 $[x,\hat{p}_x]=\ii\hbar$？请证明之.
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{二、计算题（共 120 分）}
+
+1. （15 分）氢原子处于基态 $\varphi(r)=\dfrac{1}{\sqrt{\pi a^3}}e^{-r/a}$，计算 $\Delta x\Delta p_x$，并检测不准关系.
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+2. （20 分）设氢原子处于状态
+\[\psi(r,\theta,\varphi)=\frac{1}{2}R_{21}(r)Y_{10}(\theta,\varphi)-\frac{\sqrt{3}}{2}R_{21}(r)Y_{1,-1}(\theta,\varphi)\]
+求氢原子能量、角动量平方及角动量 $z$ 分量的可能值，这些可能值出现的几率和这些力学量的平均值. 提示：氢原子的能级为 $E_2=-\dfrac{\mu e_s^2}{2\hbar^2 n^2}=-\dfrac{\mu e_s^2}{8\hbar^2}$（原卷如此，分子中应为 $\mu e_s^4$）.
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+3. （20 分）求 $\sigma_x=\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ 与 $\sigma_y=\begin{pmatrix} 0 & -\ii \\ \ii & 0 \end{pmatrix}$ 在 $\sigma_z$ 表象中的本征值与对应的本征矢.
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+4. （15 分）自旋 $s=1/2$，并且具有自旋磁矩 $\hat{\vec{M}}=\mu_0\vec{\hat{S}}$ 的粒子处于沿 $x$ 方向的均匀磁场 $\vec{B}$ 中，已知 $t=0$ 时刻粒子的 $s_z=\hbar/2$，求在以后任意时刻 $t$ 发现粒子具有 $s_y=\pm\hbar/2$ 的几率.
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+5. （15 分）求在一维短程势 $V(x)=-V_0\delta(x)$ 中质量为 $m$ 的粒子的束缚能.
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+6. （15 分）一粒子在一维势场
+\[U(x)=\begin{cases} \infty, & x<0, \\ 0, & 0\le x\le a \\ \infty, & x>a \end{cases}\]
+中运动，求粒子的能级和对应的波函数.
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+7. （20 分）一带电粒子被约束在简谐振子势 $V=\dfrac{1}{2}kx^2$ 内，系统处于一常数外电场中，试计算基态能级移动（准确到 $E^2$ 级）.
+
+\medskip
+\noindent ** 可能需要用到的积分公式 **
+\begin{wen}[label=\arabic*)]
+  \item $\displaystyle\int_0^\infty e^{-ax^2}\dd x=\frac{1}{2}\sqrt{\frac{\pi}{a}}$
+  \item $\displaystyle\int_0^\infty x^{2n}e^{-ax^2}\dd x=\frac{(2n-1)!!}{2^{n+1}}\sqrt{\frac{\pi}{a^{2n+1}}}$
+  \item $\displaystyle\int_0^\infty x^{2n+1}e^{-ax^2}\dd x=\frac{n!}{2a^{n+1}}$
+  \item 提示：积分 $\displaystyle\int_0^\infty x^n e^{-ax}\dd x$ 可以从公式 3) 导出，
+  \item $\displaystyle\nabla^2=\frac{1}{r^2}\left[\frac{\partial}{\partial r}\left(r^2\frac{\partial}{\partial r}\right)+\frac{1}{\sin\theta}\frac{\partial}{\partial\theta}\left(\sin\theta\frac{\partial}{\partial\theta}\right)+\frac{1}{\sin^2\theta}\frac{\partial^2}{\partial\varphi^2}\right]$
+  \item 微扰中能量的一级修正：
+  \[E_k^{(1)}=H'_{kk}=\bra{\psi_k^{(0)}}H'\ket{\psi_k^{(0)}}\]
+  微扰中能量的二级修正：
+  \[E_k^{(2)}=\sum_{n\ne k}\frac{|H'_{nk}|^2}{E_k^{(0)}-E_n^{(0)}}\]
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}
