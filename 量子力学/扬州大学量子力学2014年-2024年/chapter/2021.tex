@@ -1,0 +1,84 @@
+% =====================================================================
+%  扬州大学 2021 年量子力学真题
+%  来源：分类后原件/扬州大学/量子力学/扬州大学量子力学.pdf
+%  原始截图：原始截图/qz2021_p1.png, 原始截图/qz2021_p2.png
+% =====================================================================
+\yearhead{2021}
+\begin{timu}
+
+% ---------- 第 1 题 ----------
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（25 分）根据德布罗意假说，一切实物粒子都具有波动性。
+\begin{wen}[label=\arabic*.]
+  \item 写出德布罗意关系式子，并说明实物粒子的粒子性大小和波动性大小之间有怎样的关系？
+  \item 若有一颗质量为 $10^{-6}$ 克的尘埃作自由运动，速度为 $10\ \mathrm{m/s}$。试计算它的德布罗意波长。
+  \item 估算：(2) 中尘埃颗粒的德布罗意频率为多少？（已知：普朗克常数 $h = 6.64 \times 10^{-34}\ \mathrm{J\cdot s}$，光速 $c = 3.0 \times 10^8\ \mathrm{m/s}$。）
+\end{wen}
+\end{minipage}\vfill
+
+% ---------- 第 2 题 ----------
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（25 分）束缚态的意思是粒子被束缚在有限的范围内运动，无穷远处出现的概率为零。今有一粒子在一维有限深势阱
+\[
+  U(x) = \begin{cases}
+    U_0 > 0, & |x| > a \\
+    0,       & |x| \le a
+  \end{cases}
+\]
+中运动，
+\begin{wen}[label=\arabic*.]
+  \item 求：当粒子能量分别为 $E > U_0$ 和 $E < U_0$ 两种情况下，在阱外即 $|x| > a$ 区间，粒子的波函数形式；
+  \item 讨论说明：为什么 $E > U_0$ 时不可能有束缚态，$E < U_0$ 时才可能存在束缚态？
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+% ---------- 第 3 题 ----------
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（25 分）根据量子力学的基本假设，状态确定时，测量微观粒子的某个力学量，测量值一般是随机的。
+\begin{wen}[label=\arabic*.]
+  \item 问：在什么情况下，测量一个力学量，测量值是确定的？
+  \item 问：在什么情况下，同时测量两个力学量，测量值都是确定的？这时候，两个力学量算符的对易关系如何？
+  \item 问：状态确定时，力学量的期望值是否确定？为什么？
+  \item 问：对于一个由大量微观粒子组成的宏观系统，它力学量的测量值一般是确定的。解释这是为什么？
+  \item 若已知本征方程 $\hat{F}\phi_n = F_n\phi_n$，描述体系状态的归一化波函数为 $\psi = \sum_n c_n\phi_n$。证明：期望值公式 $\overline{F} = \displaystyle\int \psi^*\hat{F}\psi\,\dd\tau$。
+\end{wen}
+\end{minipage}\vfill
+
+% ---------- 第 4 题 ----------
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（25 分）根据量子力学的假设，力学量算符应该是厄米算符。
+\begin{wen}[label=\arabic*.]
+  \item 问：为什么力学量算符应该是厄米算符？
+  \item 以 $\hat{F}$ 为例，写出算符厄米性质的表达式，包括积分形式的和矩阵形式的。
+  \item 判断：下列算符是否是厄米算符，其中 $\hat{A}$ 和 $\hat{B}$ 都是厄米算符并且不对易。
+  \[
+    \begin{pmatrix} \ii & 0 \\ 0 & -\ii \end{pmatrix},\quad
+    \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix},\quad
+    \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix},\quad
+    \begin{pmatrix} 0 & \ii \\ \ii & 0 \end{pmatrix},\quad
+    \hat{A} + \hat{B},\quad \hat{A}\hat{B}
+  \]
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+% ---------- 第 5 题 ----------
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（25 分）已知两个互为转置共轭的算符 $\hat{A}$ 和 $\hat{A}^+$ 的对易关系为 $[\hat{A}, \hat{A}^+] = 1$，有算符 $\hat{N} = \hat{A}^+\hat{A}$，且有本征方程 $\hat{N}\phi_n = n\phi_n$，$n = 0, 1, 2, \cdots$。
+\begin{wen}[label=\arabic*.]
+  \item 求对易关系：$[\hat{A}, \hat{N}] = ?$，$[\hat{A}^+, \hat{N}] = ?$
+  \item 证明：若 $\Phi = \hat{A}\phi_n$，$\Psi = \hat{A}^+\phi_n$，则 $\hat{N}\Phi = (n - 1)\Phi$，$\hat{N}\Psi = (n + 1)\Psi$。
+\end{wen}
+\end{minipage}\vfill
+
+% ---------- 第 6 题 ----------
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（25 分）已知算符 $\hat{S}_x = \dfrac{\hbar}{2}\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$。
+\begin{wen}[label=\arabic*.]
+  \item 求：$\hat{S}_x$ 的本征值和归一化的本征函数；
+  \item 求：$\hat{S}_x^2$ 的本征值和归一化的本征函数。
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}
