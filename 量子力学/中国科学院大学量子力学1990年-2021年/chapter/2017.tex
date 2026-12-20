@@ -1,0 +1,120 @@
+% 来源：分类后原件/中国科学院大学/量子力学/中科院811量子力学考研1990-2021历年真题及近期解析.pdf
+% 原始截图：原始截图/qz2017_p1.png、qz2017_p2.png
+
+\yearhead{2017}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（共 30 分）一个粒子在一维无限深势阱
+\[
+  V(x) = \begin{cases}
+    0, & 0 < x < a \\
+    \infty, & x < 0,\; x > a
+  \end{cases}
+\]
+中运动，其势阱内定态波函数 $\psi_n(x) = \sqrt{\dfrac{2}{a}}\sin\dfrac{n\pi x}{a}$。设 $t = 0$ 时刻粒子势阱内波函数为 $\Psi(x, 0) = Ax(a - x)$
+\begin{wen}
+  \item 求片一化常数 $A$。
+  % 存疑：原卷“归一化”误印作“片一化”。
+  \item 求 $t > 0$ 时刻粒子的波冰数 $\Psi(x, t)$。
+  % 存疑：原卷“波函数”误印作“波冰数”。
+  \item 求 $t > 0$ 时刻粒子处于系统基态及坐一激发态的概率。
+  % 存疑：原卷“第一激发态”误印作“坐一激发态”。
+  \item 计算 $t > 0$ 时刻粒子位置舟平均值。（提示：$\sum_{m=1}^{\infty}\dfrac{1}{(2m-1)^6} = \dfrac{\pi^6}{960}$）
+  % 存疑：原卷“的平均值”误印作“舟平均值”。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（共 30 分）一个能量为 $E$ 的粒子，沿 $x$ 轴从左侧入射。阶梯势垒为
+\[
+  V(x) = \begin{cases}
+    0, & x < 0 \\
+    V_a, & 0 < x < a \\
+    V_b, & x > a
+  \end{cases}
+\]
+% 原图：原始截图/qz2017_p1.png
+\begin{figbox}[scale=0.85]
+  \draw[ax] (-1.6,0) -- (3.2,0) node[below] {$x$};
+  \draw[ax] (0,0) -- (0,2.2);
+  \draw[thick] (0,0) -- (0,2.0) -- (1.0,2.0) -- (1.0,1.2) -- (2.8,1.2);
+  \draw[dashl] (1.0,1.2) -- (1.0,0);
+  \node[below] at (0,-0.05) {$0$};
+  \node[below] at (1.0,-0.05) {$a$};
+  \node[lbl] at (0.5,0.65) {$V_a$};
+  \node[lbl] at (1.7,0.5) {$V_b$};
+  \draw[ax] (-1.5,1.5) -- (-0.7,1.5);
+  \node[above,smlbl] at (-1.1,1.5) {$E$};
+\end{figbox}
+\begin{wen}
+  \item 取入射波函数为 $\psi_1(x) = e^{\ii k_1 x}$，$k_1 = \sqrt{\dfrac{2mE}{\hbar^2}}$，求入射粒子流密度。
+  \item 选择题：若 $E = V_b$，透射系数 $T$ 是多少？
+
+  (A) $1$；\quad (B) $0 < T < 1$；\quad (C) $0$.
+  \item 选择题：要增大透射系数 $T$，以下哪种做法是正确的？
+
+  (A) $V_b = E$，减小 $V_a$ 但保持 $V_b < V_a$；
+
+  (B) 减小 $V_b$（$V_b < E$），但保持 $V_a$ 不变；
+
+  (C) $V_b = E$，减小 $V_a$ 使 $V_a < V_b$；
+  \item 选择题：设 $E > V_b$，反射波函数为 $\psi_r(x) = Be^{-\ii k_1 x}$，透射波函数为 $\psi_t(x) = Ce^{\ii k_2 x}$，其中 $k_1 = \sqrt{\dfrac{2mE}{\hbar^2}}$，$k_2 = \sqrt{\dfrac{2m(E-V_b)}{\hbar^2}}$。问透射系数是多少？
+
+  (A) $|C|^2$；\quad (B) $1 - |B|^2$；\quad (C) 以上都不是.
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（共 30 分）
+\begin{wen}
+  \item 设质量为 $m$ 的粒子在一维势场 $V(x)$ 中运动，试证明 Ehrenfest 定理：
+  \[
+    \begin{cases}
+      \dfrac{\dd}{\dd t}\expv{x} = \dfrac{\expv{p}}{m} \\[1.2ex]
+      \dfrac{\dd}{\dd t}\expv{p} = -\expv{\dfrac{\partial V}{\partial x}}
+    \end{cases}
+  \]
+  其中，$\expv{F} = \int \psi^*(x,t) F(x,p) \psi(x,t)\,\dd x$ 表示算符 $F$ 的平均值。
+  \item 设二维各向异性谐振子在均匀电场 $\mathcal{E}_x$、$\mathcal{E}_y$ 中运动，哈密顿量为
+  \[
+    H = \frac{p_x^2}{2m} + \frac{p_y^2}{2m} + \frac{1}{2}m\omega_x^2 x^2 + \frac{1}{2}m\omega_y^2 y^2 - q(\mathcal{E}_x x + \mathcal{E}_y y)
+  \]
+  % 存疑：原卷哈密顿量公式中 H 误印作 II，第一个“+”误印作“\div”。
+  其中 $q$ 为粒子电荷。试写出无电场情形下体系的束缚态能级，并以 $q$ 为参数用 H-F 定理计算存在电场情形下体系的束缚态能级。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（共 30 分）设哈密顿算符的矩阵表示为 $H = H_0 + \lambda H'$，
+\[
+  H_0 = \begin{pmatrix} E_1 & 0 \\ 0 & E_2 \end{pmatrix}, \quad
+  H' = \begin{pmatrix} 0 & \ii a \\ -\ii a & 0 \end{pmatrix},
+\]
+其中 $E_1 < E_2$，$\left|\dfrac{\lambda a}{E_2 - E_1}\right| \ll 1$。
+\begin{wen}
+  \item 以 $\lambda H'$ 作为微扰，用微扰论求 $H$ 的准确至二级的本征值以及准确至一级的归一化本征矢。
+  \item 精确求解 $H$ 的本征值，并与近似结果比较。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（共 30 分）电子 $1$ 和 $2$ 分别局域于两个空间格点上。设体系哈密顿量为
+\[
+  H = -2C\left(s_x^{(1)}s_x^{(2)} + s_y^{(1)}s_y^{(2)}\right)
+\]
+其中，$\vec{s}^{(i)}$（$i = 1, 2$）为自旋算符，$C$ 是一个常数。令 $\hbar = 1$。
+% 存疑：原卷作 \vec{s}^{(1)}(i=1,2)，疑为 \vec{s}^{(i)}(i=1,2) 之误。
+\begin{wen}
+  \item 写出体系的总自旋 $\vec{s} = \vec{s}^{(1)} + \vec{s}^{(2)}$ 的平方算符 $\vec{s}^2$ 和 $s_z = s_z^{(1)} + s_z^{(2)}$ 的可取值。
+  \item 用 $\vec{s}^2$ 和 $s_z$ 表示体系的哈密顿量
+  \item 求出体系所有能级的能量。
+  \item 沿 $z$ 方向施加一磁场，强度为 $B$，求出体系所有能级的能量。
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}
