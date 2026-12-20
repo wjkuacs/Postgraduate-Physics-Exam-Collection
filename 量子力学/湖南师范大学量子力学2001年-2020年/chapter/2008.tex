@@ -1,0 +1,79 @@
+% =====================================================================
+%  湖南师范大学 2008 年量子力学真题
+%  来源：原始截图/qz2008_p1.png、qz2008_p2.png（2 页）
+% =====================================================================
+\yearhead{2008}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一、填空题（20 分）
+\begin{wen}[label=\arabic*.]
+  \item 在量子力学中，体系的量子态用希尔伯特空间中的（\underline{\qquad}）来描述，而力学量用（\underline{\qquad}）来描述，力学量算符必为（\underline{\qquad}）算符，以保证其（\underline{\qquad}）为实数，当体系进行某一力学量测量时，测量结果一般来说是不确定的，因而只能获得该力学量的（\underline{\qquad}）值.
+  \item 在量子力学中，一个力学量是否是守恒量只取决于（\underline{\qquad}）的性质，也就是说，决定于该力学量是否与体系的（\underline{\qquad}）对易，而与该体系的（\underline{\qquad}）无关；一个力学量是否具有确定值，只决定于体系的（\underline{\qquad}），也就是说，决定于体系是否处于该力学量的（\underline{\qquad}），无论该力学量是否是守衡量（注：原卷如此，应为“守恒量”）.
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+二、名词解释（30 分）
+\begin{wen}[label=\arabic*.]
+  \item 波函数
+  \item 量子态的叠加原理
+  \item 海森堡测不准关系
+  \item 全同粒子
+  \item 全同性原理
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+三、证明题（50 分）
+\begin{wen}[label=\arabic*.]
+  \item 如果 $\psi_1(x, t)$ 和 $\psi_2(x, t)$ 是同一个 Schr\"odinger 方程的两个解，则 $C_1\psi_1(x, t) + C_2\psi_2(x, t)$ 也是该 Schr\"odinger 方程的解.
+  \item 对于质量为 $m$ 由波函数 $\psi(r, t)$ 描述的粒子，可定义几率密度 $\omega(r, t) = \psi^*(r, t)\psi(r, t)$ 和几率流密度 $\vec{J} = \frac{\ii\hbar}{2m}(\psi\nabla\psi^* - \psi^*\nabla\psi)$，证明：$\frac{\partial\omega}{\partial t} + \nabla\cdot\vec{J} = 0$.
+  \item 设 $\vec{A}$ 和 $\vec{B}$ 是与 Pauli 算符 $\vec{\sigma}$ 对易的任何两个矢量算符，证明：$(\vec{\sigma}\cdot\vec{A})(\vec{\sigma}\cdot\vec{B}) = \vec{A}\cdot\vec{B} + \ii\vec{\sigma}\cdot(\vec{A}\times\vec{B})$.
+  \item 如果势函数 $V(\vec{r})$ 可以写成一元函数之和 $V(\vec{r}) = V_1(x) + V_2(y) + V_3(z)$，则不含时 Schr\"odinger 方程可以分解为如下形式的一维方程组：
+  \[
+    \begin{cases}
+      \frac{\dd^2\psi_1(x)}{\dd x^2} + \frac{2m}{\hbar^2}\left[E_x - V_1(x)\right]\psi_1(x) = 0 \\
+      \frac{\dd^2\psi_2(y)}{\dd y^2} + \frac{2m}{\hbar^2}\left[E_y - V_2(y)\right]\psi_2(y) = 0 \\
+      \frac{\dd^2\psi_3(z)}{\dd z^2} + \frac{2m}{\hbar^2}\left[E_z - V_3(z)\right]\psi_3(z) = 0
+    \end{cases}
+  \]
+  其中，$E = E_x + E_y + E_z$ 为体系总能量.
+  \item 已知线性谐振子的坐标和动量可用产生和湮灭算符表示为
+  \[
+    \hat{x} = \sqrt{\frac{\hbar}{2m\omega}}\left(\hat{a} + \hat{a}^+\right), \quad \hat{p} = -\ii\sqrt{\frac{\hbar m\omega}{2}}\left(\hat{a} - \hat{a}^+\right)
+  \]
+  试证明谐振子真空态 $\ket{0}$ 是坐标和动量算符的最小测不准态.
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+四、（15 分）设粒子处于一维有限深方势阱中（注：原卷文字“有限深方势阱”与所给势函数不符，疑为“无限深方势阱”之误），$V(x) = \begin{cases} 0 & 0 < x < a \\ \infty & x < 0, x > a \end{cases}$，求粒子的能级 $E_n$ 和归一化 $\psi_n(x)$.
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+五、（15 分）设非简谐振子的哈密顿量为 $\hat{H} = \hat{H}_0 + \hat{H}'$，
+\[
+  \hat{H}_0 = -\frac{\hbar^2}{2\mu}\frac{\dd^2}{\dd x^2} + \frac{1}{2}\mu\omega^2 x^2
+\]
+$\hat{H}' = \beta x$，其中 $\beta$ 为实数，试用微扰论求其能量本征值（准确到二级近似）和本征函数（准确到一级近似）.
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+六、（20 分）设氢原子的状态是
+\[
+  \psi = \begin{pmatrix}
+    \frac{1}{3}R_{32}(r)Y_{21}(\theta, \varphi) - \frac{1}{3}R_{32}(r)Y_{2,-1}(\theta, \varphi) \\
+    \frac{\sqrt{7}}{3}R_{32}(r)Y_{22}(\theta, \varphi)
+  \end{pmatrix}
+\]
+\begin{wen}[label=\arabic*.]
+  \item 求轨道角动量 $z$ 分量 $\hat{L}_z$ 的可能值及其概率和平均值；
+  \item 求自旋动量 $x$ 分量 $\hat{S}_x$ 的可能值及其概率和平均值.
+\end{wen}
+\end{minipage}\vfill
+\end{timu}
