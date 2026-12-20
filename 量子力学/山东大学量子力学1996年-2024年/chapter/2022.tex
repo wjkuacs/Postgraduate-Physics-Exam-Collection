@@ -1,0 +1,87 @@
+% =====================================================================
+%  山东大学 2022 年量子力学真题
+%  来源：原始截图/qz2022_p1.png
+% =====================================================================
+\yearhead{2022}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一个粒子在一维无限深势阱中运动，粒子的质量为 $m$，势阱的宽度为 $L = a$。该粒子在势阱中的波函数
+\[
+  \psi(x) = \begin{cases}
+    Ax, & x \in [0, a/2) \\
+    A(a-x), & x \in [a/2, a] \\
+    0, & x \notin [0, a]
+  \end{cases}
+\]
+求：
+\begin{wen}
+  \item 粒子的波函数 $\psi(x)$ 在其本征态下的展开；
+  \item 粒子处于基态的概率；
+  \item 粒子的平均能量 $\expv{E}$。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一维有限深方势阱
+\[
+  V(x) = \begin{cases}
+    0; & x \notin [0, L] \\
+    -V_0; & x \in [0, L]
+  \end{cases}
+\]
+中，有一能量 $E > 0$ 的粒子从 $x < 0$ 处入射，求：
+\begin{wen}
+  \item 粒子的透射系数 $T$；
+  \item 粒子的反射系数 $R$；
+  \item 当粒子的透射系数 $T = 1$ 时，粒子的能量 $E$。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+在一维谐振子势
+\[
+  V(x) = \frac{1}{2}m\omega^2 x^2
+\]
+中，有一个微扰
+\[
+  H' = \lambda\omega(x\hat{p} + \hat{p}x)
+\]
+求能级至二级近似和波函数至一级近似。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+有一演化算符 $\hat{P} = \sum_n \ketbra{n}{n}$（注：原卷称“演化算符”，实为完备性/投影算符形式）和一个波函数 $\psi(x)$，且已知
+\[
+  \int \psi_k(x')\psi_k(x)\,\dd x = \delta(x' - x)
+\]
+（注：原卷积分未标共轭星号及对 $k$ 求和/积分。）其中 $\{\ketbra{n}{n}\}$ 是归一化的，证明：
+\begin{wen}
+  \item $\hat{P}$ 是厄米算符；
+  \item $(x\hat{P})_{mm} = \sum_k x_{mk}(\hat{P})_{kn}$（注：原卷左端下标印作 $mm$，疑为 $mn$）。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一粒子在磁场中运动，哈密顿量
+\[
+  \hat{H} = \frac{eB}{mc}\hat{S}_x = \frac{eB\hbar}{2mc}\hat{\sigma}_x
+\]
+$t=0$ 时粒子处在沿 $Z$ 方向自旋向上的状态，取 $\hbar = 1$，求：
+\begin{wen}
+  \item $t$ 时刻粒子沿 $Z$ 轴自旋向上的概率；
+  \item $t$ 时刻 $S_x, S_y, S_z$ 的平均值。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+两粒子自旋均为 $1/2$，相互作用的哈密顿量 $\hat{H} = \lambda\vec{S}_1 \cdot \vec{S}_2$，粒子 $1$ 自旋向上，粒子 $2$ 自旋向下，求：
+\begin{wen}
+  \item 系统的能级；
+  \item 两粒子均自旋向上的概率；
+  \item 总自旋为 $S = 0$ 或 $S = 1$ 的概率。
+\end{wen}
+\end{minipage}\vfill
+\end{timu}

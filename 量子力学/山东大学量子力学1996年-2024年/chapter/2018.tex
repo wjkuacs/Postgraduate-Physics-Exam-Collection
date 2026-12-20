@@ -1,0 +1,81 @@
+% =====================================================================
+%  山东大学 2018 年量子力学真题
+%  来源：原始截图/qz2018_p1.png -- qz2018_p2.png
+% =====================================================================
+\yearhead{2018}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（计算，共 25 分）已知一维运动的粒子在态 $\psi(x)$ 中坐标 $x$ 和动量 $\hat{p}$ 的平均值分别为 $x_0$ 和 $p_0$，求在态 $\varphi(x) = e^{\frac{\ii p_0 x}{\hbar}}\psi(x + x_0)$ 中 $x$ 和 $\hat{p}$ 的平均值。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（计算，共 25 分）一维无限深方势阱，质量为 $\mu$ 的粒子在一维无限深方势阱中运动，势阱表示为
+\[
+  V(x) = \begin{cases} 0; & x \in (0, a) \\ \infty; & x \notin (0, a) \end{cases}
+\]
+\begin{wen}
+  \item 求解能量本征值 $E_n$ 和归一化的本征函数 $\psi_n(x)$；
+  \item 若已知 $t=0$ 时，该粒子态为 $\psi(x,0) = \frac{1}{\sqrt{2}}(\psi_1(x) + \psi_2(x))$，求 $t$ 时刻该粒子的波函数；
+  \item 求 $t$ 时刻测量到粒子的能量分别为 $E_1$ 和 $E_2$ 的几率；
+  \item 求 $t$ 时刻粒子的平均位置 $\expv{x}$ 和平均能量 $\expv{E}$。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（证明，共 25 分）定义角动量升降算符 $\hat{J}_{\pm} = \hat{J}_x \pm \ii\hat{J}_y$
+\begin{wen}
+  \item 证明算符 $\hat{J}_{+}\hat{J}_{-}$ 与 $\hat{J}_{-}\hat{J}_{+}$ 的厄米性，并求出它们的本征态与本征值；
+  \item 若力学量算符 $\hat{F}$ 满足对易关系 $[\hat{F}, \hat{J}_\mu] = 0$（$\mu = x, y, z$），试证：$\hat{F}$ 在 $\hat{J}^2, \hat{J}_z$ 共同本征态上的平均值与磁量子数无关。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（计算，共 25 分）粒子束缚在一维势场 $V(x)$ 中运动，能级为 $E_n^0$（$n = 1, 2, 3\cdots$），本征波函数为 $\ket{n}$，受到微扰 $H' = \frac{\lambda}{\mu}\hat{p}_x$ 的作用，其中 $\mu$ 是粒子质量，$\lambda$ 是常数，$p_x$ 为粒子动量，
+\begin{wen}
+  \item 证明：
+  \[
+    \bra{n}\hat{p}_x\ket{m} = \frac{\ii\mu}{\hbar}(E_n^0 - E_m^0)\bra{n}x\ket{m}
+  \]
+  \item 由此推导：
+  \[
+    \sum_n (E_n^0 - E_m^0)^2 |\bra{n}x\ket{m}|^2 = \frac{\hbar^2}{\mu^2}\bra{m}\hat{p}_x^2\ket{m}
+  \]
+  \item 证明：
+  \[
+    \sum_n (E_n^0 - E_m^0) |\bra{n}x\ket{m}|^2 = \frac{\hbar^2}{2\mu}
+  \]
+  \item 在二级近似下，证明第 $n$ 个能级能量表示为：
+  \[
+    E_n = E_n^0 - \frac{\lambda^2}{2\mu}
+  \]
+\end{wen}
+（提示：$[x, H_0] = \frac{\ii\hbar}{\mu}\hat{p}_x$）
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（计算题，共 25 分）假设两自旋系统的哈密顿量为 $\hat{H} = B(\hat{\sigma}_{1z} + \hat{\sigma}_{2z}) + J\hat{\vec{\sigma}}_1 \cdot \hat{\vec{\sigma}}_2$。指标 $1$ 表示自旋 $1$，指标 $2$ 表示自旋 $2$。两自旋波函数可表示为自旋 $1$ 与自旋 $2$ 直积的形式：
+\[
+  \chi_1 = \ket{+}\ket{+},\quad \chi_2 = \ket{-}\ket{-},\quad \chi_3 = \ket{+}\ket{-},\quad \chi_4 = \ket{-}\ket{+}
+\]
+\begin{wen}
+  \item 求在此表示下，哈密顿量 $\hat{H}$ 的矩阵表示：$H_{ij} = \bra{i}\hat{H}\ket{j}$；
+  \item 波函数可表示为
+  \[
+    \psi = a\chi_1 + b\chi_2 + c\chi_3 + d\chi_4 = \begin{pmatrix} a \\ b \\ c \\ d \end{pmatrix}
+  \]
+  求解 $\hat{H}$ 的本征值与本征函数；
+  \item 假设 $B = 0, J > 0$，求两自旋系统的基态能级对应的基态波函数。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（计算题，共 25 分）两个无相互作用的粒子置于一维无限深方势阱（$0 < x < a$）中。对于以下两种情况，写出两粒子体系可能具有的两个最低能量值，相应的简并度，以及上述能级对应的所有二粒子波函数：
+\begin{wen}
+  \item 两个自旋为 $1/2$ 的可区分粒子；
+  \item 两个自旋为 $1/2$ 的全同粒子。
+\end{wen}
+\end{minipage}\vfill
+\end{timu}

@@ -1,0 +1,80 @@
+% =====================================================================
+%  山东大学 2023 年量子力学真题
+%  来源：原始截图/qz2023_p1.png
+% =====================================================================
+\yearhead{2023}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+$\psi(x) = Ae^{-kx^2}$，求：
+\begin{wen}
+  \item 归一化常数 $A$；
+  \item 满足薛定谔方程，其解为 $E$，求势函数 $V(x)$；
+  \item 位置平均值 $\expv{x}$ 和位置不确定度 $\Delta x$；
+  \item 动量平均值 $\expv{p}$ 和动量不确定度 $\Delta p$。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+已知哈密顿量 $H = \frac{p^2}{2m} - eE\cos(\omega t)x$，在 $t=0$ 时刻，$H, p, x$ 的期望值分别为 $\expv{H_0}, \expv{P_0}$ 和 $\expv{x_0}$，求：
+\begin{wen}
+  \item $H(t)$ 的期望值；
+  \item 动量 $p(t)$ 的表达式；
+  \item 位置 $x(t)$ 的表达式；
+  \item 动量平均值 $\expv{p}$ 和动量不确定度 $\Delta p$。（注：原卷此问与第 1 题第 (4) 问文字相同，疑为排版重复。）
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+已知角动量算符在 $(\hat{L}^2, \hat{L}_z)$ 表象中的矩阵表示：
+\[
+  \hat{L}_x = \frac{\hbar}{\sqrt{2}}\begin{pmatrix} 0 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix}, \qquad
+  \hat{L}_z = \hbar\begin{pmatrix} 1 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & -1 \end{pmatrix}
+\]
+求：
+\begin{wen}
+  \item $\hat{L}_y$ 在 $(\hat{L}^2, \hat{L}_z)$ 表象下的表达式；
+  \item 令 $\hat{L}_\theta = \cos\theta\,\hat{L}_x + \sin\theta\,\hat{L}_y$，求 $\hat{L}_\theta$ 的本征值与本征态，并给出从 $(\hat{L}^2, \hat{L}_z)$ 到 $(\hat{L}_\theta^2, \hat{L}_z)$（注：原卷如此，疑为 $(\hat{L}^2, \hat{L}_\theta)$）的变换矩阵 $S$；
+  \item 已知在态 $\ket{\psi}$ 中，$\hat{L}_z$ 的平均值为 $0$，求 $\hat{L}_\theta$ 的平均值的取值范围。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+已知 $\psi(\vec{r})$ 为氢原子波函数，且 $\hat{L}_x\psi(\vec{r}) = -\hbar\psi(\vec{r})$，
+\begin{wen}
+  \item 求 $\braket{\psi_{100}}{\psi(\vec{r})}$；
+  \item 求 $\bra{\psi(\vec{r})}\hat{H}\ket{\psi(\vec{r})}$ 并求氢原子最低能量；
+  \item 求 $[\hat{L}_x, \hat{L}_y\hat{L}_z]$（注：原卷印作 $[\hat{L}_x, \hat{L}_y\hat{L}_z]$）并求出角动量 $z$ 分量的不确定度 $\Delta L_z = \sqrt{\expv{\hat{L}_z^2} - \expv{\hat{L}_z}^2}$。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+$I$ 为单位矩阵，由厄密矩阵 $r_i, r_j \cdots$（$i, j = 1, 2, 3$），已知 $r_i r_j + r_j r_i = 2\delta_{ij} I$，
+\begin{wen}
+  \item 求迹 $\mathrm{tr}\,r_i$，并求出矩阵的逆；
+  \item 求 $r_i$ 的本征值，及其行列式 $\det r_i$；
+  \item 任意矩阵 $M$ 可由 $r_i$（$i=1,2,3$）和单位矩阵 $I$ 组成：$M = C_0 I + \sum_{i=1}^{3} C_i r_i$，求 $C_0, C_i$（用 $M$ 与 $r_i$ 的乘积表示）。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\begin{wen}
+  \item 证明非简并微扰的一级近似能量 $\Delta E = \bra{\psi}\hat{H}'\ket{\psi}$；
+  \item 一维无限深势阱中存在如图微扰，求第一、二个能级的一级能量近似。
+\end{wen}
+% 原图：原始截图/qz2023_p1.png
+\begin{figbox}
+  \draw[ax] (-0.9,0) -- (3.6,0);
+  \draw[ax] (0,-0.2) -- (0,2.5);
+  \draw[line width=0.8pt] (0,0) -- (2.2,1.9);
+  \draw[line width=0.8pt] (2.2,0) -- (2.2,2.5);
+  \node[lbl,below left] at (0,-0.02) {$O$};
+  \node[lbl,below] at (2.2,-0.05) {$a$};
+  \node[lbl,left] at (2.18,1.9) {$V_0$};
+  \node[lbl,left] at (-0.15,1.8) {$\infty$};
+  \node[lbl,right] at (2.35,1.8) {$\infty$};
+\end{figbox}
+\end{minipage}\vfill
+\end{timu}

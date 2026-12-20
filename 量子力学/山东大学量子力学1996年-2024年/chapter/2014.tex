@@ -1,0 +1,72 @@
+% =====================================================================
+%  山东大学 2014 年量子力学真题
+%  来源：原始截图/qz2014_p1.png
+% =====================================================================
+\yearhead{2014}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（证明题，共 25 分）对一个系统，物理量算符 $\hat{A}$ 与 $\hat{H}$ 不对易，其有本征值为 $a_1, a_2$，相应的本征态为
+\[
+  \phi_1 = \frac{u_1 + u_2}{\sqrt{2}}, \qquad \phi_2 = \frac{u_1 - u_2}{\sqrt{2}}
+\]
+这里的 $u_1, u_2$ 为 $\hat{H}$ 的本征函数，相应的本征值为 $E_1$ 与 $E_2$，若系统的初态为 $\phi_1(t=0)$，证明 $\hat{A}$ 在 $t$ 时刻的平均值为
+\[
+  \expv{\hat{A}} = \frac{a_1 + a_2}{2} + \frac{a_1 - a_2}{2} \cos\frac{(E_1 - E_2)t}{\hbar}.
+\]
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（计算，共 25 分）一个质量为 $\mu$ 的粒子在某势场 $V(\varphi)$ 的约束下作圆周（周长为 $L$）运动，如果还存在 $\delta$ 函数势 $V(\varphi) = a\delta(R(\varphi - \pi))$，请求出系统所有能级和相应的归一化波函数。
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（计算，共 25 分）粒子处于状态
+\[
+  \psi(x) = \left(\frac{1}{2\pi\xi^2}\right)^{\frac{1}{2}} \exp\left(\frac{1}{\hbar}p_0 x - \frac{x^2}{4\xi^2}\right)
+\]
+（注：原卷指数中 $\frac{1}{\hbar}p_0 x$ 疑漏虚数单位 $\ii$；归一化指数原卷印作 $\frac{1}{2}$，疑为 $\frac{1}{4}$。）
+
+式中：$\xi$ 为常量，求粒子的动量平均值，并计算测不准关系 $\overline{(\Delta x)^2} \cdot \overline{(\Delta p)^2} = ?$
+
+备用公式：
+\[
+  \int_{-\infty}^{\infty} e^{-ax^2}\,\dd x = \sqrt{\frac{\pi}{a}}, \qquad
+  \int_{-\infty}^{\infty} x^{2n} e^{-x^2/a^2}\,\dd x = \sqrt{\pi}\,\frac{(2n)!}{n!}\left(\frac{a}{2}\right)^{2n+1}
+\]
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（计算，共 25 分）考虑处于长为 $0.1\ \mathrm{nm}$ 的“一维盒子”中的一个电子。
+\begin{wen}
+  \item 求前 $4$ 个波函数并绘草图（将波函数归一化）。
+  \item 计算对应的 $4$ 个能级并画出能级图。
+  \item 在 $t=0$ 时，粒子处于 $n=1$ 的态。此时突然加上一个的 $V_0 = -10^4\ \mathrm{eV}$，宽度为 $10^{-12}\ \mathrm{cm}$，中心在 $a/2$ 的方势阱，保持 $5\times 10^{-18}\ \mathrm{s}$ 后撤去。在这个微扰移掉后，体系被发现处于 $n=2, n=3, n=4$ 态的概率是多少（势阱的高度和宽度对于中子与电子相互作用是特征性的）？注意：可用所画的图帮助估计有关的矩阵元。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（计算题，共 25 分）两个自旋为 $1/2$ 的非全同粒子体系。以 $\ket{+}, \ket{-}$ 分别代表自旋向上，下两个量子态。在 $t=0$ 时体系波函数为
+\[
+  \ket{\psi(0)} = \frac{1}{2}\ket{++} + \frac{1}{2}\ket{+-} + \frac{1}{\sqrt{2}}\ket{--}
+\]
+体系的哈密顿量为
+\[
+  \hat{H} = \omega_1 \hat{S}_{1z} + \omega_2 \hat{S}_{2z}
+\]
+\begin{wen}
+  \item 求 $t$ 时刻波函数；
+  \item 求 $t$ 时刻的平均值：$\expv{s_{1x}}$ 与 $\expv{s_{1y}}$。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（计算题，共 25 分）设有一个质量为 $m$，能量为 $E$ 的粒子在球对称势 $B\delta^3(r-a)$ 上散射，其中 $B$ 和 $a$ 都是常数。
+\begin{wen}
+  \item 在散射能量很高的情况下，用 Born 近似计算微分散射截面。
+  \item 在低能散射的情形，$\lambda \gg a$，微分散射截面为多少？
+\end{wen}
+\end{minipage}\vfill
+\end{timu}

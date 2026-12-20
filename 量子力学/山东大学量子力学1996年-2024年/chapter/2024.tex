@@ -1,0 +1,98 @@
+% =====================================================================
+%  山东大学 2024 年量子力学真题
+%  来源：原始截图/qz2024_p1.png -- qz2024_p2.png
+% =====================================================================
+\yearhead{2024}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $m$ 的粒子波函数为
+\[
+  \psi(x) = \begin{cases} Axe^{-\alpha x}, & x > 0 \\ 0, & x \le 0 \end{cases}
+\]
+其中 $A > 0$ 是归一化常数，$\alpha > 0$ 是实数。
+\begin{wen}
+  \item 求常数 $A$；
+  \item 求粒子出现的最大几率密度及其所在的位置；
+  \item 求粒子出现在 $x > \frac{1}{\alpha}$ 的几率。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $m$ 的一维谐振子哈密顿量为
+\[
+  \hat{H} = \frac{1}{2m}\left[\hat{p}^2 + (m\omega\hat{x})^2\right] = \hbar\omega\left(\hat{a}^{+}\hat{a} + \frac{1}{2}\right)
+\]
+其中
+\[
+  \hat{a}^{+} = \frac{1}{\sqrt{2m\omega\hbar}}(m\omega\hat{x} - \ii\hat{p}), \qquad
+  \hat{a} = \frac{1}{\sqrt{2m\omega\hbar}}(m\omega\hat{x} + \ii\hat{p})
+\]
+本征态方程为
+\[
+  \hat{H}\ket{n} = \left(n + \frac{1}{2}\right)\hbar\omega\ket{n}
+\]
+\begin{wen}
+  \item 计算 $\hat{a}^{+}\ket{n}, \hat{a}\ket{n}$；
+  \item 计算坐标算符在能量本征态表象下的表示 $\bra{n}\hat{x}\ket{m}$ 以及 $\bra{n}\hat{x}^2\ket{m}$；
+  \item 计算动量算符在能量本征态表象下的表示 $\bra{n}\hat{p}\ket{m}$ 以及 $\bra{n}\hat{p}^2\ket{m}$；
+  \item 计算 $\bra{n}\hat{x}\hat{p}\ket{m}, \bra{n}\hat{p}\hat{x}\ket{m}$。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一个空间转子，其哈密顿量为
+\[
+  \hat{H} = \frac{1}{2\hbar}\left(w_x\hat{L}_x^2 + w_y\hat{L}_y^2 + w_z\hat{L}_z^2\right)
+\]
+（注：原卷系数印作 $\frac{1}{2\hbar}$。）其中 $\hat{L}_x, \hat{L}_y, \hat{L}_z$ 分别是 $xyz$ 方向上的轨道角动量，$w_x, w_y, w_z$ 均为正实数。
+\begin{wen}
+  \item 当轨道角动量量子数 $l = 1$ 时，在 $(\hat{L}^2, \hat{L}_z)$ 表象中
+  \[
+    \hat{L}_x = \frac{\hbar}{\sqrt{2}}\begin{pmatrix} 0 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix}, \qquad
+    \hat{L}_z = \hbar\begin{pmatrix} 1 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & -1 \end{pmatrix}
+  \]
+  求此时 $\hat{H}$ 的本征值和相应本征态；
+  \item 若 $w_x = w_y = w_0$，求轨道角动量量子数 $L$ 为任意正整数时 $\hat{H}$ 的本征值。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+有一定域电子（作为近似模型，不考虑轨道运动）受到均匀磁场 $\vec{B}$ 的作用，磁场强度为 $B$，指向位于 $xy$ 平面内，磁作用为
+\[
+  \hat{H} = \frac{eB}{\hbar c}\left(\cos\theta\,\hat{S}_x + \sin\theta\,\hat{S}_y\right)
+\]
+（注：原卷分母印作 $\hbar c$，疑为 $\mu c$。）其中 $\hat{S}_x$ 和 $\hat{S}_y$ 分别表示 $x$ 方向和 $y$ 方向上的自旋角动量，$\mu$ 为电子质量，$e$ 为电子电荷，$c$ 为光速，$\theta$ 为实数，已知当 $t=0$ 时，电子自旋向上，$\ket{\psi(0)} = \begin{pmatrix} 1 \\ 0 \end{pmatrix}$。
+\begin{wen}
+  \item 求 $t>0$ 时刻电子所处的态 $\ket{\psi(t)}$；
+  \item 求 $t>0$ 时刻电子的 $z$ 方向自旋角动量 $\hat{S}_z$ 的可能取值及相应取值的概率；
+  \item 至少经过多少时间电子将再次处于 $\hat{S}_z$ 的本征态，这个本征态所对应的本征值是多少？
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+新发现一种粒子，自旋为 $0$，空间波函数为
+\[
+  \psi(\vec{r}) = Ce^{-r}\frac{1}{\sqrt{4\pi}}\left(\cos\theta + e^{\ii\phi}\sin\theta\right)
+\]
+其中 $C$ 是大于 $0$ 的实常数，$\theta, \phi$ 分别是极角、方位角，$r$ 是 $\vec{r}$ 的长度。
+\begin{wen}
+  \item 根据波函数归一化条件，求出实常数 $C$；
+  \item 如果实验测量这个粒子的角动量 $z$ 分量 $\hat{L}_z$，将会得到哪些结果？每种结果的概率是多少？
+  \item 求角动量 $z$ 分量 $\hat{L}_z$ 的期望值。
+\end{wen}
+已知球谐函数：
+\[
+  Y_0^0 = \sqrt{\frac{1}{4\pi}},\quad
+  Y_1^0 = \sqrt{\frac{3}{4\pi}}\cos\theta,\quad
+  Y_1^{\pm 1} = \mp\sqrt{\frac{3}{8\pi}}\sin\theta\cdot e^{\pm\ii\phi},\quad
+  Y_2^{\pm 1} = \mp\sqrt{\frac{15}{8\pi}}\sin\theta\cos\theta\,e^{\pm\ii\phi}
+\]
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一个质量为 $m$ 的粒子在一维势场 $V(x) = g(x)$（$g > 0$）中运动。用变分法估计基态能级，试探波函数取为 $\psi(\lambda, x) = \sqrt{\lambda} e^{-\lambda |x|}$，$\lambda$ 为变分参数。
+\end{minipage}\vfill
+\end{timu}
