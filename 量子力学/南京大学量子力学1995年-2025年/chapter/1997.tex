@@ -1,0 +1,70 @@
+% 来源：原始截图/qz1997_p1.png（南京大学 1997 年招收硕士研究生入学考试量子力学试题）
+\yearhead{1997}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $m$，能量为 $E(E>0)$ 的电子，沿 $x$ 方向朝如图 1 所示的阶梯势的突变处 ($x=0$) 运动，试求当 $E=\frac{V_0}{3}$ 时，电子的反射系数和透射系数。
+% 原图：原始截图/qz1997_p1.png
+\begin{figbox}
+  \draw[ax] (-2.2,0) -- (2.8,0) node[below] {$x$};
+  \draw[ax] (0,-1.35) -- (0,1.75) node[right] {$V(x)$};
+  \draw[line width=0.9pt] (-2.2,0) -- (0,0) -- (0,-1.05) -- (2.6,-1.05);
+  \node[below right,smlbl] at (0,0) {$0$};
+  \node[left,smlbl] at (0,-1.05) {$-V_0$};
+  \draw[->,>=Stealth,thinl] (-2.1,0.75) -- (-0.45,0.75);
+  \node[above,smlbl] at (-1.85,0.75) {$E$};
+\end{figbox}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $m$ 的粒子，在图 2 所示的半壁无穷大势阱中运动
+\[
+V(x)=\begin{cases}
+\infty, & x\le 0\\
+\frac{1}{2}m\omega_0^2 x^2, & x>0
+\end{cases}
+\]
+求粒子的能级和波函数。
+% 原图：原始截图/qz1997_p1.png
+\begin{figbox}
+  \draw[ax] (0,0) -- (2.4,0) node[below] {$x$};
+  \draw[ax] (0,0) -- (0,2.8) node[right] {$V(x)$};
+  \draw[ax] (-0.35,0) -- (-0.35,2.8);
+  \draw[line width=0.8pt,domain=0:1.62,smooth,samples=50] plot (\x,{\x*\x});
+\end{figbox}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+忽略自旋-轨道相互作用 $\hat{H}_{SO}$ 时，碱金属原子的哈密顿量 $\hat{H}_0=-\frac{\hbar^2}{2\mu}\nabla^2+V(r)$ 的能量本征值为 $E_{n\ell}$，现把 $\hat{H}_{SO}$ 项当作微扰，试求解薛定谔方程（注：原卷印作“薛定谬”）
+\[
+(\hat{H}_0+\hat{H}_{SO})\psi=E\psi
+\]
+写出能量本征值（精确到一级项），并讨论其简并性。
+\[
+\hat{H}_{SO}=\frac{1}{2\mu^2 c^2}\frac{1}{r}\frac{\dd U}{\dd r}\vec{L}\cdot\vec{S}
+\]
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+设哈密顿量在能量表象中的矩阵是（其中 $\epsilon$ 是小常数）：
+\[
+H=H_0+H_1=\begin{pmatrix}
+1 & 0 & 0\\
+0 & 3 & 0\\
+0 & 0 & -2
+\end{pmatrix}+\begin{pmatrix}
+0 & \epsilon & 0\\
+\epsilon & 0 & 0\\
+0 & 0 & \epsilon
+\end{pmatrix}
+\]
+试用微扰理论求能量本征值，准确到二级。
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+以 $z$ 轴为球坐标的极轴，说明 $\Delta\varphi\Delta L_z\sim\hbar$，设氢原子中电子角动量 $L_\pm$（原卷如此，疑为 $L_z$ 之误）被确定到 $2\hbar$ 的 $5\%$，说明此时坐标 $\varphi$ 完全不确定。
+\end{minipage}\vfill
+
+\end{timu}

@@ -1,0 +1,84 @@
+% 来源：原始截图/qz2022_p1.png、qz2022_p2.png（南京大学 2022 年招收硕士研究生入学考试量子力学试题）
+\yearhead{2022}
+
+\textbf{一、简答题}（直接给出答案和答题要点，不需要详细的计算或推导过程，每题 10 分，共 50 分）
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+在自旋角动量 $(S^2, S_z)$ 表象下，假设电子波函数可以写为
+\[\begin{pmatrix} Y_{11} + Y_{20} \\ Y_{20} \end{pmatrix}\]
+其中 $Y_{lm}(\theta,\varphi)$ 是球谐函数，试给出电子角动量 $L_z, S_z$ 和 $L_x$ 的平均值．
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+电子在圆频率为 $\omega$ 的一维谐振子势场中运动，处于态 $\ket{\psi}$，若测量电子的能量，仅能得到 $1.5\hbar\omega$ 和 $4.5\hbar\omega$ 两个结果，试问该电子的动量平均值是多少？
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一般来说，氢原子的能量本征态 $\psi_{nlm}$ 是球对称的吗？你的结论与库仑势的球对称性有矛盾吗？为什么？
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+电子在圆频率为 $\omega$ 的一维谐振子势场中运动．某同学应用变分法求电子的能级，得到近似基态 $\ket{\tilde{0}}$ 和近似基态能 $\tilde{E}_0 = 0.6\hbar\omega$，试给出近似基态 $\ket{\tilde{0}}$ 包含严格基态 $\ket{0}$ 的权重的下限，即 $|\braket{\tilde{0}}{0}|^2$ 的最小值．
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一个氢原子处在均匀恒定外磁场 $\vec{B}$ 中，一束激光沿着 $\vec{B}$ 的方向入射在氢原子上．不考虑自旋轨道耦合，试在电偶极近似下写出氢原子吸收该激光中的光子发生跃迁的选择定则．
+\end{minipage}\vfill
+\end{timu}
+
+\textbf{二、计算题}
+
+\begin{timu}[resume]
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+已知在某个势场中作一维运动的粒子具有形如 $\psi = x(2x^2 - 3)e^{-\frac{x^2}{2}}$ 的能量本征函数（取粒子质量 $m = 1$），普朗克常数 $\hbar = 1$ 的单位制）．回答下列问题：
+\begin{wen}[label=(\alph*)]
+  \item 该波函数是否为体系的基态波函数，为什么？（10 分）
+  \item 请根据波函数反推出势场的形状．（10 分）
+  \item 体系基态的动能平均值是多少？（5 分）
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一个质量为 $m$ 的粒子在势场
+\[V(x) = \frac{1}{2}m\omega^2 x^2 (x/a)^{2\lambda}\]
+中作一维运动．其中 $\omega$、$\lambda$ 是正常量，$a = \sqrt{\frac{\hbar}{m\omega}}$，$\lambda \ll 1$．试用一阶微扰论找出粒子的基态能级．
+
+提示：
+\[\int_0^{+\infty} \exp(-x^2)\ln x\,\dd x = -(\gamma + \ln 4)\frac{\sqrt{\pi}}{4}\]
+其中 $\gamma = 0.577\cdots$ 是欧拉常数．（25 分）
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+量子电动力学预言电子自旋磁矩的朗德因子比 $2$ 略大，定义 $a = \frac{g-2}{2}$ 为电子自旋磁矩的反常因子．现考虑一个在均匀恒定磁场中自由运动的自由电子，$\vec{\pi}$ 和 $\vec{\sigma}$ 分别表示电子的规范不变动量和泡利自旋矩阵，如果平均值 $\expv{\vec{\pi}\cdot\vec{\sigma}}$ 随时间的变化规律可以在实验上测定，试说明你如何根据实验结果确定反常因子 $a$．（25 分）
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+考察如下图所示的由四个格点组成的系统，每个格点上都有一个 $\frac{1}{2}$ 局域自旋，系统的哈密顿量为
+\[H = -\alpha(A + B)\]
+其中
+\[A = S_1^x S_2^x S_3^x S_4^x,\quad B = S_1^z S_2^z S_3^z S_4^z\]
+$S_i^x$ 和 $S_i^z$ 是自旋算符，表示 $i$ 格点（$i = 1,2,3,4$）上自旋的 $x$ 分量和 $z$ 分量．$\alpha$ 是正常量．
+% 原图：原始截图/qz2022_p2.png
+\begin{figbox}[scale=0.85]
+  \draw[line width=0.7pt] (0,0) -- (2.2,0) -- (2.2,2.2) -- (0,2.2) -- cycle;
+  \node[ball,fill=white,minimum size=0.6cm] at (0,0) {$1$};
+  \node[ball,fill=white,minimum size=0.6cm] at (2.2,0) {$2$};
+  \node[ball,fill=white,minimum size=0.6cm] at (2.2,2.2) {$3$};
+  \node[ball,fill=white,minimum size=0.6cm] at (0,2.2) {$4$};
+\end{figbox}
+\begin{wen}[label=(\alph*)]
+  \item 求反对易子 $[S_i^x, S_i^z]_+ = S_i^x S_i^z + S_i^z S_i^x$ 的值．（5 分）
+  \item 求对易子 $[A, B]$ 的值．（5 分）
+  \item 求系统的基态能量和简并度，并写出相应的本征态．（15 分）
+\end{wen}
+\end{minipage}\vfill
+\end{timu}

@@ -1,0 +1,89 @@
+% 来源：原始截图/qz2023_p1.png、qz2023_p2.png（南京大学 2023 年招收硕士研究生入学考试量子力学试题）
+\yearhead{2023}
+
+\textbf{一、简答题}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+用普朗克常数等相关物理常数，给出电阻和磁通量的单位，并说明与国际单位制的关系；
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+氘核由一个质子和一个中子组成，氘核的总角动量 $\bm{J} = \bm{L} + \bm{S}$．已知基态氘核总角量子数 $J = 1,\ J_z = 1$，宇称为 $1$，请用球谐函数与自旋波函数给出氘核基态波函数（表达式中允许出现未知的径向波函数）；
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+已知一个电子处于一维无限深势阱的基态，势能函数为
+\[V(x) = \begin{cases} 0, & 0 < x < a \\ +\infty, & x < 0,\ x > a \end{cases}\]
+回答下列问题：
+\begin{wen}[label=\arabic*.]
+  \item 给出 $\bar{p},\ \Delta p,\ \bar{T},\ \bar{V},\ \Delta V$；
+  \item 粒子动量 $p = \frac{\pi\hbar}{a}$ 的概率密度；
+  \item 电偶极跃迁条件．
+\end{wen}
+\end{minipage}\vfill
+\end{timu}
+
+\textbf{二、计算题}
+
+\begin{timu}[resume]
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+当粒子进入介质时，有一定的概率在界面反射，而进入介质的粒子还有一定的概率被介质吸收，为了描述吸收，引入虚势场
+\[V(x) = (V - \ii W)\delta(x)\]
+$V, W$ 为两个正数，粒子质量为 $m$，能量为 $E$．求吸收系数，并用两个无量纲数 $Z = \frac{mV}{\hbar^2 k},\ Y = \frac{mW}{\hbar^2 k}$ 表示．
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $m$ 的电子在一维势场中运动，势能函数
+\[V(x) = \frac{1}{2}m\omega^2 x^2 + am\omega^2 x s_z\]
+$s_z$ 为电子的自旋算符 $z$ 分量，
+\begin{wen}
+  \item 求电子的本征值与本征态；
+  \item 现在 $x$ 方向加上稳恒的平行磁场 $\bm{B} = B\hat{e}_x$，可视作微扰，求电子基态能量的一阶修正；
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+两个局域电子组成的量子体系的哈密顿量
+\[H = J(\sigma_{1x}\sigma_{2x} + \sigma_{1y}\sigma_{2y}) + J_z \sigma_{1z}\sigma_{2z}\]
+$\sigma_{ij}$ 为第 $i$ 个粒子的泡利算符的 $j$ 分量，$J$ 为一正数，$J_z$ 为常数；
+\begin{wen}
+  \item 定义 $C_s = \bra{G}\sigma_1\cdot\sigma_2\ket{G}$，$\ket{G}$ 为体系基态．若 $C_s > 0$ 则称为磁性，若 $C_s < 0$ 则称为反磁性．求两电子何时为磁性；
+  \item 定义算符
+  \[\bar{\sigma}_{1,2}(t) = e^{\ii Ht/\hbar}\bar{\sigma}_{1,2}e^{-\ii Ht/\hbar},\quad C_s(t, t') = \bra{G}\bar{\sigma}_1(t)\cdot\bar{\sigma}_2(t')\ket{G}\]
+  当 $J = J_z$ 时，求 $C_s(t, t')$．
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+已知如图所示的势能函数（图中实线），和势能函数所对应的能量最低的两条波函数：$\psi^S$（图中虚线），$\psi^A$（图中点画线）（注：原图实际以点线绘出 $\psi^S$，以虚线绘出 $\psi^A$），能量为 $\pm t$．$\psi^S, \psi^A$ 正交归一．
+% 原图：原始截图/qz2023_p2.png
+\begin{figbox}[scale=0.78]
+  \draw[ax] (-2.7,0) -- (2.8,0);
+  \draw[ax] (0,-1.45) -- (0,2.75);
+  % 双阱势 V(x)（实线）
+  \draw[line width=0.65pt,domain=-2.4:2.4,samples=120,smooth]
+    plot (\x,{0.35 + 0.68*exp(-1.7*\x*\x) + 0.11*(\x*\x - 1.4)^2});
+  % 对称波函数 psi^S（点线）
+  \draw[densely dotted,line width=0.75pt,domain=-2.5:2.5,samples=120,smooth]
+    plot (\x,{0.16 + 0.85*(exp(-2.6*(\x+1.15)^2) + exp(-2.6*(\x-1.15)^2))});
+  % 反对称波函数 psi^A（虚线）
+  \draw[densely dashed,line width=0.65pt,domain=-2.5:2.5,samples=120,smooth]
+    plot (\x,{1.15*(exp(-2.6*(\x+1.15)^2) - exp(-2.6*(\x-1.15)^2))});
+  \node[lbl,right] at (2.1,2.05) {$V(x)$};
+  \node[lbl,above] at (2.15,0.22) {$\psi^S$};
+  \node[lbl,right] at (1.55,-0.75) {$\psi^A$};
+\end{figbox}
+\begin{wen}
+  \item 哪条波函数能量更低？为什么？
+  \item 定义 $\psi_{L,R} = \frac{1}{\sqrt{2}}(\psi^S \pm \psi^A)$，则 $\psi_{L,R}$ 可近似看作粒子只处于左半部分或只处于右半部分．证明 $\psi_{L,R}$ 正交归一，并给出哈密顿量在这组基底中的矩阵形式；
+  \item 设两个 $s = 1/2$ 的全同粒子处于这一势场中，两粒子间的相互作用与粒子位置有关：当两粒子处于同一侧时（左半或右半），能量上升 $U > t$，求这一系统的基态能量和第一激发态能量．
+\end{wen}
+\end{minipage}\vfill
+\end{timu}

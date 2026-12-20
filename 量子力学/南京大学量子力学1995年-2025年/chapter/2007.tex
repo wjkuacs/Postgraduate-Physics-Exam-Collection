@@ -1,0 +1,91 @@
+% 来源：原始截图/qz2007_p1.png, qz2007_p2.png
+% 南京大学 2007 年招收硕士研究生入学考试量子力学试题（共 5 道大题）
+
+\yearhead{2007}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+简答题（只须写清最终结果，不需要中间过程）
+\begin{wen}[label=\arabic*.]
+  \item 写出薛定谔方程和定态薛定谔方程；
+  \item 写出一维谐振子的能级公式；
+  \item 写出氢原子的能级公式；
+  \item 写出关于坐标和动量的海森堡不确定关系；
+  \item 写出电子在外加电磁场中运动时的哈密顿量；
+  \item 两个电子分别处于一维无限深势阱的基态（用 $\psi_1$ 表示）和第一激发态（用 $\psi_2$ 表示），试就两个电子的自旋平行和反平行两种情况，分别写出两电子的空间波函数。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $\mu$ 的粒子在宽度为 $a$ 的一维无限深势阱
+\[
+  V(x) = \begin{cases}
+    0, & 0 < x < a \\
+    +\infty, & \text{elsewhere}
+  \end{cases}
+\]
+中运动，回答以下问题：
+\begin{wen}[label=\arabic*.]
+  \item 写出粒子的能量本征值和归一化能量本征波函数；
+  \item 假定 $t=0$ 时粒子的波函数为
+  \[
+    \psi(x) = \sqrt{\frac{1}{a}}\left(\sin\frac{\pi x}{a} + \sin\frac{2\pi x}{a}\right), \quad (0 < x < a)
+  \]
+  求 $t>0$ 时，粒子的波函数和动量的平均值；
+  \item 假定 $t<0$ 时粒子处于基态，$t=0$ 时势阱宽度突然扩大一倍，即势阱变为
+  \[
+    V(x) = \begin{cases}
+      0, & 0 < x < 2a \\
+      +\infty, & \text{elsewhere}
+    \end{cases}
+  \]
+  此时测量粒子的能量可能得到什么结果，相应的概率是多少？
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $\mu$ 的粒子作一维运动，穿过一个 $\delta$ 势垒 $V(x) = g\delta(x),\ (g > 0)$，求透射系数。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $\mu$ 的粒子处于三维各向同性谐振子势 $V(r) = \frac{1}{2}\mu\omega^2 r^2$ 中，回答下列问题：
+\begin{wen}[label=\arabic*.]
+  \item 求粒子的能量本征值和相应的简并度；
+  \item 如果再加上微扰 $H' = bxz$ 的作用，$b$ 为小的正常数。求该粒子基态和第一激发态能量的一级修正；
+  \item 如果在以上势阱（含微扰）中，放入 $5$ 个全同的无相互作用的无自旋粒子，求体系的基态能；
+  \item 如果在以上势阱（含微扰）中，放入 $5$ 个全同的无相互作用的自旋 $\frac{1}{2}$ 的粒子，求体系的基态能。
+\end{wen}
+已知积分公式：
+\[
+  \int_{-\infty}^{+\infty} \varphi_0(x) x \varphi_1(x)\,\dd x = \sqrt{\frac{\hbar}{2\mu\omega}}
+\]
+其中 $\varphi_0(x)$ 和 $\varphi_1(x)$ 分别为一维谐振子基态和第一激发态的能量本征波函数。另外如果您不能解答本题的第二问，但能在不含微扰的情形下正确解答本题的第三和第四问，那么也能得到一些分数。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+有两个自旋 $\frac{1}{2}$ 的粒子，其中一个处于 $S_z = +\frac{\hbar}{2}$ 的本征态，还有一个处于 $S_z = -\frac{\hbar}{2}$ 的本征态。
+\begin{wen}[label=\arabic*.]
+  \item 求这两个粒子处于自旋三重态的几率；
+  \item 研究这两个粒子间的碰撞，假定这两个粒子是非全同的，入射粒子和靶粒子的质量都是 $\mu$，散射势为
+  \[
+    V(r) = \begin{cases}
+      -V_0, & 0 < r < a \\
+      0, & r > a
+    \end{cases}
+  \]
+  其中 $r$ 是两个粒子间的距离，$V_0$ 和 $a$ 是两个正常数。入射粒子的能量很低可以近似为零（因而只有 $s$ 波须要考虑），求散射总截面（不要求讨论共振散射）；
+  \item 假定这两个粒子是中子，散射势与自旋有关，表示为
+  \[
+    V(r) = \begin{cases}
+      \bm{\sigma}_1\cdot\bm{\sigma}_2 V_0, & 0 < r < a \\
+      0, & r > a
+    \end{cases}
+  \]
+  其中矢量 $\bm{\sigma}_1$ 和 $\bm{\sigma}_2$ 是两个中子的泡利矩阵。其他条件和要求与上一问相同，求散射总截面。
+\end{wen}
+\end{minipage}\vfill
+\end{timu}
