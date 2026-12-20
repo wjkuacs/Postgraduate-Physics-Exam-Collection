@@ -1,0 +1,94 @@
+% =====================================================================
+%  厦门大学 2014 年量子力学真题
+%  来源：原始截图/qz2014_p1.png, qz2014_p2.png
+% =====================================================================
+\yearhead{2014}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{简述题（共 25 分，每小题 5 分）}
+\begin{wen}
+  \item 下列波函数所描写的状态是否为定态？并说明其理由。
+  \begin{wen}
+    \item $\psi(x,t) = \phi(x)\mathrm{e}^{\frac{\ii}{\hbar}Et} + \phi(x)\mathrm{e}^{-\frac{\ii}{\hbar}Et}$
+    \item $\psi(x,t) = \psi_1(x)\mathrm{e}^{\frac{\ii}{\hbar}(px - Et)} + \psi_2(x)\mathrm{e}^{-\frac{\ii}{\hbar}(px + Et)}$
+  \end{wen}
+  \item 已知算符 $A, B, C$ 中，$A$ 和 $B$ 对易，且 $A$ 和 $C$ 也对易，问 $B$ 和 $C$ 是否一定对易？举例说明你的结论。
+  \item 对于全同粒子体系，什么是全同性原理？描写分别由电子和光子组成的全同粒子体系的波函数具有什么特点？
+  \item 什么是电子的自旋？电子自旋与轨道角动量有什么不同之处？
+  \item 写出电磁场中带电粒子的薛定谔方程，它是否具有规范不变性？若有，指出在规范变换下波函数应作何种变换？
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}设质量为 $m$ 的粒子处于下列一维无限深势阱中，
+\[
+  V(x) = \begin{cases}
+    0, & 0 < x < a \\
+    \infty, & x < 0,\ x > a
+  \end{cases}
+\]
+已知初始时刻粒子的波函数为 $\psi(x,0) = Ax(a - x)$
+\begin{wen}
+  \item 求归一化系数 $A$；
+  \item 给出粒子的能量本征态 $\psi_n(x)$ 及其能级 $E_n$；
+  \item 求测得粒子处于能量本征态 $\psi_n(x)$ 的概率 $P_n$；
+  \item 求 $t > 0$ 的粒子波函数 $\psi(x,t)$（只要求给出计数表达式，原卷如此，疑为“级数表达式”）。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}已知设哈密顿量 $\hat{H}$ 的本征矢为 $\ket{n}$，本征值为 $E_n$，若 $\hat{H}$ 的本征矢组 $\{\ket{n}\}$ 构成正交归一的完备基，定义一个算符 $\hat{U}(m,n) = \ketbra{m}{n}$
+\begin{wen}
+  \item 计算对易式 $[\hat{H}, \hat{U}(m,n)]$；
+  \item 证明 $\hat{U}(m,n)\hat{U}^\dagger(p,q) = \delta_{nq}\hat{U}(m,p)$；
+  \item 计算 $\hat{U}(m,n)$ 的迹 $\mathrm{Tr}\{\hat{U}(m,n)\}$；
+  \item 若算符 $\hat{A}$ 的矩阵元为 $A_{mn} = \bra{m}\hat{A}\ket{n}$，证明：
+  \begin{wen}
+    \item $\hat{A} = \sum_{m,n} A_{mn}\hat{U}(m,n)$；
+    \item $A_{pq} = \mathrm{Tr}\{\hat{A}\hat{U}^\dagger(p,q)\}$。
+  \end{wen}
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}一个质量为 $m$ 的一维粒子在如下势场中运动：
+\[
+  V(x) = \frac{k}{2}(x - x_0)^2 + V_0
+\]
+其中 $k, x_0$ 以及 $V_0$ 为已知参数。
+\begin{wen}
+  \item 给出该粒子的定态波函数以及相应的能量本征值；
+  \item 讨论系统的能级间距对 $k, x_0$ 以及 $V_0$ 的依赖关系；
+  \item 该系统有无可能存在非束缚定态？
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}氢原子处于下列状态
+\[
+  \psi(\vec{r}, S_z) = A\begin{pmatrix}
+    \sqrt{\dfrac{3}{5}}\,\psi_{100}(\vec{r}) + \sqrt{\dfrac{2}{5}}\,\psi_{211}(\vec{r}) \\[8pt]
+    \sqrt{\dfrac{2}{5}}\,\psi_{100}(\vec{r}) - \sqrt{\dfrac{3}{5}}\,\psi_{200}(\vec{r})
+  \end{pmatrix}
+\]
+其中 $\psi_{nlm}$ 为能量本征函数，$H\psi_{nlm} = E_n\psi_{nlm}$，求：
+\begin{wen}
+  \item 求归一化系数 $A$；
+  \item 轨道角动量 $L_z$ 的平均值；
+  \item 同时测得 $E = E_z$（原卷如此，疑为 $E = E_2$），$L^2$ 为 $2\hbar^2$ 的概率；
+  \item 电子处于总角动量 $j = 3/2, m_j = 3/2$ 的概率。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}已知微扰前体系的哈密顿量 $H_0$ 存在一系列非简并能级 $E_n^{(0)}$，相应的能量本征态记为 $\ket{n}\ (n = 0, 1, 2, \cdots)$。给定厄米算符 $A, B$，以及 $C = \ii[B, A]$，并且 $A, B, C$ 在微扰前基态 $\ket{0}$ 下的平均值均为已知，记为 $A_0, B_0, C_0$。假设体系受到微扰作用，微扰算符可以表示为 $H' = \ii\lambda[A, H_0]$（$\lambda$ 为实数小量）求：
+\begin{wen}
+  \item 基态波函数的一级修正；
+  \item 算符 $B$ 在修正后基态下的平均值（准确至 $\lambda$ 量级）。
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}

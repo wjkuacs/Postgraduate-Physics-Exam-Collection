@@ -1,0 +1,87 @@
+% =====================================================================
+%  厦门大学 2010 年量子力学真题
+%  来源：原始截图/qz2010_p1.png, qz2010_p2.png
+% =====================================================================
+\yearhead{2010}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）简述题（每小题 5 分）}
+\begin{wen}
+  \item 若波函数 $\psi_1, \psi_2$ 是某一体系的含时薛定谔方程的两个解，那么 $\psi_1, \psi_2$ 的线性叠加是否满足同样的含时薛定谔方程？$\psi_1, \psi_2$ 的乘积呢？
+  \item 什么是厄米算符？判断 $D = \dfrac{\partial}{\partial x}$ 是否为厄米算符。厄米算符的本征值为实数，这对量子力学有何重要意义？
+  \item 什么是力学量完全集？力学量完全集中是否含有本征值都不简并的算符？若有说明理由。
+  \item “根据测不准关系，力学量是无法准确测量的。”这个说法对吗，为什么？
+  \item 在量子力学中，何种力学量算符的本征值都是分立的？何种力学量算符的本征值都是连续的？
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}一维谐振子的基态和第一激发态的波函数分别是 $\psi_0(x), \psi_1(x)$，现假设谐振子的状态有下列（归一化的）波函数描述
+\[
+  \psi(x) = A\psi_0(x) + B\psi_1(x)
+\]
+式中 $A$ 和 $B$ 是实常数，证明 $x$ 的平均值 $\expv{x}$ 一般不为零；又 $A$ 和 $B$ 分别取什么值时，$\expv{x}$ 为最大和最小？
+
+提示：$x\psi_n(x) = \dfrac{1}{a}\left[\sqrt{\dfrac{n}{2}}\,\psi_{n-1}(x) + \sqrt{\dfrac{n+1}{2}}\,\psi_{n+1}(x)\right]$（原卷作 $a$，疑为 $\alpha = \sqrt{m\omega/\hbar}$）。
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}已知 $D_x(a) = \exp\!\left(-a\dfrac{\partial}{\partial x}\right) = \exp\!\left(-\dfrac{\ii}{\hbar}a p_x\right)$，
+\begin{wen}
+  \item 证明 $D_x(a)$ 为沿 $x$ 方向平移距离 $a$ 的算符，即对任意函数 $\psi(x)$，均有 $D_x(a)\psi(x) = \psi(x-a)$；
+  \item 若函数 $f(x)$ 满足 $[f(x), D_x(a)] = 0$，证明 $f(x)$ 为周期函数；
+  \item 证明下列形式的波函数 $\psi(x) = \mathrm{e}^{\ii kx}\phi_k(x), \phi_k(x+a) = \phi_k(x)$ 是 $D_x(a)$ 的本征态，并求出相应的本征值。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}采用自然单位制（即 $\hbar = 1$，电子约化质量 $\mu = 1, e = 1$）
+\begin{wen}
+  \item 写出氢原子在球坐标系 $(r,\theta,\varphi)$ 中的定态薛定谔方程。
+
+  提示：球坐标系中的拉普拉斯算符为：
+  \[
+    \nabla^2 = \frac{1}{r^2}\frac{\partial}{\partial r}\left(r^2\frac{\partial}{\partial r}\right)
+    + \frac{1}{r^2\sin\theta}\frac{\partial}{\partial\theta}\left(\sin\theta\frac{\partial}{\partial\theta}\right)
+    + \frac{1}{r^2\sin\theta}\frac{\partial^2}{\partial\varphi^2}
+  \]
+  \item 如果把满足定态薛定谔方程的波函数写成 $\psi(r,\theta,\varphi) = R(r)Y_{lm}(\theta,\varphi)$，其中 $Y_{lm}(\theta,\varphi)$ 为球谐函数，且设 $R(r) = \chi(r)/r$，证明 $\chi(r)$ 满足
+  \[
+    -\frac{1}{2}\frac{\dd^2\chi}{\dd r^2} + \left[\frac{l(l+1)-1}{2r^2} - \frac{1}{r}\right]\chi = E\chi
+  \]
+  （原卷如此，离心势项分子疑多写 $-1$，应为 $l(l+1)$。）
+  \item 证明在极限 $r \to \infty$ 下，$\chi(r) \to \mathrm{e}^{\pm Br}$。哪一个解是有物理意义的？
+  \item 证明对于氢原子的 $2s$ 波函数，相应的有 $\chi_{2s}(r) = \frac{1}{\sqrt{2}}r\!\left(1-\frac{r}{2}\right)\mathrm{e}^{-\frac{r}{2}}$；
+  \item 对于氢原子的 $2s$ 态，在 $r = 0$ 的地方，单位体积内发现电子的概率是多少？
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}设厄米算符 $A, B$ 是二行二列矩阵，满足 $A^2 = B^2 = 1, AB + BA = 0$：
+\begin{wen}
+  \item 证明 $A$ 和 $B$ 的本征值均为 $\pm 1$；
+  \item 证明 $A$ 和 $B$ 的迹均为零；
+  \item 试求在 $A$ 表象中，算符 $A, B$ 的矩阵表示。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}设非简谐振子的哈密顿量表示为 $H = H_0 + H'$，
+\[
+  H_0 = -\frac{\hbar^2}{2\mu}\frac{\dd^2}{\dd x^2} + \frac{1}{2}\mu\omega^2 x^2,\qquad
+  H' = \frac{\lambda}{x^2 + a^2}\quad(\lambda\text{ 为很小的实常数})
+\]
+谐振子的基态为 $\psi_0(x) = \left(\dfrac{\alpha}{\sqrt{\pi}}\right)^{\frac{1}{2}}\mathrm{e}^{-\frac{1}{2}\alpha^2 x^2}$，其中 $\alpha = \sqrt{\dfrac{\mu\omega}{\hbar}}$。考虑下面两种情况：
+\begin{wen}
+  \item $a \ll \dfrac{1}{a}$（原卷如此，疑为 $\dfrac{1}{\alpha}$）；
+  \item $a \gg \dfrac{1}{a}$（原卷如此，疑为 $\dfrac{1}{\alpha}$）。
+\end{wen}
+分别计算谐振子基态能量的一级微扰修正。
+
+提示：$\displaystyle\int_{-\infty}^{+\infty}\frac{\dd\xi}{\xi^2 + 1} = \pi$。
+\end{minipage}\vfill
+
+\end{timu}

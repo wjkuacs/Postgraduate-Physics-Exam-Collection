@@ -1,0 +1,95 @@
+% =====================================================================
+%  厦门大学  2024 年  量子力学真题
+%  来源：原始截图/qz2024_p1.png，qz2024_p2.png
+% =====================================================================
+\yearhead{2024}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{简答题}
+\begin{wen}[label=\arabic*.]
+\item 处于一维势阱 $V(x)$ 内质量为 $m$ 的粒子有一能量为 $E=\dfrac{\hbar^2r^2}{m}$，波函数：$\varphi(x)=\left(\dfrac{r^2}{\pi}\right)^{\frac{1}{4}}\mathrm{e}^{-\frac{r^2x^2}{2}}$，$r$ 为常数，求势函数 $V(x)$ 表达式。
+\item 已知泡利算符 $x$ 分量在自身表象下的矩阵表示为：$\sigma_x=\begin{pmatrix}1 & 0\\ 0 & -1\end{pmatrix}$，写出在 $\sigma_x$ 表象下：$\sigma_y,\sigma_z$ 算符的矩阵表达式。
+\item 什么是海森堡绘景？写出海森堡绘景中算符所满足的海森堡运动方程。
+\item 某电子的自旋态在 $\sigma_z$ 表象下可以写成 $\chi=A\begin{bmatrix}3\ii\\ -2\end{bmatrix}$，求归一化系数 $A$ 和 $\expv{S_y}$。
+\item 碱金属外层价电子的哈密顿量：
+\[
+H=\frac{p^2}{2\mu}+V(r)+\xi(r)\vec{S}\cdot\vec{L}
+\]
+其中 $\vec{S}\cdot\vec{L}$ 表示自旋轨道耦合，写出体系的一组守恒量完全集，并论述理由。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+平面转子转动惯量为 $I$，转角为 $\varphi$，哈密顿量可表示为：
+\[
+H=\frac{L_z^2}{2I}=-\frac{\hbar^2}{2I}\frac{\dd^2}{\dd\varphi^2}
+\]
+$t=0$ 时 $\psi(\varphi,0)=A\sin^2\varphi$。
+\begin{wen}
+\item 求能量本征态 $E_n$ 和态函数 $\psi_n(\varphi)$；
+\item 求 $A$ 和任意时刻下的波函数 $\psi(\varphi,t)$；
+\item 能量平均值 $\expv{E}$；
+\item 能量涨落：$\Delta E=\sqrt{\expv{H^2}-\expv{H}^2}$。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+量子力学体系的态矢空间有三维，能量表象中，正交归一的基矢为：$\ket{1},\ket{2},\ket{3}$ 构成，有下列三个算符：
+\[
+\hat{H}=\hbar\omega\begin{bmatrix}1 & 0 & 0\\ 0 & 2 & 0\\ 0 & 0 & 2\end{bmatrix},\quad
+\hat{A}=a\begin{bmatrix}1 & 0 & 0\\ 0 & 0 & \ii\\ 0 & -\ii & 0\end{bmatrix},\quad
+\hat{B}=b\begin{bmatrix}0 & 1 & 0\\ 2 & 0 & 0\\ 0 & 0 & 3\end{bmatrix}
+\]
+$a,b$ 为常实数；
+\begin{wen}
+\item $\hat{H},\hat{A},\hat{B}$ 中哪几个算符有共同完备本征函数系；
+\item 求出此正交归一共同本征函数系；
+\item 在此完备态矢构成的新表象下写出三个算符的矩阵表示。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+设氢原子处于 $\psi_{21,-1}(r,\theta,\varphi)=R_{21}(r)Y_{1,-1}(\theta,\varphi)$ 态：
+\begin{wen}
+\item 求势能 $\expv{V(r)}=\expv{-\dfrac{e^2}{r}}$ 的平均值（玻尔半径记为 $a$）；
+\item 求 $\expv{L_zL_x^2}$ 的平均值；
+\item 求 $\expv{L_xL_y}$ 的平均值；
+\item 求 $L_y$ 的可能测值及相应概率。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+已知两个全同的自旋为 $\frac{1}{2}$ 的粒子组处在纠缠态中，两个粒子相互作用，哈密顿量为：
+\[
+H=\alpha\vec{S}_1\cdot\vec{S}_2+\beta(S_{1z}+S_{2z})
+\]
+总自旋算符：$\vec{S}=\vec{S}_1+\vec{S}_2$。$(S^2,S_z)$ 共同本征态 $\chi_{sm}$。
+\begin{wen}
+\item 写出 $\chi_{sm}$；
+\item 利用 $\chi_{sm}$ 构建四个 Bell 基（纠缠态）；注：Bell 基是算符 $S_{1x}S_{2x}$ 和 $S_{1z}S_{2z}$ 的共同本征态；
+\item 四个 Bell 基哪些是哈密顿量 $H$ 的本征态；
+\item 分别求出四个 Bell 基下哈密顿量 $H$ 的平均值。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $m$ 的粒子在二维无限深势阱中运动：
+\[
+V(x,y)=\begin{cases}
+0, & -\dfrac{\pi}{2}<x<\dfrac{\pi}{2},\; -\dfrac{\pi}{2}<y<\dfrac{\pi}{2} \\[6pt]
+\infty, & \text{其他区域}
+\end{cases}
+\]
+现给粒子加一个微扰 $H'=\lambda\sin(2x)\sin(2y)$，其中 $\lambda$ 为小量。
+\begin{wen}
+\item 不考虑微扰时，求体系能量最低的四个态的能量和相应的波函数；
+\item 用微扰论求粒子的基态能量（准确到二级近似）\\
+注：计算二级近似时只考虑能量最低的四个态；
+\item 用微扰论求第一激发态能级的劈裂 $\Delta E$（准确到一级近似）。
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}

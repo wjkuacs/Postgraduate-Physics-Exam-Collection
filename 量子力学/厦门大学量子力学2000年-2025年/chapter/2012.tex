@@ -1,0 +1,96 @@
+% =====================================================================
+%  厦门大学 2012 年量子力学真题
+%  来源：原始截图/qz2012_p1.png, qz2012_p2.png
+% =====================================================================
+\yearhead{2012}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{简述题（共 25 分，每小题 5 分）}
+\begin{wen}
+  \item 波函数归一化条件的物理意义是什么？物理上对波函数有哪些要求？
+  \item 什么是幺正算符？若 $A, B, C$ 均为幺正算符，则他们之积 $ABC$ 是否为幺正算符？为什么？
+  \item 光的辐射分成几种过程？若粒子由 $E_2$ 能级跃迁至 $E_1$ 能级，写出其辐射光子的频率。
+  \item 对处于某量子态的电子，如沿 $z$ 轴方向测量其自旋，总是得到 $+\frac{\hbar}{2}$ 的结果。那么沿 $x$ 轴方向测量其自旋，应得怎样的结果？
+  \item 若算符 $A$ 不显含时间且与体系的哈密顿量 $H$ 对易，即 $[A, H] = 0$，那么 $A$ 是体系的守恒量吗？说出你的判断理由。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}设粒子处于下列一维无限深势阱中，
+\[
+  V(x) = \begin{cases}
+    0, & 0 < x < a \\
+    \infty, & x < 0,\ x > a
+  \end{cases}
+\]
+\begin{wen}
+  \item 写出粒子波函数所满足的边界条件；
+  \item 写出粒子的能级 $E_n$ 及能量本征态 $\psi_n(x)$；
+  \item 若粒子的初级波函数（原卷如此，疑为“初态波函数”）为：$\psi(x,0) = A\sin^3\!\left(\dfrac{\pi x}{a}\right),\, 0 \le x \le a$，式中 $A$ 为归一化常数。
+  \begin{wen}
+    \item 求出 $A$ 和 $t > 0$ 的波函数 $\psi(x,t)$；
+    \item 计算粒子的坐标平均值 $\expv{x}$。
+  \end{wen}
+\end{wen}
+提示：$\sin 3\theta = 3\sin\theta - 4\sin^3\theta$。
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}设算符 $A$ 和 $B$ 不对易，$[A, B] = C$，但 $A$ 和 $B$ 都与 $C$ 对易，即 $[A, C] = 0, [B, C] = 0$，试证明：
+\begin{wen}
+  \item $[A, B^m] = mCB^{m-1}$，$m$ 为整数；
+  \item $[A, \mathrm{e}^B] = C\mathrm{e}^B$；
+  \item $\mathrm{e}^{A+B} = \mathrm{e}^A \mathrm{e}^B \mathrm{e}^{-\frac{1}{2}C}$。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}采用自然单位制，类氢离子中的电子处于能量本征态
+\[
+  \psi(r,\theta) = \frac{1}{81}\sqrt{\frac{2}{\pi}}\,Z^{\frac{3}{2}}(6 - Zr)Zr\,\mathrm{e}^{-Zr/3}\cos\theta
+\]
+其中 $r$ 是以波尔半径 $a$ 为单位表示的。
+\begin{wen}
+  \item 求主量子数 $n$，轨道角动量量子数 $l$ 和磁量子数 $m$ 的值；
+  \item 当一个电子处于 $\psi(r,\theta)$ 态且 $Z = 1$ 时，计算 $r$ 的最可几半径；
+  \item 由 $\psi(r,\theta)$ 出发构造另一个具有相同 $n, l$ 值，但磁量子数为 $m + 1$ 的能量本征态。
+\end{wen}
+提示：在球坐标系下，$Y_{10} = \sqrt{\dfrac{3}{4\pi}}\cos\theta,\, L_+ = \mathrm{e}^{\ii\varphi}\dfrac{\partial}{\partial\theta} + \ii\cot\theta\,\mathrm{e}^{\ii\varphi}\dfrac{\partial}{\partial\varphi}$。
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}一个由三个自旋 $\frac{1}{2}$ 的粒子组成的系统，三个粒子的自旋算符分别为 $\vec{S}_1, \vec{S}_2, \vec{S}_3$：
+\begin{wen}
+  \item 考虑其中两个粒子的自旋偶合 $\vec{S}_{12} = \vec{S}_1 + \vec{S}_2$，写出 $\vec{S}_{12}$ 的自旋量子数 $s_{12}$ 的可能取值；
+  \item 再考虑三个粒子的自旋耦合 $\vec{S} = \vec{S}_1 + \vec{S}_2 + \vec{S}_3 = \vec{S}_{12} + \vec{S}_3$，写出 $\vec{S}$ 的自旋量子数 $s$ 的可能取值；
+  \item 假设系统的哈密顿量为 $H = \dfrac{A}{\hbar^2}\vec{S}_1\cdot\vec{S}_2 + \dfrac{B}{\hbar^2}(\vec{S}_1 + \vec{S}_2)\cdot\vec{S}_3$，式中 $A, B$ 为常数，求系统的能级及能级简并度。
+\end{wen}
+提示：选取系统的力学量完全集为 $\{\vec{S}_{12}^2, \vec{S}^2, \vec{S}_z\}$。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}考虑一个受扰的处于无限深方势阱中的粒子，其哈密顿算符为：$H = \dfrac{p^2}{2m} + V(x) + H'(x)$，式中
+\[
+  V(x) = \begin{cases}
+    0, & 0 < x < a \\
+    \infty, & x < 0,\ x > a
+  \end{cases},\qquad
+  H'(x) = \begin{cases}
+    \lambda x, & 0 < x < a \\
+    0, & x < 0,\ x > a
+  \end{cases}
+\]
+将 $H'(x)$ 视为微扰，计算保留至 $\lambda$ 的一阶近似时该粒子的所有能量本征值。又如果微扰变为
+\[
+  H'(x) = \begin{cases}
+    \lambda\!\left(x - \dfrac{a}{2}\right), & 0 < x < a \\
+    0, & x < 0,\ x > a
+  \end{cases}
+\]
+相应结果又如何？
+\end{minipage}\vfill
+
+\end{timu}

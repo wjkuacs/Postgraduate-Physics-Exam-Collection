@@ -1,0 +1,84 @@
+% =====================================================================
+%  厦门大学 2009 年量子力学真题
+%  来源：原始截图/qz2009_p1.png
+% =====================================================================
+\yearhead{2009}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）简述题（每小题 5 分）}
+\begin{wen}
+  \item 简要说明以下科学家对量子力学的主要贡献：普朗克，爱因斯坦，波尔，德布罗意，薛定谔，海森堡。
+  \item 什么是算符？若力学量在经典力学中有对应的量，则在直角坐标系下通过什么对应方式可以改造为量子力学中的力学量算符？
+  \item 一组力学量算符具有共同完备本征函数组的充要条件是什么？什么是力学量完全集？
+  \item 氢原子的能量本征值全是分立的吗？若不全是，说明什么情况是分立的，什么情况下是连续的。
+  \item 什么是弹性散射？描述散射问题的主要物理量是什么？
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}设质量为 $m$ 的粒子在一维无限深势阱（$0 \le x \le a$）中运动，$t=0$ 时刻的波函数为
+\[
+  \psi(x,0) = \sqrt{\frac{8}{5a}}\left(1 + \cos\frac{\pi x}{a}\right)\sin\frac{\pi x}{a}
+\]
+试求：
+\begin{wen}
+  \item 体系能量的期望值；
+  \item $t$ 时刻的波函数 $\psi(x,t)$。
+\end{wen}
+提示：$\psi(x,t) = \mathrm{e}^{-\frac{\ii}{\hbar}\hat{H}t}\psi(x,0)$，其中 $H$ 为体系的哈密顿量。
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}设质量为 $\mu$ 的粒子处于势 $V(\vec{r})$ 中，哈密顿量为 $H = \dfrac{\hat{p}^2}{2\mu} + V(\vec{r})$：
+\begin{wen}
+  \item 对于定态，证明位力定理：$2\expv{T} = \expv{\vec{r}\cdot\nabla V(\vec{r})}$；
+  \item 若势场为中心力场，证明存在束缚态的条件为 $0 < s < 2$（原卷未明确写出幂律势 $V(r)\propto r^s$）。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}证明：
+\[
+  \mathrm{e}^{-\frac{\ii}{\hbar}\theta\hat{L}_y}\hat{L}_z \mathrm{e}^{\frac{\ii}{\hbar}\theta\hat{L}_y} = \hat{L}_x\sin\theta + \hat{L}_z\cos\theta
+\]
+其中 $\hat{L}_x, \hat{L}_y, \hat{L}_z$ 为角动量算符的三个坐标分量。
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}已知电子的态函数为：
+\[
+  \psi(\vec{r}, s_z) = \begin{pmatrix} \psi_+ \\ \psi_- \end{pmatrix}
+  = R(r)\begin{pmatrix}
+    \sqrt{\dfrac{3}{5}}\,Y_{00} + \dfrac{1}{\sqrt{10}}\,Y_{11} + \dfrac{1}{\sqrt{10}}\,Y_{1,-1} \\[8pt]
+    \dfrac{1}{\sqrt{5}}\,Y_{10}
+  \end{pmatrix}
+\]
+其中 $R(r)$ 已归一化，$\int_0^\infty R^*(r)R(r)r^2\dd r = 1$，求：
+\begin{wen}
+  \item 同时测量 $\hat{L}^2 = 2\hbar^2, \hat{L}_z = \hbar$ 的几率；
+  \item 电子自旋向上的几率；
+  \item $\hat{L}_z, \hat{S}_x$ 的平均值。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}一个粒子在三维各向同性谐振子势场中运动
+\[
+  V(x,y,z) = \frac{1}{2}m\omega^2(x^2 + y^2 + z^2)
+\]
+若加上弱微扰
+\[
+  \hat{H}' = \lambda\alpha^3 xyz + \frac{\lambda^2\alpha^6}{\hbar\omega}x^2y^2z^2
+\]
+其中 $\alpha = \sqrt{\frac{m\omega}{\hbar}}, \lambda \le \hbar\omega$（原卷如此，疑为 $\lambda \ll \hbar\omega$），试求基态能级的微扰修正（准确到 $\lambda$ 的二次项）。
+
+提示：一维谐振子的波函数 $\psi_n(x)$ 满足
+\[
+  x\psi_n(x) = \frac{1}{\alpha}\left[\sqrt{\frac{n}{2}}\,\psi_{n-1}(x) + \sqrt{\frac{n+1}{2}}\,\psi_{n+1}(x)\right]
+\]
+\end{minipage}\vfill
+
+\end{timu}

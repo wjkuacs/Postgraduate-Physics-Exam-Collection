@@ -1,0 +1,99 @@
+% =====================================================================
+%  厦门大学 2011 年量子力学真题
+%  来源：原始截图/qz2011_p1.png, qz2011_p2.png
+% =====================================================================
+\yearhead{2011}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{简述题（共 25 分，每小题 5 分）}
+\begin{wen}
+  \item 波函数有没有物理含义？它的物理含义体现在哪里？物理上对波函数有哪些要求？
+  \item 什么是定态？在什么情况下，可以用定态来描述量子体系的特征？定态具有哪些性质？
+  \item 利用测不准关系，估计一维无限深势阱
+  \[
+    V(x) = \begin{cases}
+      0, & |x| < a \\
+      \infty, & |x| \ge a
+    \end{cases}
+  \]
+  中质量为 $m$ 的粒子的基态能级。
+  \item 在希尔伯特空间中，正交归一的完备基矢组设为 $\{\ket{k}\}$，试分别就分立谱和连续谱情形，写出这组基矢完备性的数学表示式。
+  \item 一束单能量无相互作用的粒子流，经中心势场 $V(r)$ 弹性散射后，在 $r = \infty$ 处的渐进解为：
+  \[
+    \psi = \mathrm{e}^{\ii kr} + f(\theta)\frac{\mathrm{e}^{\ii kr}}{r}
+  \]
+  （原卷入射波作 $\mathrm{e}^{\ii kr}$，通常为 $\mathrm{e}^{\ii kz}$。）试解释 $\psi$ 表达式中第一项和第二项的物理意义，并说明 $f(\theta)$ 的含义。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}一维谐振子能量本征态记为 $\psi_n(x)$，假设一个谐振子初态为：
+\[
+  \psi(x,0) = \frac{1}{\sqrt{2}}[\psi_0(x) + \psi_2(x)]
+\]
+试求：
+\begin{wen}
+  \item 任一时刻（$t > 0$）的波函数 $\psi(x,t)$；
+  \item 经过多少时间第一次演化为状态 $\dfrac{1}{\sqrt{2}}[\psi_0(x) + \ii\psi_2(x)]$。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}设质量为 $m$ 的一维粒子在如下势场中运动：
+\[
+  V(x) = \begin{cases}
+    \infty, & x \le 0 \\[4pt]
+    -\dfrac{\alpha\hbar^2}{mx}, & x > 0
+  \end{cases}
+\]
+其中 $\alpha > 0$ 是一个系统参数。
+\begin{wen}
+  \item 证明：$\psi_0(x) = \begin{cases} 0, & x \le 0 \\ Nx\mathrm{e}^{-\alpha x}, & x > 0 \end{cases}$ 是该系统定态薛定谔方程的一个解，并求出相应的本征值；
+  \item 求出归一化因子 $N$，参考公式 $\displaystyle\int_0^\infty x^n \mathrm{e}^{-\alpha x}\dd x = \frac{n!}{\alpha^{n+1}}$；
+  \item 对于 $\psi_0(x)$ 态，计算平均动能和平均势能；
+  \item 对于 $\psi_0(x)$ 态，计算何处几率密度最大；
+  \item 判断 $\psi_0(x)$ 态是否为基态？给出理由。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}对于任意一个幺正算符 $U$
+\begin{wen}
+  \item 若把 $U$ 表示成 $U = A + \ii B$ 的形式，证明 $A$ 和 $B$ 必为厄米算符，且满足 $A^2 + B^2 = 1$、$[A, B] = 0$；
+  \item 若把 $U$ 表示成 $U = \mathrm{e}^{\ii F}$，证明 $F$ 必为厄米算符。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}某单价原子，已知价电子的波函数（不考虑自旋）为
+\[
+  \psi(r,\theta,\varphi) = R_{32}\frac{1}{\sqrt{2}}[Y_{21}(\theta,\varphi) + Y_{20}(\theta,\varphi)]
+\]
+其中 $Y_{lm}$ 为轨道角动量算符 $\hat{L}^2, \hat{L}_z$ 的共同本征函数。求：
+\begin{wen}
+  \item $\hat{L}^2, \hat{L}_z$ 的可能测量值和相应的概率；
+  \item 平均值 $\overline{L_x}, \overline{L_y}, \overline{L_x^2}, \overline{L_y^2}$。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}自旋为 $1/2$ 的三维各向同性谐振子，受到微扰 $\hat{H}' = \lambda\vec{\sigma}\cdot\vec{r}$ 的作用，$\vec{\sigma}$ 是泡利自旋算符，
+\begin{wen}
+  \item 写出在受到微扰作用之前，体系的哈密顿量 $H_0$、能级 $E_n^{(0)}$ 和能量本征函数
+  \[
+    \psi_{n_1 n_2 n_3 m_z}^{(0)}(x,y,z,S_z)
+  \]
+  指出 $n$ 与 $n_1, n_2, n_3$ 之间的关系；
+  \item 将能量本征态 $\ket{n_1 n_2 n_3 m_z}$ 简记为 $\ket{n}$，若体系基态是 $\ket{0} = \ket{000\frac{1}{2}}$，证明在微扰矩阵元 $\bra{n}\hat{H}'\ket{0}$ 中，只有 $\bra{100-\frac{1}{2}}\hat{H}'\ket{000\frac{1}{2}}$、$\bra{001\frac{1}{2}}\hat{H}'\ket{000\frac{1}{2}}$ 和 $\bra{010-\frac{1}{2}}\hat{H}'\ket{000\frac{1}{2}}$ 不为零，并求出其值；
+  \item 求基态能级的微扰修正（准确到二级近似）。
+\end{wen}
+提示：一维谐振子的能量本征态 $\psi_n(x)$ 满足
+\[
+  x\psi_n(x) = \frac{1}{\alpha}\left[\sqrt{\frac{n}{2}}\,\psi_{n-1}(x) + \sqrt{\frac{n+1}{2}}\,\psi_{n+1}(x)\right]
+\]
+\end{minipage}\vfill
+
+\end{timu}
