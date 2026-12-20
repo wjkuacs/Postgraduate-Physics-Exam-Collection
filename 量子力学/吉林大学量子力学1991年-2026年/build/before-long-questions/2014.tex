@@ -1,0 +1,119 @@
+% =====================================================================
+%  2014 年 854 量子力学（仅题干，据真题 PDF 整理）
+%  原始页面：原始截图/qz2014_p1.png … qz2014_p5.png
+% =====================================================================
+\yearhead{2014}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+简答题
+  \begin{wen}
+  \item 设 $\ket{x_0}$ 和 $\ket{p_0}$ 分别为某一维粒子的位置和动量本征态，
+        对应本征值分别为 $x_0$ 和 $p_0$。请给出态矢 $\ket{x_0}$ 和 $\ket{p_0}$
+        在动量表象下对应的波函数。
+  \item 某一维粒子处于势场 $V(x)$ 中，设该体系具有分立的本征能谱
+        $E_n\,(n=0,1,\cdots)$；相应的本征态记为 $\ket{n}$。已知在 $t=0$ 时刻，
+        该粒子的状态为 $\ket{\psi(0)}=(\ket{0}+\ket{2})/\sqrt{2}$，
+        试给出 $\ket{\psi(t)}$ 在能量表象中的表达式。
+  \item 两个自旋为 $\dfrac{1}{2}$ 的一维全同粒子同处于谐振子势场
+        $V(x)=\dfrac{1}{2}m\omega^2x^2$ 中，若不计两个粒子之间的相互作用，
+        分析该体系第一激发态的简并度，并写出相应的波函数。
+  \item 以高斯函数 $\ket{\psi(x)}=A(b)e^{-bx^2}$ 作为试探波函数，$b$ 为变分参数，
+        利用变分法求一维谐振子的基态能量。
+  \item $\zeta(r)$ 为三维实空间中电子的任意波函数，而宇称算符 $\hat{p}$ 定义为
+        $\hat{p}\zeta(r)=\zeta(-r)$。设氢原子的电子本征态记为 $\psi_{nlm}(r)$，
+        其中 $n$、$l$ 和 $m$ 分别表示主量子数、角量子数和磁量子数。对于某给定的
+        主量子数 $n$，当 $l=1$ 且 $m=-1,0,1$ 时分别对应三个正交的本征态，
+        试问这三个态中哪个是宇称算符 $\hat{p}$ 的本征态，并给出其本征值。
+  \end{wen}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（25 分）质量为 $m$ 的一维微观粒子处于如下半壁有限深方势阱中，
+      \begin{center}
+      \begin{minipage}[c]{0.42\textwidth}
+        \centering
+        $V(x)=\begin{cases}
+          \infty, & x<0\\[0.9mm]
+          0, & 0\leq x\leq a\\[0.9mm]
+          V_0, & x>a
+        \end{cases}$
+      \end{minipage}\hfill
+      % 原图：原始截图/qz2014_p2.png
+      \begin{minipage}[c]{0.50\textwidth}
+        \centering
+        \begin{tikzpicture}[fig,scale=0.72]
+          \draw[ax] (-0.9,0) -- (5.2,0) node[below left] {$x$};
+          \draw[ax] (0,-0.35) -- (0,2.55) node[right] {$V(x)$};
+          \node[smlbl,below] at (0,-0.12) {$O$};
+          \fill[pattern=north east lines,pattern color=black!40] (-0.65,0) rectangle (0,2.25);
+        \draw[line width=1.1pt] (0,0) -- (0,2.25);
+        \node[smlbl,above] at (-0.33,2.27) {$\infty$};
+          \draw[line width=1pt] (0,0) -- (2.4,0);
+          \draw[line width=1pt] (2.4,0) -- (2.4,1.5) -- (5.0,1.5);
+          \draw[dashl] (2.4,0) -- (2.4,-0.3);
+          \node[smlbl,below] at (2.4,-0.32) {$a$};
+          \node[smlbl,above] at (4.0,1.55) {$V_0$};
+        \end{tikzpicture}
+      \end{minipage}
+      \end{center}
+      其中 $V_0$ 为常数。若该粒子具有一个 $E=V_0/2$ 的能级，试计算阱宽 $a$ 的
+      最小可能值。
+\end{minipage}
+\vfill
+
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（25 分）设 $V(r)$ 为某粒子所处的三维势场，$\hat{p}$ 为该粒子的动量算符，
+      定义算符 $\hat{Q}\equiv\nabla V(r)\times\hat{p}$，分析 $\hat{Q}$ 是否为
+      厄米算符。
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（25 分）某自旋为 $1/2$ 的粒子的哈密顿量为
+      \[
+        \hat{H}=\alpha\left(\sigma_x\hat{p}_y-\sigma_y\hat{p}_x\right)
+      \]
+      其中 $\alpha$ 为常数，$\sigma_x$ 和 $\sigma_y$ 分别为自旋泡利矩阵的 $x$ 和 $y$
+      方向分量，而 $\hat{p}_x$ 和 $\hat{p}_y$ 则为动量算符的 $x$ 和 $y$ 方向分量。
+  \begin{wen}
+  \item 试分析常数 $\alpha$ 的量纲；
+  \item 证明该哈密顿量和粒子动量算符具有共同本征态，而且该本征态的自旋方向必与
+        动量本征态方向垂直。
+  \end{wen}
+\end{minipage}
+\vfill
+
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（25 分）某类氢原子的哈密顿量记为
+      \[
+        \hat{H}_0=\frac{\hat{p}^2}{2m}+V(r)
+      \]
+      其中 $m$ 为电子的质量，$\hat{p}$ 为电子动量算符，而电子所受原子核的库仑
+      势场为
+      \[
+        V(r)=-\frac{Ze^2}{r}
+      \]
+      其中 $e$ 代表电子电量，$Z$ 代表核电荷数。设该哈密顿量的本征态记为
+      $\ket{n,l,m}$，其中 $n,l,m$ 分别表示主量子数、角量子数和磁量子数。
+      构造电子态 $u_1=\ket{2,1,0}$，
+      $u_2=-\left(\ket{2,1,1}-\ket{2,1,-1}\right)/\sqrt{2}$ 和
+      $u_3=\ii\left(\ket{2,1,1}+\ket{2,1,-1}\right)/\sqrt{2}$。
+  \begin{wen}
+  \item 证明 $u_1$、$u_2$ 和 $u_3$ 都为哈密顿量 $\hat{H}_0$ 的本征态。
+  \item 若引入自旋轨道相互作用哈密顿量
+        $\hat{H}'=\alpha\sigma\left[\nabla V(r)\times\hat{p}\right]$，其中 $\alpha$
+        可视为数值很小的常数，$\sigma=(\sigma_x,\sigma_y,\sigma_z)$ 为电子自旋
+        泡利矩阵。设 $\sigma_z$ 的本征态记为 $\ket{+}$ 和 $\ket{-}$，即
+        $\sigma_z\ket{\pm}=\pm\ket{\pm}$，则轨道自旋直积态
+        $\ket{j,\pm}=u_j\ket{\pm}$ 构成六维 Hilbert 空间的基矢。已知矩阵元
+        $\bra{2,+}\hat{H}'\ket{1,-}=\lambda$，试给出哈密顿量 $\hat{H}'$ 在该
+        空间中的矩阵形式。
+  \item 利用微扰理论计算引入自旋轨道相互作用后该类氢离子的主量子数为 $n=2$ 的
+        本征能量。
+  \end{wen}
+\end{minipage}
+\vfill
+\end{timu}

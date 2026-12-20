@@ -1,0 +1,98 @@
+% =====================================================================
+%  2011 年  吉林大学  量子力学（仅题干，据手写扫描件整理）
+%  原始页面：原始截图/qz2011_p1.png … qz2011_p2.png
+% =====================================================================
+\yearhead{2011}
+
+\begin{timu}
+
+\item 简答题。
+  \begin{wen}[label=\arabic*.]
+  \item 处于势场 $V(x)$ 中的一维粒子的哈密顿量记为
+        $\hat{H}=\dfrac{\hat{p}^2}{2m}+V(x)$，设 $\ket{\psi(t)}$ 为粒子在
+        $t$ 时刻的量子态，证明如下关系：
+        \[
+          \frac{\dd}{\dd t}\bra{\psi(t)}\hat{p}\ket{\psi(t)}
+          =-\bra{\psi(t)}\frac{\dd V(x)}{\dd x}\ket{\psi(t)}
+        \]
+  \item 处于 $x$-$y$ 平面内的二维电子受沿 $z$ 方向的匀强静磁场 $\bm{B}$ 的作用，
+        该磁场可用 Landau 规范 $\bm{A}=(-By,0,0)$ 描述，设电子质量为 $m$，
+        求处于该磁场中电子的速度算符 $\hat{\bm{v}}$ 的具体形式。
+  \item 设 $r$ 为球坐标下粒子径向坐标，在位置表象下定义两个算符 $\hat{A}$ 和
+        $\hat{B}$，$\hat{A}=r$，$\hat{B}=\dfrac{\partial}{\partial r}$，
+        算符 $\hat{A}$ 和 $\hat{B}$ 是否为厄米算符？说明理由。
+  \item 设量子体系处于 $\ket{\varphi}$ 态，定义算符
+        $\hat{P}=\ketbra{\varphi}{\varphi}$，而 $\ket{n}$ 为该量子体系对应的
+        Hilbert 空间的一组基矢，证明任一力学量 $A$ 的期望可表示为
+        $\expv{\hat{A}}=\sum_n\bra{n}\hat{A}\hat{P}\ket{n}$。
+  \item 量子体系由两个粒子组成，粒子间相互作用微弱，可以忽略。已知单粒子轨道态
+        有 3 种：$\varphi_a$、$\varphi_b$、$\varphi_c$。分别就以下两种情况，
+        求体系的可能（独立）状态数目（写出数目即可）：（i）无自旋全同粒子；
+        （ii）自旋 $\frac{1}{2}$ 的全同粒子。
+  \end{wen}
+
+  \workslot
+  \workkeep
+\item 电子为自旋 $\frac{1}{2}$ 的费米子，其自旋 $z$ 分量的两个本征态记为
+      $\alpha$ 和 $\beta$，而自旋 $x$ 分量的两个本征态记为 $\alpha_x$ 和
+      $\beta_x$。对于两个粒子的自旋单态，可记为
+      \[
+        \ket{S}=\frac{1}{\sqrt{2}}\Bigl[\alpha(1)\beta(2)-\alpha(2)\beta(1)\Bigr],
+      \]
+      证明该自旋单态可记为
+      \[
+        \ket{S}=\frac{1}{\sqrt{2}}\Bigl[\alpha_x(1)\beta_x(2)
+          -\alpha_x(2)\beta_x(1)\Bigr].
+      \]
+
+  \workslot
+  \workkeep
+\item 在三维实空间中，球坐标系和直角坐标系的单位矢量分别记为
+      $(\hat{\bm{r}},\hat{\bm{\theta}},\hat{\bm{\varphi}})$ 和
+      $(\hat{\bm{i}},\hat{\bm{j}},\hat{\bm{k}})$，另外，三维梯度算符在球坐标中
+      表示为
+      \[
+        \nabla=\hat{\bm{r}}\frac{\partial}{\partial r}
+          +\hat{\bm{\theta}}\frac{1}{r}\frac{\partial}{\partial\theta}
+          +\hat{\bm{\varphi}}\frac{1}{r\sin\theta}
+            \frac{\partial}{\partial\varphi},
+      \]
+      由此证明处于三维实空间中粒子轨道角动量算符与径向自由度 $r$ 无关。
+
+  \workslot
+  \workkeep
+\item 某三能级体系哈密顿量矩阵为
+      \[
+        \hat{H}=\begin{pmatrix}
+          a&0&b\\
+          0&c&0\\
+          b&0&a
+        \end{pmatrix},
+      \]
+      其中 $a$、$b$、$c$ 为实常数。已知体系 $t=0$ 时刻处于量子态
+      \[
+        \ket{\psi(0)}=\begin{pmatrix}0\\1\\0\end{pmatrix},
+      \]
+      求 $t$ 时刻体系量子态。
+
+  \workslot
+  \workkeep
+\item $x$-$y$ 平面内质量为 $m$ 的二维粒子被限制在边长为 $a$ 的正方形区域内，
+      \[
+        V(x,y)=\begin{cases}
+          0, & |x|<\dfrac{a}{2},\ |y|<\dfrac{a}{2},\\[1.4mm]
+          \infty, & \text{other}.
+        \end{cases}
+      \]
+  \begin{wen}
+  \item 求粒子本征能量与波函数；
+  \item 确定粒子波函数的完整力学量组；
+  \item 基态和第一激发态的简并度；
+  \item 若体系受微扰
+        $\hat{H}'=\beta\,\delta\!\left(x+\dfrac{a}{4}\right)
+          \delta\!\left(y+\dfrac{a}{4}\right)$，$\beta$ 为小量，
+        用微扰论求基态和第一激发态的一级能量修正。
+  \end{wen}
+
+  \workslot
+\end{timu}

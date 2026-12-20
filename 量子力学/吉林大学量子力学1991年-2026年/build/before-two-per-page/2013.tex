@@ -1,0 +1,86 @@
+% =====================================================================
+%  2013 年 852 量子力学（仅题干，据真题 PDF 整理）
+%  原始页面：原始截图/qz2013_p1.png … qz2013_p5.png
+% =====================================================================
+\yearhead{2013}
+
+\begin{timu}
+
+\item 简答题
+  \begin{wen}
+  \item 有人说“一维粒子的定态解一定是非简并的”，你是否同意这种观点，简述理由。
+  \item 在直角坐标系中角动量算符的三分量记为 $\hat{L}_x$、$\hat{L}_y$ 和 $\hat{L}_z$，
+        定义升降算符 $\hat{L}_\pm=\hat{L}_x\pm\ii\hat{L}_y$，其中 $\ii$ 是虚数单位，
+        证明 $\hat{L}_+\hat{L}_-$ 为厄米算符，并求出其本征值和本征态。
+  \item 平移算符 $\hat{D}(a)$ 作用于任意波函数 $\psi(x)$ 有如下结果：
+        $\hat{D}(a)\psi(x)=\psi(x+a)$，其中 $a$ 为具有长度量纲的实常数，
+        证明 $\hat{D}(a)$ 和动量算符 $\hat{p}_x$ 对易，并将 $\hat{D}(a)$
+        表示为动量算符 $\hat{p}_x$ 的函数。
+  \item $\hat{A}$ 和 $\hat{B}$ 是某 Hilbert 空间中的两个力学量算符，而且 $\hat{A}$
+        和 $\hat{B}$ 的共同本征态集构成该 Hilbert 空间的完备基矢集，
+        证明 $[\hat{A},\hat{B}]=0$。
+  \item 利用 Dirac 符号，一维动量算符和位置算符的本征方程可写为：
+        $\hat{p}\ket{p}=p\ket{p}$ 和 $\hat{x}\ket{x}=x\ket{x}$，
+        设 $\ket{\varnothing}$ 为任一量子态，证明
+        $\bra{p}\hat{x}\ket{\varnothing}
+        =\ii\hbar\dfrac{\partial}{\partial p}\braket{p}{\varnothing}$。
+  \end{wen}
+
+  \workslot
+  \workkeep
+\item （25 分）在由正交归一基矢 $\ket{u_1}$、$\ket{u_2}$ 和 $\ket{u_3}$ 构成的三维
+      Hilbert 空间中，哈密顿量算符 $\hat{H}$ 和某力学量算符 $\hat{B}$ 的矩阵形式为
+      \[
+        \hat{H}=\hbar\omega\begin{pmatrix}1&0&0\\0&2&0\\0&0&2\end{pmatrix},
+        \qquad
+        \hat{B}=b\begin{pmatrix}1&0&0\\0&0&1\\0&1&0\end{pmatrix}
+      \]
+      其中 $\omega$ 和 $b$ 为常数，
+  \begin{wen}
+  \item 证明 $\hat{B}$ 为守恒量；
+  \item 求在该空间中 $\hat{H}$ 和 $\hat{B}$ 的共同本征态；
+  \item 求在 $\hat{B}$ 的本征态表象中 $\hat{H}$ 的矩阵形式。
+  \end{wen}
+
+  \workslot
+  \workkeep
+\item （25 分）类氢离子的电子处于库仑势阱 $V(r)=-Ze^2/r$ 中，其中 $Z$ 为正的
+      实常数，在球坐标系及 Pauli 表象下其束缚态波函数为
+      \[
+        \Psi(r,\theta,\phi,s_z)=\frac{1}{\sqrt{2}}R_{nl}(r)Y_{lm}(\theta,\phi)
+        \left(\xi_+-\xi_-\right),
+      \]
+      其中 $R_{nl}(r)$ 为径向波函数，$Y_{lm}(\theta,\phi)$ 为球谐函数，
+      $\xi_\pm$ 为自旋算符 $\hat{s}_z$ 的两个本征态，求在该状态下
+  \begin{wen}
+  \item 电子动能的平均值；
+  \item 轨道和自旋角动量 $x$ 分量的平均值 $\expv{\hat{L}_x}$ 和
+        $\expv{\hat{s}_x}$
+  \end{wen}
+
+  \workslot
+  \workkeep
+\item （25 分）某体系哈密顿量的矩阵形式为
+      \[
+        \hat{H}=\begin{pmatrix}e&\delta&\delta\\\delta&e&0\\\delta&0&2e\end{pmatrix}
+      \]
+      其中 $e$ 和 $\delta$ 为大于零的实常数，而且有 $\delta\ll e$，
+      试利用微扰理论计算该体系能量本征值的最低阶近似值。
+
+  \workslot
+  \workkeep
+\item （25 分）一静止的电子处于随时间振荡的磁场 $B=B_0k\cos(\omega t)$ 中，
+      其中 $B_0$ 和 $\omega$ 代表振荡磁场的振幅和角频率，$k$ 表示沿 $z$ 方向的
+      单位矢量，该电子和磁场的相互作用哈密顿量为
+      $\hat{H}=\alpha\hat{\bm{S}}\cdot\bm{B}$，其中 $\alpha$ 为实常数，$\hat{\bm{S}}$ 表示
+      电子的自旋角动量算符，电子自旋沿 $x$ 方向分量 $\hat{s}_x$ 的两个本征态
+      $\chi_\pm$ 满足本征方程 $\hat{s}_x\chi_\pm=\pm(\hbar/2)\chi_\pm$。
+      如果初始时刻电子处于 $\chi_+$ 态，
+  \begin{wen}
+  \item 求在其后任意时刻测量 $\hat{s}_x$ 所得测量值为 $-\hbar/2$ 的概率；
+  \item 在保持磁场振荡频率不变的情况下，求实现电子自旋指向从 $x$ 方向到 $-x$
+        方向的完全翻转所需的最小磁场振幅。
+  \end{wen}
+
+  \workslot
+\end{timu}

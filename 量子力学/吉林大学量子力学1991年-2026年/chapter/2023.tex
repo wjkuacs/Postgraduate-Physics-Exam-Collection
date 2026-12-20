@@ -1,0 +1,113 @@
+% =====================================================================
+%  2023 年 854 量子力学（仅题干，据真题 PDF 整理）
+%  原始页面：原始截图/qz2023_p1.png … 原始截图/qz2023_p3.png
+% =====================================================================
+\yearhead{2023}
+
+\begin{timu}[itemsep=0.4ex,topsep=0.2ex]
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+简答题（50 分，每小题 10 分）
+  \begin{wen}[itemsep=0.1ex,topsep=0.2ex]
+  \item 利用不确定性原理证明：若粒子束缚在有限的空间范围内，其平均
+        动能一定大于 $0$；
+  \item 已知宇称算符 $\hat{I}$ 作用于任意量子态 $\psi(\vec{r})$，有
+        $\hat{I}\psi(\vec{r})=\psi(-\vec{r})$。请验证下列算符是否与宇称算符
+        $\hat{I}$ 对易：$\hat{x}$、$\hat{p}_x$、$\hat{L}_x$、$\hat{s}_x$，
+        它们分别为坐标算符、动量算符、轨道角动量和自旋角动量的 $x$ 分量；
+  \item 设两个电子体系的哈密顿量为
+        $\hat{H}=\gamma\hat{\vec{S}}_1\cdot\hat{\vec{S}}_2$，其中 $\hat{\vec{S}}_1$ 和
+        $\hat{\vec{S}}_2$ 分别表示两个电子的自旋角动量，$\gamma$ 为正的实常数，
+        写出该体系的基态能级和基态波函数。
+  \end{wen}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+有一自旋量子数 $S=1$ 的微观粒子，系统哈密顿量为
+      $\hat{H}=\gamma\hat{\vec{S}}\cdot\hat{\vec{p}}$，其中 $\gamma$ 为正实数，
+      $\hat{\vec{S}}$ 为粒子的自旋算符，$\hat{\vec{p}}$ 为粒子的动量算符。在
+      $\{\hat{S}^2,\hat{S}_z\}$ 表象下，自旋算符 $\hat{\vec{S}}$
+      三分量的矩阵形式为：
+      \[
+        \hat{S}_x=\frac{\hbar}{\sqrt{2}}
+        \begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix},
+        \qquad
+        \hat{S}_y=\frac{\hbar}{\sqrt{2}}
+        \begin{pmatrix}0&-\ii&0\\ \ii&0&-\ii\\0&\ii&0\end{pmatrix},
+        \qquad
+        \hat{S}_z=\hbar
+        \begin{pmatrix}1&0&0\\0&0&0\\0&0&-1\end{pmatrix}
+      \]
+  \begin{wen}[itemsep=0.1ex,topsep=0.2ex]
+  \item 写出系统的一组力学量完全集；
+  \item 求出系统的能量本征值和本征函数；
+  \item 分析系统零能级的简并度；
+  \item 设 $t=0$ 时体系的初始波函数为
+        \[
+          \psi=\frac{1}{\sqrt{2\pi\hbar}}
+          \begin{pmatrix}
+            \frac{1}{\sqrt{2}}\\[1mm] 0\\[1mm] \frac{1}{\sqrt{2}}
+          \end{pmatrix}
+          e^{\frac{\ii}{\hbar}p_xx},
+        \]
+        求 $t>0$ 时系统状态的波函数。
+  \end{wen}
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+三维自由粒子处在 $z$ 方向的匀强磁场中，该磁场可用 Landau 规范
+      $\vec{A}=(-By,0,0)$ 描述，体系哈密顿量为
+      $\hat{H}=\dfrac{1}{2m}\left(\hat{\vec{p}}-\dfrac{q}{c}\vec{A}\right)^{2}$，
+      其中 $m$、$q$ 分别为粒子的质量和电荷，$c$ 为光速。
+  \begin{wen}[itemsep=0.1ex,topsep=0.2ex]
+  \item 证明规范势的引入并没有破坏体系沿 $x$ 和 $z$ 方向的平移对称性，
+        即 $\hat{p}_x$ 和 $\hat{p}_z$ 仍为守恒量；
+  \item 求解该系统粒子的能量本征值和本征函数；
+  \item 写出粒子的速度算符，并计算其在能量本征值上的期望值。
+  \end{wen}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+在只考虑原子核提供库仑势的情况下，氢原子核外电子的哈密顿量为
+      $\hat{H}=\hat{T}-\dfrac{e^2}{r}$，其中 $\hat{T}$ 为电子的动能算符，
+      $\hat{H}$ 的本征态可由 $n,l,m$ 三个量子数描述，记为
+      $\psi_{nlm}(\vec{r})$，对于 $n=2$ 能级，在不考虑自旋的情况下是
+      $4$ 重简并的，相应的本征态 $\psi_{nlm}(\vec{r})$ 张成一个 $4$ 维的
+      Hilbert 空间。
+  \begin{wen}[itemsep=0.1ex,topsep=0.2ex]
+  \item 证明：该 $4$ 维 Hilbert 空间存在如下形式的正交归一化基矢：
+        \[
+          \psi_1(\vec{r})=u(r)x,\quad \psi_2(\vec{r})=u(r)y,\quad
+        \psi_3(\vec{r})=u(r)z,\quad \psi_4(\vec{r})=w(r)
+        \]
+        其中 $r=\sqrt{x^2+y^2+z^2}$；
+  \item 若该原子置于一个沿 $z$ 方向的匀强电场中，电场引起的附加哈密顿量为
+        $\hat{H}_1=eEz$，其中 $E$ 为电场强度，
+        利用微扰论分析 $n=2$ 能级的劈裂情况。
+  \end{wen}
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+氦原子核外有两个电子，其哈密顿量为：
+      \[
+        \hat{H}=\left(\hat{T}_1-\frac{2e^2}{r_1}\right)
+        +\left(\hat{T}_2-\frac{2e^2}{r_2}\right)
+        +\frac{e^2}{|\vec{r}_1-\vec{r}_2|}
+      \]
+      其中 $\hat{T}_1$ 和 $\hat{T}_2$ 分别为两个电子的动能算符，
+      $\vec{r}_1$ 和 $\vec{r}_2$ 为两个电子的坐标，以类氢原子基态波函数
+      $\varphi_{100}(r)=\sqrt{\dfrac{Z^3}{a_0^3\pi}}
+      \exp\!\left(-\dfrac{Z}{a_0}r\right)$ 构成两个电子空间波函数的试探解
+      $\psi(\vec{r}_1,\vec{r}_2)=\varphi_{100}(r_1)\varphi_{100}(r_2)$，其中
+      $a_0=\dfrac{\hbar^2}{m_ee^2}$ 为 Bohr 半径，$Z$ 为变分参数。用变分法估算
+      氦原子的基态能级。
+      \[
+        \left(\text{提示：}\ \int_0^{+\infty}\!\!\int_0^{+\infty}
+        \frac{\exp(-2b(r_1+r_2))}{|\vec{r}_1-\vec{r}_2|}
+        \,\dd r_1\dd r_2=\frac{5\pi^2}{8b^5}\right)
+      \]
+\end{minipage}
+\vfill
+\end{timu}

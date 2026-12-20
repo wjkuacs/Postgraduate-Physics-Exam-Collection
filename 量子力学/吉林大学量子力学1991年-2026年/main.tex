@@ -1,0 +1,168 @@
+% =====================================================================
+%  吉林大学  854 量子力学  历年真题重制版（1991--2026，含 1991–1993、1999、2000–2026）
+%  仅收录题干，不含解答；原始页面截图见 原始截图/ 目录。
+%  编译：xelatex main.tex  （需 TeX Live 完整版，ctex 宏包）
+% =====================================================================
+\documentclass[11pt,a4paper]{ctexart}
+
+\usepackage[margin=2.25cm,top=2.4cm,bottom=2.2cm]{geometry}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,patterns,decorations.pathmorphing,
+  decorations.markings,angles,quotes,positioning}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,urlcolor=blue]{hyperref}
+
+% ---------------- 附图（据原卷示意图用 TikZ 重绘） ----------------
+\tikzset{
+  fig/.style={line width=0.55pt,>=Stealth,font=\small},
+  dim/.style={<->,>=Stealth,line width=0.4pt},
+  ax/.style={->,>=Stealth,line width=0.55pt},
+  dashl/.style={dashed,line width=0.4pt},
+  thinl/.style={line width=0.4pt},
+  ground/.style={line width=1pt},
+  wall/.style={pattern=north east lines,pattern color=black!50,line width=0.4pt},
+  ball/.style={circle,draw,line width=0.55pt,inner sep=0pt},
+  lbl/.style={font=\small,inner sep=1pt},
+  smlbl/.style={font=\footnotesize,inner sep=0.5pt},
+}
+\newenvironment{figbox}
+  {\par\addvspace{0.5ex}\begin{center}\begin{tikzpicture}[fig]}
+  {\end{tikzpicture}\end{center}\par\addvspace{0.2ex}}
+
+% ---------------- 目录样式 ----------------
+\renewcommand{\cfttoctitlefont}{\hfill\Large\bfseries}
+\renewcommand{\cftaftertoctitle}{\hfill}
+\renewcommand{\contentsname}{目\quad 录}
+\setlength{\cftbeforesecskip}{2pt}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+
+% ---------------- 页面样式 ----------------
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small 吉林大学\quad 量子力学（854）}
+\fancyhead[R]{\small 历年真题（1991--2026）}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.4ex}
+\linespread{1.35}
+
+% ---------------- 量子力学常用记号 ----------------
+\newcommand{\ket}[1]{\left| #1 \right\rangle}
+\newcommand{\bra}[1]{\left\langle #1 \right|}
+\newcommand{\braket}[2]{\left\langle #1 \middle| #2 \right\rangle}
+\newcommand{\ketbra}[2]{\left| #1 \right\rangle\!\left\langle #2 \right|}
+\newcommand{\expv}[1]{\left\langle #1 \right\rangle}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\ii}{\mathrm{i}}
+
+% 标题：年份小节
+\ctexset{section/format=\Large\bfseries\raggedright}
+\newcommand{\yearhead}[1]{%
+  \clearpage
+  \phantomsection
+  \addcontentsline{toc}{section}{#1\ 年}%
+  \section*{#1 年}%
+  \vspace{-1.2ex}%
+  {\color{blue!45!black}\hrule height 0.8pt}%
+  \vspace{0.6ex}%
+}
+
+% ---------------- 行间公式间距与行内公式样式 ----------------
+\AtBeginDocument{%
+  \everymath{\displaystyle}%
+  \setlength{\abovedisplayskip}{6pt plus 2pt minus 2pt}%
+  \setlength{\belowdisplayskip}{6pt plus 2pt minus 2pt}%
+  \setlength{\abovedisplayshortskip}{3pt plus 1pt}%
+  \setlength{\belowdisplayshortskip}{3pt plus 1pt}%
+}
+
+% 题目列表：一级为原卷大题
+\newlist{timu}{enumerate}{1}
+\setlist[timu]{label=\textbf{\arabic*．},leftmargin=2.6em,itemsep=0.7ex,
+  topsep=0.35ex,parsep=0pt,labelsep=0.6em}
+% 大题内的小问 (1)(2)(3)
+\newlist{wen}{enumerate}{1}
+\setlist[wen]{label=(\arabic*),leftmargin=2.2em,itemsep=0.5ex,
+  topsep=0.45ex,parsep=0pt}
+
+% ---------------- 做题留白 ----------------
+% 每道大题正文之后插入一块不可断页的空白，供手写作答。
+% 要整体调整留白高度，只改 \workheight（如 4cm 更紧凑、6cm 更宽松）。
+\newlength{\workheight}
+\setlength{\workheight}{5cm}
+\newcommand{\workslot}{%
+  \par\nobreak
+  \vspace{0.5ex}%
+  \noindent\vbox to \workheight{\vfil}%
+  \par\nobreak
+  \vspace{0.6ex}%
+}
+% 让一道题整体（题干+留白）尽量不从页面底部开始
+\newcommand{\workkeep}{\needspace{5cm}}
+
+% 允许适度拉伸，避免长公式行溢出到版心之外（保证任何一行都不会被裁切）
+\setlength{\emergencystretch}{2.5em}
+\tolerance=2000
+\hbadness=10000
+
+% ---------------- 文档信息 ----------------
+\title{\vspace{-1.6cm}
+  {\Huge\bfseries 吉林大学\quad 量子力学}\\[3mm]
+  {\LARGE 历年真题重制版（1991--2026）}\\[2mm]
+  {\large 科目代码 854（2013 年为 852；1991--2012 年以原卷为准；缺 1994--1998 年）}}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+\thispagestyle{empty}
+\vspace{-4mm}
+
+\clearpage
+\input{说明.tex}
+
+\clearpage
+\tableofcontents
+
+\input{chapter/1991.tex}
+\input{chapter/1992.tex}
+\input{chapter/1993.tex}
+\input{chapter/1999.tex}
+\input{chapter/2000.tex}
+\input{chapter/2001.tex}
+\input{chapter/2002.tex}
+\input{chapter/2003.tex}
+\input{chapter/2004.tex}
+\input{chapter/2005.tex}
+\input{chapter/2006.tex}
+\input{chapter/2007.tex}
+\input{chapter/2008.tex}
+\input{chapter/2009.tex}
+\input{chapter/2010.tex}
+\input{chapter/2011.tex}
+\input{chapter/2012.tex}
+\input{chapter/2013.tex}
+\input{chapter/2014.tex}
+\input{chapter/2015.tex}
+\input{chapter/2016.tex}
+\input{chapter/2017.tex}
+\input{chapter/2018.tex}
+\input{chapter/2019.tex}
+\input{chapter/2020.tex}
+\input{chapter/2021.tex}
+\input{chapter/2022.tex}
+\input{chapter/2023.tex}
+\input{chapter/2024.tex}
+\input{chapter/2025.tex}
+\input{chapter/2026.tex}
+\end{document}

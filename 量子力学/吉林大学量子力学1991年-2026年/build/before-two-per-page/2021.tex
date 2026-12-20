@@ -1,0 +1,106 @@
+% =====================================================================
+%  2021 年 854 量子力学（仅题干，据真题 PDF 整理）
+%  原始页面：原始截图/qz2021_p1.png … qz2021_p3.png
+% =====================================================================
+\yearhead{2021}
+
+\begin{timu}
+
+\item 简答题
+  \begin{wen}
+  \item 设粒子的坐标为 $\bm{r}$，$\bm{r}_0$ 是空间某一定点的坐标。在坐标表象下，
+        该粒子在 $\bm{r}_0$ 点的密度算符为
+        $\hat{n}(\bm{r}_0)=\delta(\bm{r}-\bm{r}_0)$，写出该密度算符在无表象情况下的
+        Dirac 符号形式。
+  \item 二维电子的哈密顿量为 $\hat{H}=\gamma\hat{\bm{\sigma}}\cdot\hat{\bm{p}}$，其中
+        $\gamma$ 为实常数，$\hat{\bm{\sigma}}=(\hat{\sigma}_x,\hat{\sigma}_y)$ 为描述电子
+        自旋的泡利矩阵，而 $\hat{\bm{p}}=(\hat{p}_x,\hat{p}_y)$ 为电子的动量算符，
+        求电子速度算符 $\hat{\bm{v}}$ 的具体形式，并分析常数 $\gamma$ 的量纲。
+  \item 设两个电子同处于一维谐振子势场中，忽略两电子之间的相互作用，当一个电子
+        处于基态 $\varphi_0(x)$，而另一个电子处于第一激发态 $\varphi_1(x)$，
+        写出该二电子体系的能量和波函数。
+  \end{wen}
+
+  \workslot
+  \workkeep
+\item 质量为 $\mu$ 的粒子处于一维无限深方势阱中：
+      \[
+        V(x)=
+        \begin{cases}
+          \infty, & x<0,\ x>a,\\[2pt]
+          0,      & 0\le x\le a,
+        \end{cases}
+      \]
+      $t=0$ 时刻，波函数为
+      $\psi(x,0)=A\sin\dfrac{\pi x}{a}\cos^{2}\dfrac{\pi x}{2a}$，其中 $A$ 为常数。
+  \begin{wen}
+  \item 求 $t>0$ 时，粒子的波函数；
+  \item 计算 $t>0$ 时，粒子能量和动量的平均值，分析它们依赖或不依赖于时间的原因；
+  \item 计算 $t>0$ 时，粒子处于 $0\le x\le\dfrac{a}{2}$ 内的几率。
+  \end{wen}
+
+  \workslot
+  \workkeep
+\item 对于自旋为 $\dfrac{3}{2}$ 的粒子，$\{\hat{S}^{2},\hat{S}_z\}$ 共同本征态按
+      $\hat{S}_z$ 的本征值由大到小排列分别记为
+      $\ket{1},\ket{2},\ket{3},\ket{4}$。在该表象下的自旋算符的 $x$ 分量
+      $\hat{S}_x$ 表示矩阵为：
+      \[
+        \hat{S}_x=\frac{\hbar}{2}
+        \begin{pmatrix}
+          0        & \sqrt{3} & 0        & 0        \\
+          \sqrt{3} & 0        & 2        & 0        \\
+          0        & 2        & 0        & \sqrt{3} \\
+          0        & 0        & \sqrt{3} & 0
+        \end{pmatrix}
+      \]
+  \begin{wen}
+  \item 设有两个量子态
+        $\ket{+}=\ket{1}+\sqrt{3}\ket{2}+\sqrt{3}\ket{3}+\ket{4}$ 和
+        $\ket{-}=\ket{1}-\sqrt{3}\ket{2}+\sqrt{3}\ket{3}-\ket{4}$，
+        证明这两个态都是 $\hat{S}_x$ 的本征态；
+  \item 另有一量子态可表示为 $\ket{\psi}=N\bigl(\ket{+}+\ket{-}\bigr)$，
+        确定归一化系数 $N$，并计算该态上 $s_z$ 的期望值。
+  \end{wen}
+
+  \workslot
+  \workkeep
+\item 只计入电子与核之间的库仑相互作用时，氢原子的电子态有严格的本征解，其本征解
+      可标记为 $\ket{nlm}\ket{m_s}$，其中 $n,l,m,m_s$ 分别为主量子数、轨道角动量
+      量子数、轨道磁量子数和自旋磁量子数。构造电子态：
+      $u_{1m_s}=\ket{210}\ket{m_s}$，
+      $u_{2m_s}=\dfrac{1}{\sqrt{2}}\bigl(\ket{211}+\ket{21\,-1}\bigr)\ket{m_s}$，
+      $u_{3m_s}=\dfrac{1}{\sqrt{2}}\bigl(\ket{211}-\ket{21\,-1}\bigr)\ket{m_s}$。
+  \begin{wen}
+  \item 证明 $u_{1m_s}$、$u_{2m_s}$ 和 $u_{3m_s}$ 也都是氢原子的本征态；
+  \item 若引入自旋轨道相互作用
+        $\hat{H}_{SOC}=f(r)\hat{\bm{S}}\cdot\hat{\bm{L}}$，其中 $\hat{\bm{S}}$ 和
+        $\hat{\bm{L}}$ 分别为自旋角动量算符和轨道角动量算符，试给出
+        $\hat{H}_{SOC}$ 在由 $u_{1,\frac{1}{2}}$、$u_{2,\frac{1}{2}}$、
+        $u_{3,\frac{1}{2}}$、$u_{3,-\frac{1}{2}}$、$u_{2,-\frac{1}{2}}$、
+        $u_{1,-\frac{1}{2}}$ 作为基矢的六维子空间中的矩阵形式。
+
+        已知：
+        $\left|\bra{u_{2,\frac{1}{2}}}\hat{H}_{SOC}\ket{u_{1,-\frac{1}{2}}}\right|=\lambda$，
+        \[
+          \hat{L}_{\pm}\ket{lm}
+          =\sqrt{(l\mp m)(l\pm m+1)}\,\hbar\ket{l\ m\pm 1}
+        \]
+  \end{wen}
+
+  \workslot
+  \workkeep
+\item 两个非全同粒子的自旋量子数均为 $\dfrac{1}{2}$。固有磁矩分别为
+      $\hat{\bm{M}}_1=\alpha\hat{\bm{S}}_1$ 和
+      $\hat{\bm{M}}_2=\beta\hat{\bm{S}}_2$，其中 $\hat{\bm{S}}_1$ 和
+      $\hat{\bm{S}}_2$ 为两粒子的自旋算符，$\alpha,\beta$ 为实数，现两个粒子处于
+      均匀磁场 $\bm{B}=(0,0,B_0)$ 中且两粒子之间存在相互作用
+      $\hat{w}=r\hat{\bm{S}}_1\cdot\hat{\bm{S}}_2$，$r$ 为相互作用常数。
+  \begin{wen}
+  \item 求该体系本征能量的严格解。
+  \item 若两粒子间的相互作用 $\hat{w}=r\hat{\bm{S}}_1\cdot\hat{\bm{S}}_2$
+        可视为微扰，用微扰论求体系能量一、二级近似。
+  \end{wen}
+
+  \workslot
+\end{timu}
