@@ -1,0 +1,78 @@
+% 来源：原始截图/qz2007_p1.png（华南理工大学 2007 年招收硕士研究生入学考试量子力学试题）
+\yearhead{2007}
+
+可能用到的公式：
+\begin{align*}
+  \int x^n e^{ax}\,\dd x &= \frac{x^n}{a}e^{ax}-\frac{n}{a}\int x^{n-1}e^{ax}\,\dd x \quad (n>0)\\
+  \int_0^\infty x^{2n}e^{-ax^2}\,\dd x &= \frac{(2n-1)!!}{2^{n+1}a^n}\sqrt{\frac{\pi}{a}} \quad (a>0)
+\end{align*}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+试确定当粒子的能量为 $0<E<V_0$ 时处于两个耦合势阱
+\[
+  V(x)=\begin{cases}
+    \infty, & x<-a-b,\\
+    0, & -a-b<x<-b \quad (\text{区域 } I),\\
+    V_0, & -b<x<b \quad (\text{区域 } II),\\
+    0, & b<x<a+b \quad (\text{区域 } III),\\
+    \infty, & a+b<x
+  \end{cases}
+\]
+中的能级. 试与孤立势阱（$b=\infty$）比较，证明在耦合势阱（$b$ 为有限）情况下，每个能级应该分裂为两个子能级.
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+证明：
+\begin{wen}[label=(\alph*)]
+  \item 处于势场 $V(\mathbf{r})$ 中粒子的轨道角动量 $\mathbf{L}$ 的期望值的变化率等于力矩的期望值：
+  \[
+    \frac{\dd}{\dd t}\expv{\mathbf{L}}=\expv{\mathbf{N}}
+  \]
+  where $\mathbf{N}=\mathbf{r}\times(-\nabla V)$.
+  \item 对于球对称势有 $\dfrac{\dd}{\dd t}\expv{\mathbf{L}}=0$.
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一个自旋为 $\dfrac{1}{2}$ 的粒子处于态 $\chi=\dfrac{1}{\sqrt{2}}\begin{pmatrix}1\\1\end{pmatrix}$
+\begin{wen}[label=(\alph*)]
+  \item 如果测量 $S_z$ 和 $S_x$，问得到值为 $+\dfrac{\hbar}{2}$ 和 $-\dfrac{\hbar}{2}$ 的几率？
+  \item 求 $S_z$ 和 $S_x$ 的期望值.
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+体系的哈密顿量为
+\[
+  H=\frac{p^2}{2m}+\frac{1}{2}m\omega^2 x^2+\hbar\omega\left(\sqrt{\frac{m\omega}{\hbar}}\,x\right)^4 \quad \text{对所有 } x
+\]
+取试探波函数
+\[
+  \psi_t(x,b)=\frac{1}{\pi^{1/4}}\left(\frac{mb}{\hbar}\right)^{1/4}\exp\left(-\frac{mbx^2}{2\hbar}\right)
+\]
+试估计体系的基态能量（$b$ 为变分参数）.
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+设粒子被束缚在一个二维方盒子中. 方盒的边长为 $L$，并沿 $x,y$ 轴，其中一个顶点处于原点 $o$.
+\begin{wen}[label=(\alph*)]
+  \item 求本征值和本征函数.
+  \item 如果引入一个小的扰动
+  \[
+    V(x,y)=L^2 V_1\,\delta\!\left(x-\frac{L}{4}\right)\delta\!\left(y-\frac{L}{4}\right)
+  \]
+  求基态能级的变化（一级近似）.
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+粒子入射在一个球对称势 $V(r)=\dfrac{\beta}{r}\exp(-\gamma r)$ 上，$\beta$ 和 $\gamma$ 为常数.
+\begin{wen}[label=(\alph*)]
+  \item 求微分散射截面.
+  \item 证明当能量为 $E$ 的 $\alpha$-粒子朝原子序数为 $Z$ 的原子核上入射时，从 (a) 中所得结果可以得到 Rutherford 散射公式 $\dfrac{\dd\sigma}{\dd\Omega}=\left\{\dfrac{Ze^2}{8\pi\varepsilon_0 E\sin^2(\theta/2)}\right\}^2$.
+\end{wen}
+\end{minipage}\vfill
+\end{timu}

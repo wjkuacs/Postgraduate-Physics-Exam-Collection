@@ -1,0 +1,66 @@
+% 来源：原始截图/qz2014_p1.png（华南理工大学 2014 年招收硕士研究生入学考试量子力学试题）
+\yearhead{2014}
+
+可能用到的公式
+\begin{align*}
+  \int_0^\infty x^n e^{-ax}\,\dd x &= \frac{n!}{a^{n+1}} \quad (a>0)\\
+  \int_0^\infty x^{2n}e^{-a^2 x^2}\,\dd x &= \sqrt{\pi}\frac{(2n)!}{n!}\left(\frac{1}{2a}\right)^{2n+1} \quad (a>0)\\
+  \int_0^\infty x^{2n+1}e^{-a^2 x^2}\,\dd x &= \frac{n!}{2}\left(\frac{1}{a}\right)^{2n+2} \quad (a>0)
+\end{align*}
+
+\textbf{（本试卷共 5 大题，每题 30 分，总分为 150 分）}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\begin{wen}
+  \item 证明在定态中，概率流与时间无关.
+  \item 在一维势场中运动的粒子，势能关于原点对称：$V(-x)=V(x)$，证明粒子的定态波函数具有确定的宇称.
+  \item 算符 $\ii\dfrac{\dd}{\dd x}$ 是否是厄米算符，说明其原因.
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+粒子从左边入射到如下势垒中，
+\[
+  V(x)=\begin{cases}
+    0, & x<0\\
+    V_1, & 0\le x\le a\\
+    V_2, & x>a
+  \end{cases}
+\]
+粒子的能量 $E$ 满足 $V_2<E<V_1$，求粒子的透过率.
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一个质量为 $m$ 的粒子被 $x=0,a$ 处的无限高墙限制在区间 $0<x<a$ 中运动. 初始时刻，该粒子在区间的左半部分具有相同的概率：
+\[
+  \Psi(x,0)=\begin{cases}
+    \sqrt{\dfrac{2}{a}}, & 0<x<\dfrac{a}{2}\\
+    0, & \dfrac{a}{2}<x<a
+  \end{cases}
+\]
+\begin{wen}[label=(\alph*)]
+  \item 求时间相关波函数 $\Psi(x,t)$.
+  \item 粒子处于第 $n$ 个本征态的概率是多少？
+  \item 写出粒子能量期望值的表达式.
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+两个自旋为 $\dfrac{1}{2}$ 的粒子间有磁矩相互作用，设它们的质量很大，动能可以忽略，$\hat{H}_0=\lambda\hat{\mathbf{S}}_1\cdot\hat{\mathbf{S}}_2$，求该系统的能量本征值、本征函数和简并度.
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+设在 $\hat{H}_0$ 表象中，$\hat{H}$ 的矩阵为：
+\[
+  H=\begin{bmatrix}
+    E_1^{(0)} & 0 & a\\
+    0 & E_2^{(0)} & b\\
+    a^* & b^* & E_3^{(0)}
+  \end{bmatrix},\quad E_1^{(0)}<E_2^{(0)}<E_3^{(0)}
+\]
+用微扰法求能量的一阶和二阶修正.
+\end{minipage}\vfill
+\end{timu}

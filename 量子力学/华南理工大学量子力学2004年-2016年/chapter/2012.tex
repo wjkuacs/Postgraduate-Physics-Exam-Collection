@@ -1,0 +1,65 @@
+% 来源：原始截图/qz2012_p1.png（华南理工大学 2012 年招收硕士研究生入学考试量子力学试题）
+\yearhead{2012}
+
+积分公式
+\begin{align*}
+  \int x\cos ax\,\dd x &= \frac{1}{a^2}\cos ax+\frac{x}{a}\sin ax\\
+  \int x\sin ax\,\dd x &= \frac{1}{a^2}\sin ax-\frac{x}{a}\cos ax\\
+  \int_0^\infty x^{2n}e^{-a^2 x^2}\,\dd x &= \sqrt{\pi}\frac{(2n)!}{n!}\left(\frac{1}{2a}\right)^{2n+1}
+\end{align*}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\begin{wen}
+  \item 证明对归一化的波函数
+  \[
+    \Psi(x,t)=\psi(x)e^{-\ii Et/\hbar}
+  \]
+  常数 $E$ 一定为实数；
+  \item 证明定态 Schr\"{o}dinger 方程的解总可以取为实函数；
+  \item 对任意函数，推导对易关系，$[f(x),\hat{p}]$
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+能量为 $E$（其中 $E>V_0$），质量为 $m$ 的粒子从左边入射到图 1 所示的势场中，求：(a) 波函数；(b) 入射波，反射波和透射波的概率流密度；(c) 反射系数和透射系数.
+% 原图：原始截图/qz2012_p1.png
+\begin{figbox}
+  \draw[line width=0.7pt] (-2.2,0) -- (0,0) -- (0,1.6) -- (2.2,1.6);
+  \draw[dashl] (0,0) -- (2.2,0);
+  \node[lbl,left] at (-2.2,0) {$V=0$};
+  \node[lbl,right] at (2.2,1.6) {$V=V_0$};
+  \node[lbl,right] at (2.2,0) {$x$};
+  \node[lbl,below] at (0,-0.08) {$x=0$};
+\end{figbox}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+假设一个电子的自旋状态为 $\ket{\alpha}=a\chi_++b\chi_-$，其中 $\chi_+$ 和 $\chi_-$ 分别为 $S_z$ 的本征旋量：
+\[
+  \chi_+=\begin{pmatrix}1\\0\end{pmatrix},\text{ 本征值 }+\frac{\hbar}{2};\quad
+  \chi_-=\begin{pmatrix}0\\1\end{pmatrix},\text{ 本征值 }-\frac{\hbar}{2}
+\]
+\begin{wen}[label=(\alph*)]
+  \item 计算 $S_x^2,S_y^2,S_x$ 的期望值；
+  \item 讨论在状态 $\ket{\alpha}$ 下测量 $S_x$ 的结果.
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一个质量为 $\mu$ 的粒子处于在二维无限深势阱中
+\[
+  V(x,y)=\begin{cases}
+    0, & 0<x\text{ 与 }y<a\\
+    \infty, & \text{其它地方}
+  \end{cases}
+\]
+设加上微扰 $H'=\lambda xy$（$0\le x,y\le a$）求 $H'$ 对基态能量的修正.
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+用高斯型试探波函数 $\psi(\mathbf{r})=Ae^{-br^2}$ 求解氢原子基态能量，（其中 $b$ 为可调参数）.
+\end{minipage}\vfill
+\end{timu}
