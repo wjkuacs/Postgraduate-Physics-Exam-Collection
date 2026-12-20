@@ -1,0 +1,101 @@
+% =====================================================================
+%  南京理工大学 2022 年招收硕士研究生入学考试量子力学试题
+%  来源：原始截图/qz2022_p1.png、qz2022_p2.png
+% =====================================================================
+\yearhead{2022}
+
+\begin{center}
+表 1：常用物理常数\\[0.5ex]
+\begin{tabular}{ll@{\qquad}ll}
+\hline
+太阳半径 & $7\times 10^8\,\mathrm{m}$ & 普朗克常数（$h$） & $6.6\times 10^{-34}\,\mathrm{J\cdot s}$ \\
+地球半径 & $6\times 10^6\,\mathrm{m}$ & 电子质量（$m_e$） & $9.0\times 10^{-31}\,\mathrm{kg}$ \\
+灰尘质量 & $1\times 10^{-15}\,\mathrm{kg}$ & 中子质量（$m_n$） & $1.6\times 10^{-27}\,\mathrm{kg}$ \\
+细菌质量 & $1\times 10^{-15}\,\mathrm{kg}$ & 基本电荷（元电荷 $e$） & $1.6\times 10^{-19}\,\mathrm{C}$ \\
+$\pi$ & $3.14$ & 真空中光速（$c$） & $3.0\times 10^8\,\mathrm{m/s}$ \\
+\hline
+\end{tabular}
+\end{center}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{简答题（60 分，每小题 5 分，共 12 小题）}
+\begin{wen}
+  \item 为什么粒子的波动性在日常生活中不是很明显？计算下列物体的波长并说明。（已知灰尘的速度为 $0.1\,\mathrm{m/s}$，细菌运动的速度为 $0.1\,\mathrm{mm/s}$，核电站中慢中子的能量大约为 $5\times 10^3\,\mathrm{eV}$，黄光照射金属铯逸出电子速度大约为 $3\times 10^5\,\mathrm{m/s}$，不考虑相对论效应，保留两位有效数字）
+  \item 波函数的标准条件有哪些？波函数归一化的含义是什么？什么样的波函数可以归一化？归一化会随时间变化吗？
+  \item 波函数 $\psi$ 与 $K\psi$、$e^{\ii\alpha}\psi$（$K$、$\alpha$ 均为常数）是否描述同一个状态？为什么？
+  \item 简述量子力学 5 个公设。
+  \item 厄米算符有哪些特性？若 $\hat{A}$ 和 $\hat{B}$ 为厄米算符，证明算符 $\frac{1}{2}(\hat{A}\hat{B}+\hat{B}\hat{A})$、$\frac{1}{2\ii}(\hat{A}\hat{B}-\hat{B}\hat{A})$ 为厄米算符。
+  \item 如果两个算符 $\hat{F}$ 和 $\hat{G}$ 有一组共同本征函数 $\phi_n$，且 $\phi_n$ 组成完全系，证明算符 $\hat{F}$ 和 $\hat{G}$ 对易。
+  \item 写出 $N$ 个无相互作用粒子体系的非相对论含时薛定谔方程和定态薛定谔方程。
+  \item 写出一维自由单粒子的定态薛定谔方程并求解。
+  \item 设 $\hat{H}=\frac{\hat{p}_x^2}{2m}+V(x)$，在 $\hat{x}$ 表象中写出 $\hat{x}$，$\hat{p}_x$，$\hat{H}$ 的矩阵元。已知在 $\hat{x}$ 表象中 $\hat{x}$ 的本征态为 $\delta(x-x')$。
+  \item 一般波函数 $\psi$ 的 $\hat{x}$ 表象 $\psi(x,t)$ 与 $\hat{p}_x$ 表象 $C(p_x,t)$ 之间的关系：
+  \[
+  \psi(x,t)=\frac{1}{\sqrt{2\pi\hbar}}\int_{-\infty}^{\infty}C(p_x,t)e^{\frac{\ii}{\hbar}p_x x}\,\dd p_x,\quad
+  C(p_x,t)=\frac{1}{\sqrt{2\pi\hbar}}\int_{-\infty}^{\infty}\psi(x,t)e^{-\frac{\ii}{\hbar}p_x x}\,\dd x
+  \]
+  现已知动量算符 $\hat{p}_x$ 的本征态在 $\hat{p}_x$ 表象为 $\delta(p_x-p_x')$，求其本征态在 $\hat{x}$ 表象中的形式。
+  \item 什么是全同粒子？具有什么特性？
+  \item 什么是玻色子？什么是费米子？哪些基本粒子是玻色子？哪些基本粒子是费米子？
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{计算题（90 分，每小题 15 分，共 6 小题）}\par\medskip
+(1) 某体系哈密顿量为 $H_0$，有两个能级，$E_1^{(0)}$ 二重简并，$E_2^{(0)}$ 无简并。受微扰 $H'$ 作用后，哈密顿变为（$H_0$ 表象）：
+\[
+H=H_0+H'=
+\begin{bmatrix}
+E_1^{(0)} & 0 & a \\
+0 & E_1^{(0)} & b \\
+a & b & E_2^{(0)}
+\end{bmatrix}
+\]
+\begin{wen}[label=\roman*.]
+  \item 用微扰论公式求解能级（二级近似）。提示：设 $\psi_\alpha$、$\psi_\beta$、$\psi_2^{(0)}$ 表示 $H_0$ 的正交归一的本征函数，当 $\bra{\psi_\alpha}H'\ket{\psi_\alpha}=\bra{\psi_\beta}H'\ket{\psi_\beta}=\bra{\psi_\alpha}H'\ket{\psi_\beta}=0$ 时，一级近似下，简并能级不发生分裂，确定零级波函数，即 $\psi^{(0)}$，将和能量二级修正 $E_2^{(1)}$ 同时进行。（原卷如此，疑 $E_2^{(1)}$ 应为 $E_1^{(2)}$）
+  \item 求能级的精确值，再作近似展开，和微扰结果比较。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{计算题 (2)}\quad 假设一个自旋 $1/2$ 的粒子处在态 $\chi=\dfrac{1}{\sqrt{6}}\begin{pmatrix} 1+\ii \\ 2 \end{pmatrix}$ 中（$S_z$ 表象）。那么如果测量 $S_z$ 和 $S_x$，得到 $\dfrac{\hbar}{2}$ 和 $-\dfrac{\hbar}{2}$ 的几率分别是多少？
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{计算题 (3)}\quad 求粒子在宽度为 $a$ 的一维无限深方势阱中的波函数和能量本征值。其中
+\[
+V(x)=
+\begin{cases}
+0 & 0<x<a, \\
+\infty & x<0,\ x>a
+\end{cases}
+\]
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{计算题 (4)}\quad 氢原子处在基态
+\[
+\psi(r,\theta,\varphi)=\frac{1}{\sqrt{\pi a_0^3}}e^{-r/a_0}
+\]
+求：
+\begin{wen}
+  \item $r$ 的平均值；
+  \item 电子出现在 $r\sim r+\dd r$ 球壳内出现的几率以及最可几半径。（原卷如此，“出现”二字重复）
+\end{wen}
+注：附积分常用公式 $\displaystyle\int_0^\infty x^n e^{-\alpha x}\,\dd x=\frac{n!}{\alpha^{n+1}}$。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{计算题 (5)}\quad 求下列对易关系 $[\hat{L}_x,\hat{L}_y]=?$，$[\hat{L}_x,\hat{P}_x]=?$
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{计算题 (6)}\quad 对自旋为 $1/2$ 的粒子，是否存在态 $\eta=\begin{pmatrix} a \\ b \end{pmatrix}$，使得 $\bar{S}_x=\bar{S}_y=\bar{S}_z=0$？
+\end{minipage}\vfill
+
+\end{timu}

@@ -1,0 +1,104 @@
+% =====================================================================
+%  南京理工大学 2015 年招收硕士研究生入学考试量子力学试题
+%  来源：原始截图/qz2015_p1.png
+% =====================================================================
+\yearhead{2015}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{一、简答题（每小题 8 分，总分 40 分）}
+\begin{wen}[label=\arabic*.]
+  \item 哪些实验现象揭示了微观粒子的波粒二象性（至少写出两条）。
+  \item 薛定谔方程和定态薛定谔方程分别为 \underline{\hspace{4em}}，\underline{\hspace{4em}}。
+  \item 写出量子力学五个基本假设中的任意两个。
+  \item 量子力学中能量算符和动量算符分别写为 \underline{\hspace{4em}}，\underline{\hspace{4em}}。
+  \item 证明关系式 $[\hat{X},\hat{P}_x]=\ii\hbar$
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{二、计算题（本题总分 110 分）}\par\medskip
+1．有一波函数 $\Psi(r,\theta,\varphi)=\dfrac{1}{\sqrt{4\pi}}\left(\dfrac{1}{a_0}\right)^{\frac{3}{2}}2e^{-\frac{r}{a_0}}$。求
+\begin{wen}
+  \item 在点 $(r,\theta,\varphi)$ 附近体积元 $\dd\tau$ 内找到粒子的概率；
+  \item 在 $r\to r+\dd r$ 球壳内找到粒子的概率；
+  \item 在什么位置发现粒子的概率最大。（15 分）
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（计算题 2）设在 $\hat{H}^0$ 表象中，$\hat{H}$ 的矩阵为：
+\[
+\hat{H}=
+\begin{pmatrix}
+E_1^0 & 0 & a \\
+0 & E_2^0 & b \\
+a^* & b^* & E_3^0
+\end{pmatrix},\quad E_1^0<E_2^0<E_3^0.
+\]
+试用微扰论求能量的二级修正。（18 分）
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（计算题 3）利用玻尔-索末菲量子化条件计算在均匀磁场中做圆周运动的电子的可能能量和轨道半径。（玻尔-索末菲量子化条件为 $\oint p\,\dd q=\left(n+\dfrac{1}{2}\right)h$，$p$ 为广义动量，$q$ 为对应的广义坐标）（12 分）
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（计算题 4）用玻恩近似法求粒子在势场
+\[
+U(r)=
+\begin{cases}
+\dfrac{Ze^2}{r}-\dfrac{r}{c}, & r<r_0, \\[1ex]
+0, & r>r_0
+\end{cases}
+\]
+中散射的微分散射截面，其中 $c=\dfrac{r_0^3}{Ze^2}$。（原卷如此，疑 $r/c$ 与 $c$ 之幂次有误，量纲不匹配）（15 分）
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（计算题 5）求 $\hat{S}_x=\dfrac{\hbar}{2}\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$，$\hat{S}_y=\dfrac{\hbar}{2}\begin{pmatrix} 0 & -\ii \\ \ii & 0 \end{pmatrix}$ 的本征值和相应的本征函数。（15 分）
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（计算题 6）假设一氢原子的状态为
+\[
+\psi=
+\begin{pmatrix}
+\dfrac{1}{4}R_{32}(r)Y_{21}(\theta,\varphi) \\[1ex]
+\dfrac{\sqrt{15}}{4}R_{32}(r)Y_{2,-1}(\theta,\varphi)
+\end{pmatrix}
+\]
+\begin{wen}
+  \item 求轨道角动量 $z$ 分量 $\hat{L}_z$ 和自旋角动量 $\hat{S}_z$ 的平均值；
+  \item 求总磁矩 $\hat{\vec{M}}=-\dfrac{e}{2\mu}\hat{\vec{L}}-\dfrac{e}{\mu}\hat{\vec{S}}$ 的 $z$ 分量的平均值（15 分）
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（计算题 7）电子在半无限金属表面受到的势场可用如图所示的简化模型加以描述，
+\[
+V(x)=
+\begin{cases}
+-V_0, & x<0, \\
+0, & x>0,
+\end{cases}
+\]
+分别计算电子在金属-真空界面的反射和透射概率。（假设电子的能量 $E$ 满足 $-V_0<E<0$）（20 分）
+% 原图：原始截图/qz2015_p1.png
+\begin{figbox}[scale=0.9]
+  \fill[black!12] (-2.6,-1.1) rectangle (0,1.1);
+  \draw[ax] (-2.6,0) -- (2.3,0) node[below,smlbl] {$x$};
+  \draw[ax] (0,-1.15) -- (0,1.45) node[right,smlbl] {$V(x)$};
+  \draw[thinl,black!45] (-2.6,-1.1) -- (0,-1.1);
+  \node[smlbl] at (-1.15,0.22) {金属};
+  \node[smlbl] at (0.38,0.18) {真空};
+  \node[smlbl] at (0.16,-0.22) {$0$};
+  \node[smlbl,right] at (0.04,-1.05) {$-V_0$};
+\end{figbox}
+\end{minipage}\vfill
+
+\end{timu}
