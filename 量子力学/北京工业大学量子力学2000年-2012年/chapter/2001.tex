@@ -1,0 +1,62 @@
+% =====================================================================
+%  北京工业大学 2001 年量子力学真题
+%  来源：原始截图/qz2001_p1.png
+% =====================================================================
+\yearhead{2001}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（14 分）粒子在势场
+\[
+V(x) = \begin{cases}
+\infty, & x < 0 \text{ 与 } x > a \\
+0, & 0 < x < a
+\end{cases}
+\]
+中运动，求定态能量和归一化定态波函数。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（16 分）已知 $[x_i, \hat{p}_j] = \ii\hbar\delta_{ij}\ (i,j = 1,2,3)$，用归纳法证明：
+\begin{wen}
+\item $[x_k, \hat{p}_k^n] = \ii\hbar n \hat{p}_k^{n-1}$；
+\item $[\hat{p}_k, x_k^n] = -\ii\hbar x_k^{n-1}$（原卷如此，疑漏系数 $n$）。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（14 分）设 $\hat{F}(x,\hat{p})$ 是 $x_k$ 和 $\hat{p}_k$ 的整函数，即
+\[
+\hat{F}(x,\hat{p}) = \sum_{m,n}\left(\sum_{l,s=1}^{3} C_{ls}^{m,n} x_l^m \hat{p}_s^n\right)
+\]
+其中 $C_{ls}^{m,n}$ 为数值系数，证明：
+\begin{wen}
+\item $[x_k, \hat{F}(x,\hat{p})] = \ii\hbar \dfrac{\partial \hat{F}}{\partial \hat{p}_k}$；
+\item $[\hat{p}_k, \hat{F}(x,\hat{p})] = -\ii\hbar \dfrac{\partial \hat{F}}{\partial x_k}$， $[\hat{A}, \hat{B}\hat{C}] = \hat{B}[\hat{A}, \hat{C}] + [\hat{A}, \hat{B}]\hat{C}$。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（14 分）一维谐振子处于基态 $\psi(x) = \sqrt{\dfrac{\alpha}{\sqrt{\pi}}}\exp\left\{\dfrac{\alpha^2 x^2}{2}\right\}$（原卷如此，指数上疑漏负号，应为 $-\dfrac{\alpha^2 x^2}{2}$），其中 $\alpha = \sqrt{\dfrac{\mu\omega}{\hbar}}$，求 $\overline{(\Delta x)^2} \cdot \overline{(\Delta\hat{p})^2} = ?$，并与不确定关系比较，讨论其物理意义（先证 $\overline{(\Delta\hat{A})^2} = \overline{\hat{A}^2} - \overline{\hat{A}}^2$；其中用到 $\dfrac{\sqrt{\pi}}{\alpha} = \displaystyle\int_{-\infty}^{\infty} e^{-\alpha^2 x^2}\,\dd x$）。
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（14 分）试证明力学量 $\vec{p}^2$ 所对应的算符是 $\left(\dfrac{\hbar}{\ii}\nabla\right)^2$，并进一步用数学归纳法证明力学量 $\vec{p}^n$ 所对应的算符是 $\left(\dfrac{\hbar}{\ii}\nabla\right)^n$。（先写出坐标和动量表象的变换式；
+\[
+\overline{p_x^2} = \frac{1}{2\pi\hbar}\iiint \psi^*(x',t) e^{\frac{\ii}{\hbar}p_x x} p_x^2 \psi(x,t) e^{-\frac{\ii}{\hbar}p_x x}\,\dd p_x\,\dd x\,\dd x', \quad
+p_x^2 e^{-\frac{\ii}{\hbar}p_x x} = -\hbar^2 \frac{\dd^2}{\dd x^2} e^{-\frac{\ii}{\hbar}p_x x}
+\]
+）（注：原卷第一项指数为 $e^{\frac{\ii}{\hbar}p_x x}$，疑应为 $e^{\frac{\ii}{\hbar}p_x x'}$。）
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（12 分）自旋为零的两个全同粒子在谐振子势场 $V(x) = \dfrac{1}{2}m\omega^2 x^2$ 中作一维运动，粒子间有相互作用 $V_{\mathrm{int}} = V_0 e^{-\beta^2(x_1 - x_2)^2}$，视 $V_{\mathrm{int}}$ 为微扰，求体系的基态能级（一级近似）（参考题四，$\psi_0 = \psi_{10}\psi_{20}$）。
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（16 分）试述态叠加原理，并讨论该原理与量子力学中态的完备性的关系，进而讨论该完备性与经典统计中状态的各种可能性的关系，给出经典的态叠加原理的描述，最后比较经典和量子态叠加原理的关系。
+\end{minipage}\vfill
+\end{timu}

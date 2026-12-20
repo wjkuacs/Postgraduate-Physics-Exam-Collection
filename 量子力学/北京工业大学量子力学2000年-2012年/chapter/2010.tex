@@ -1,0 +1,71 @@
+% =====================================================================
+%  北京工业大学 2010 年量子力学真题
+%  来源：原始截图/qz2010_p1.png
+% =====================================================================
+\yearhead{2010}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）设粒子的哈密顿在薛定谔表象下为 $H = \dfrac{p^2}{2m} + \dfrac{1}{2}A\omega^2 x^2$，试求粒子在海森堡表象下的运动方程。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）设 $\phi_1,\phi_2$ 是系统能量算子的本征波函数（$\hat{H}\phi_i = E_i\phi_i$），
+\[
+\begin{pmatrix} \psi_1 \\ \psi_2 \end{pmatrix} = \begin{pmatrix} \cos\theta & \sin\theta \\ -\sin\theta & \cos\theta \end{pmatrix} \begin{pmatrix} \phi_1 \\ \phi_2 \end{pmatrix}
+\]
+定态 $v_i = \psi_i(0)$。
+\begin{wen}
+\item 试由薛定谔方程导出任意时刻波函数 $\psi_1(t)$；
+\item 若 $t = 0$ 时刻粒子处于 $v_1$ 态，证明在 $t$ 时刻发现 $v_2$ 的几率为：
+\[
+P(v_1 \to v_2) = |\braket{v_2}{\psi_1(t)}|^2 = \sin^2 2\theta \sin^2 \frac{E_1 - E_2}{2\hbar}t
+\]
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（35 分）已知某粒子自旋算子为 $\vec{J}$，其分量的矩阵表示为：
+\[
+J_1 = \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & -\ii \\ 0 & \ii & 0 \end{pmatrix}, \quad
+J_2 = \begin{pmatrix} 0 & 0 & \ii \\ 0 & 0 & 0 \\ -\ii & 0 & 0 \end{pmatrix}, \quad
+J_3 = \begin{pmatrix} 0 & -\ii & 0 \\ \ii & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}
+\]
+证明：
+\begin{wen}
+\item $[J_i, J_j] = -\ii\varepsilon_{ijk} J_k$（原卷如此，按所给矩阵直接计算得 $[J_i,J_j] = \ii\varepsilon_{ijk} J_k$），其中 $\varepsilon_{ijk}$ 是全反对称张量 $\varepsilon_{123} = 1$，$\varepsilon_{jlk} = -\varepsilon_{ijk} = -\varepsilon_{jki}$（注：原卷 $\varepsilon_{jlk}$ 疑为 $\varepsilon_{jik}$）；
+\item 求 $J^2, J_3$ 共同的本征矢量和对应的本征值；
+\item 指出此粒子的自旋量子数。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）对 $\vec{r} \to \vec{r}' = \vec{r} + \vec{a}$（$a$ 为常量），波函数的变换为：
+\[
+\psi'(t,\vec{r}') = \hat{T}\psi(t,\vec{r}) = \psi(t,\vec{r} + \vec{a})
+\]
+利用泰勒展开：
+\begin{wen}
+\item 若 $a \ll 1$ 为小量，泰勒展开式保留到一阶小量，证明空间平移算子为：
+\[
+\hat{T} = e^{-\ii a \cdot \hat{P}}
+\]
+$\hat{P} = \ii\dfrac{\partial}{\partial\vec{r}}$ 为动量算子（注：原卷取 $\hbar=1$ 且动量算符取正号，使 $e^{-\ii\vec{a}\cdot\hat{P}} = e^{\vec{a}\cdot\nabla}$）；
+\item 利用递推公式
+\[
+e^{-\ii\delta a \cdot \hat{P}}\psi(t,\vec{r}+\delta\vec{a}) = \psi(t,\vec{r}+2\delta\vec{a})
+\]
+证明对任意的 $a$，(1) 中的公式仍成立。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（35 分）设一体系初始有两个能级 $E_1, E_2$，从某一时刻起哈密顿的矩阵表示为
+\[
+H = \begin{pmatrix} E_1 + \lambda_1 & \lambda_2 \\ \lambda_3 & E_2 + \lambda_4 \end{pmatrix}
+\]
+其中，$E_{1,2} \gg \lambda_k\ (k = 1 \sim 4)$，试用微扰公式求能量至二级修正值。
+\end{minipage}\vfill
+\end{timu}
