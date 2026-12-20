@@ -1,0 +1,84 @@
+% =====================================================================
+%  哈尔滨工业大学 2024 年量子力学真题（仅题干，不含解答）
+%  原始截图：原始截图/qz2024_p1.png、qz2024_p2.png
+% =====================================================================
+\yearhead{2024}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+简答题
+\begin{wen}[label=\arabic*.]
+\item 我们通常用单色平面波来描述自由粒子的状态，它是动量的本征态吗？它是能量的本征态吗？严格来说，它是一个真实的物理状态吗？为什么？
+\item 同一个力学量的两个相同本征值的不同本征态的线性叠加，还是这个力学量的本征态吗？为什么？一个系统的两个不同能级的定态的线性叠加，还是这个系统的一个定态吗？为什么？
+\item 若力学量 $\hat{F}$ 与哈密顿量 $\hat{H}$ 对易，且不显含时间，证明 $\hat{F}$ 在任意态上的平均值不随时间变化。
+\item 考虑由三个归一正交基 $\ket{1}$ $\ket{2}$ 和 $\ket{3}$ 张成的三维希尔伯特空间，已知两个态矢量 $\ket{a} = \ii\ket{1} - \ii\ket{3}$ 和 $\ket{b} = \ii\ket{1} + 2\ket{3}$。计算算符 $\hat{A} = \ketbra{a}{b}$ 在这组基下的矩阵表示。$\hat{A}$ 是厄米的吗？
+\item 已知在一维情况下，动量表象中坐标算符和动量算符分别表示为 $\hat{x} = \ii\hbar\dfrac{\partial}{\partial p}$ 和 $\hat{p} = p$，利用动量表象波函数 $\varphi(p)$ 计算对易关系 $[\hat{x},\hat{p}]$，计算结果与坐标表象下的一致吗？
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一个质量为 $m$ 的粒子在宽为 $a$ 的一维无限深势阱中运动，其波函数为
+\[
+  \psi(x) = \begin{cases}
+    A(x^2 - ax) & 0 \le x \le a \\
+    0 & x < 0,\; x > a
+  \end{cases}
+\]
+\begin{wen}[label=\arabic*.]
+\item 计算归一化常数 $A$；
+\item 计算粒子的坐标表象下动能与动量的平均值；
+\item 计算粒子的坐标和动量的不确定度，并说明不确定关系 $\Delta x\Delta p \ge \dfrac{\hbar}{2}$ 是否成立。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+已知 $\hat{A}$ 和 $\hat{B}$ 为厄米算符。
+\begin{wen}[label=\arabic*.]
+\item 证明算符 $\hat{F} = \dfrac{1}{2}(\hat{A}\hat{B} + \hat{B}\hat{A})$ 与 $\hat{f} = \dfrac{\ii}{2}(\hat{A}\hat{B} - \hat{B}\hat{A})$ 是厄米算符；
+\item 如果 $[\hat{A},\hat{B}] = 1$，计算 $[\hat{A}^2,\hat{F}]$。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+设时刻 $t=0$，氢原子处于状态
+\[
+  \Psi(\vec{r},S_z) = \frac{1}{2}\left[\chi_{\frac{1}{2}}(S_z)Y_{10}(\theta,\varphi)R_{21}(r) + \sqrt{2}\chi_{\frac{1}{2}}(S_z)Y_{1,-1}(\theta,\varphi)R_{31}(r) + \chi_{-\frac{1}{2}}(S_z)Y_{21}(\theta,\varphi)R_{32}(r)\right]
+\]
+\begin{wen}[label=\arabic*.]
+\item 求能量的可能取值及其概率；
+\item 求总角动量的 $z$ 分量 $\hat{j}_z$ 的可能取值及其概率；
+\item 求总磁矩的 $z$ 分量 $\hat{\mu}_z = -\dfrac{1}{2mc}\hat{L}_z - \dfrac{e}{mc}\hat{S}_z$ 的平均值。（原卷如此，第一项疑漏电荷 $e$，即 $-\dfrac{e}{2mc}\hat{L}_z$）
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质子与反质子的自旋均为 $\frac{1}{2}$，由一个质子与一个反质子构成的复合系统的总自旋为零，求观测到质子处于其自旋 $x$ 分量 $S_x = \frac{1}{2}\hbar$ 的本征态，同时反质子处于其自旋 $y$ 分量 $S_y = \frac{1}{2}\hbar$ 的本征态的概率。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一个粒子处于均匀恒定磁场中，其哈密顿量算符为 $\hat{H} = -\mu_B\vec{B}\cdot\hat{\vec{\sigma}}$，其中 $\mu_B$ 为玻尔磁子，$\hat{\vec{\sigma}}$ 为泡利算符。设 $\vec{B}$ 在 $xz$ 平面内，且 $\dfrac{B_x}{B_z} = \varepsilon$（$\varepsilon \ll 1$ 为小正数）。
+\begin{wen}[label=\arabic*.]
+\item 利用微扰论计算能量本征值（精确到 $\varepsilon^2$）及相应本征态（精确到 $\varepsilon$）；
+\item 精确计算能量本征值，并验证将其展开到 $\varepsilon^2$ 阶后可得（1）的结果。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+已知一维简谐振子的哈密顿算符为 $\hat{H} = \dfrac{\hat{p}^2}{2m} + \dfrac{1}{2}m\omega^2\hat{x}^2$，若定义算符
+\[
+  \hat{a} = \frac{1}{\sqrt{2m\hbar\omega}}(m\omega\hat{x} + \ii\hat{p})
+\]
+\begin{wen}[label=\arabic*.]
+\item 推导算符 $\hat{a}$ 和 $\hat{a}^+$ 的对易关系，并分别把算符 $\hat{x}$ 和 $\hat{p}$ 写成包含 $\hat{a}$ 和 $\hat{a}^+$ 的表达式，进而推导 $\hat{H}$ 的表达式；
+\item 利用上述结果，计算该谐振子处于能量本征值 $E_n$ 对应的本征态 $\psi_n(x)$ 时，势能的平均值 $\expv{V}$，并与能级 $E_n$ 进行比较；
+\item 利用算符 $\hat{a}$ 和 $\hat{a}^+$ 的性质，计算处于如下叠加态
+\[
+  \Psi(x,t) = \sqrt{\frac{9}{10}}\psi_0(x)e^{-\frac{\ii}{\hbar}E_0 t} + \sqrt{\frac{1}{10}}\psi_1(x)e^{-\frac{\ii}{\hbar}E_1 t}
+\]
+时谐振子位置的平均值 $\expv{\hat{x}}$。这个平均值随时间振荡吗？如果是，振荡频率和振幅是多少？如果不是，请解释原因。
+\end{wen}
+\end{minipage}\vfill
+\end{timu}

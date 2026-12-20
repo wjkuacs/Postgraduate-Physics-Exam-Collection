@@ -1,0 +1,75 @@
+% =====================================================================
+%  哈尔滨工业大学 2022 年量子力学真题（仅题干，不含解答）
+%  原始截图：原始截图/qz2022_p1.png、qz2022_p2.png
+% =====================================================================
+\yearhead{2022}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+简答题
+\begin{wen}[label=\arabic*.]
+\item 已知 $[\hat{F},\hat{G}] = \ii\hat{c}$，在 $\hat{F}$ 具有确定值的态矢 $\psi_n$ 下，$\hat{G}$ 是否也具有确定值？
+\item 已知力学量算符 $\hat{A}$ 满足 $\hat{A}\ket{\varphi_i} = a_i\ket{\varphi_i}$，
+  \begin{wen}[label=(\alph*)]
+  \item 若 $\hat{A}\hat{B} + \hat{B}\hat{A} = 0$，证明 $\hat{B}$ 在 $\ket{\varphi_i}$ 态下的平均值为 $0$；
+  \item 若 $\hat{A}\hat{B} - \hat{B}\hat{A} = 0$，证明 $\bra{\varphi_j}\hat{B}\ket{\varphi_i} = 0$（$i\neq j$）。
+  \end{wen}
+\item 证明 $\hat{a}\ket{n} = \sqrt{n}\ket{n-1}$（$\hat{a}$ 为谐振子湮灭算符）。
+\item 求在坐标表象下，谐振子的基态本征函数。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+证明 $\hat{\sigma}_\pm e^{\xi\hat{\sigma}_z} = e^{\xi\hat{\sigma}_z}\hat{\sigma}_\pm e^{2\xi}$（$\hat{\sigma}_\pm$ 为泡利升降算符）。（原卷如此，按 $[\hat{\sigma}_z,\hat{\sigma}_\pm]=\pm 2\hat{\sigma}_\pm$，右端因子疑为 $e^{\mp 2\xi}$）
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+已知 $\hat{H} = \hat{H}_0 + \hat{H}'$，$\hat{H}' = \lambda\hat{\omega}$，$\hat{H}_0\ket{\varphi_n} = \varepsilon_n\ket{\varphi_n}$。推导能量本征值和波函数的一级近似。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+角动量 $\hat{\vec{J}}$ 的本征矢为 $\ket{j,m}$，求 $\hat{J}_x^2,\hat{J}_y^2$ 的平均值，并求出 $\Delta J_x,\Delta J_y^2$ 在什么情况下取值最小。（原卷如此，疑为 $\Delta J_x,\Delta J_y$ 或 $\Delta J_x^2,\Delta J_y^2$）
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+在 $\hat{S}^2$ 和 $\hat{S}_z$ 表象下，
+\[
+  \hat{S}_x = \frac{\hbar}{\sqrt{2}}\begin{pmatrix} 0 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix}, \quad
+  \hat{S}_y = \frac{\hbar}{\sqrt{2}}\begin{pmatrix} 0 & -\ii & 0 \\ \ii & 0 & -\ii \\ 0 & \ii & 0 \end{pmatrix}, \quad
+  \hat{S}_z = \hbar\begin{pmatrix} 1 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & -1 \end{pmatrix}
+\]
+在某表象下有 $\hat{S}'_z = \hbar\begin{pmatrix} 0 & -\ii & 0 \\ \ii & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}$，求：
+\begin{wen}[label=\arabic*.]
+\item $\hat{S}'_z$ 的本征矢和本征值；
+\item 该表象下的 $\hat{S}'_x,\hat{S}'_y$。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一质量为 $\mu$ 的粒子在一维无限深势阱中运动，
+\[
+  V(x) = \begin{cases} 0, & (0 \le x \le a) \\ \infty, & (x > a,\; x < 0) \end{cases}
+\]
+$t=0$ 时，其归一化的波函数
+\[
+  \psi(x,0) = \begin{cases} \sqrt{\dfrac{8}{5a}}\left(1 + \cos\dfrac{\pi x}{a}\right)\sin\dfrac{\pi x}{a}, & (0 \le x \le a) \\ 0, & (x > a,\; x < 0) \end{cases}
+\]
+求粒子能量的可能值，相应的取值概率及 $t$ 时刻的波函数：
+\begin{wen}[label=\arabic*.]
+\item $t>0$ 时，粒子的状态波函数 $\psi(x,t)$；
+\item $t=0$ 时及 $t=t_0$ 时系统的平均能量；
+\item $t=0$ 时及 $t=t_0$ 时，在 $0 \le x \le a$ 区域发现粒子的概率。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+已知两个互为厄米共轭算符 $\hat{a},\hat{a}^+$ 满足反对易关系，$\{\hat{a},\hat{a}^+\} = \hat{a}\hat{a}^+ + \hat{a}^+\hat{a} = 1$，且 $\hat{a}^2 = \hat{a}^{+2} = 0$，算符 $\hat{N} = \hat{a}^+\hat{a}$。
+\begin{wen}[label=\arabic*.]
+\item 求 $\hat{N}$ 的本征值；
+\item 计算对易关系 $[\hat{N},\hat{a}][\hat{N},\hat{a}^+]$。（原卷如此，疑为分别计算 $[\hat{N},\hat{a}]$ 与 $[\hat{N},\hat{a}^+]$）
+\end{wen}
+\end{minipage}\vfill
+\end{timu}

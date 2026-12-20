@@ -1,0 +1,82 @@
+% 来源：原始截图/qz2007_p1.png, qz2007_p2.png（共 2 页，6 道大题）
+\yearhead{2007}
+
+\begin{timu}[label=\textbf{\chinese{timui}、},leftmargin=3.0em]
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（50 分）完成下列问题
+\begin{wen}[label=\arabic*.]
+  \item 写出量子力学的五个基本原理的名称。
+  \item 写出你所知道的对称性、相应的守恒量和不可观测量。
+  \item 说明德布罗意假说的内容，写出德布罗意关系式。
+  \item 写出不确定关系式，说明其物理内涵。
+  \item 说明波函数 $\psi(\vec{p}, t)$ 的模方 $|\psi(\vec{p}, t)|^2$ 的物理意义，它的量纲是什么？$\vec{p}$ 为动量。
+  \item 当哈密顿算符与时间无关时，写出薛定谔方程，给出该方程通解的表达式。
+  \item 分别说明定态、束缚态、简并态、厄米算符、幺正算符的定义。
+  \item 对于两个自旋皆为 $\dfrac{\hbar}{2}$ 的全同粒子，给出耦合表象与非耦合表象波函数的关系。
+  \item 写出角动量升降算符 $\hat{J}_\pm$ 作用到 $\hat{J}^2$ 与 $\hat{J}_z$ 的共同本征态 $\ket{jm}$ 上的结果。
+  \item 对于正交归一完备本征函数系 $\ket{n}$，写出封闭关系。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）一个质量为 $m$ 的粒子，在阱宽为 $a$ 的一维无限深势阱
+\[
+  V(x) = \begin{cases}
+    \infty, & x \le 0,\ x \ge a \\
+    0,      & 0 < x < a
+  \end{cases}
+\]
+中运动，当 $t = 0$ 时，已知粒子处于状态
+\[
+  \psi(x, 0) = \frac{1}{2}\varphi_1(x) - \frac{1}{4}\varphi_2(x) + \frac{1}{4}\varphi_3(x)
+\]
+其中 $\varphi_n(x)$ 为粒子的第 $n$ 个本征态。（注：原卷态函数未归一化，系数平方和为 $3/8$。）
+\begin{wen}[label=\arabic*.]
+  \item 求 $t = 0$ 时粒子能量的取值概率；
+  \item 求 $t > 0$ 时粒子的波函数 $\psi(x, t)$；
+  \item 求 $t > 0$ 时粒子能量的取值概率。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）一个质量为 $m$ 的粒子，在如下势场中运动
+\[
+  V(x) = \begin{cases}
+    \infty, & x < 0,\ x > b \\
+    0,      & 0 \le x \le a \\
+    V_0,    & a < x < b
+  \end{cases}
+\]
+导出束缚态能级所满足的超越方程。其中 $V_0$ 为具有能量量纲的正数。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）设质量为 $\mu$ 的粒子的哈密顿算符 $\hat{H} = \dfrac{\hat{p}^2}{2\mu} + V(x)$，已知 $\hat{H}\ket{n} = E_n\ket{n}$，试证明：
+\begin{wen}[label=\arabic*.]
+  \item $\expv{p}_{nm} = \dfrac{\mu}{\ii\hbar}(E_n - E_m)x_{nm}$（原卷如此，疑为 $E_m - E_n$）
+  \item $\sum\limits_n (E_m - E_n)^2 |x_{nm}|^2 = \dfrac{\hbar^2}{\mu^2}(p^2)_{mm}$
+  \item $\sum\limits_n (E_m - E_n)|x_{nm}|^2 = \dfrac{\hbar^2}{\mu}\left[x\dfrac{\dd V(x)}{\dd x}\right]_{mm}$（原卷如此，量纲不符，疑有误）
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）自旋为 $\dfrac{\hbar}{2}$、固有磁矩 $\vec{\mu} = \gamma\vec{s}$ 的粒子，处于 $y$ 轴方向的均匀外磁场 $\vec{B} = B_0\vec{j}$ 中，设 $t = 0$ 时，粒子处于 $s_z = \dfrac{\hbar}{2}$ 的状态，求出 $t > 0$ 时的波函数，进而计算 $\hat{s}_z$ 与 $\hat{s}_x$ 的平均值。$\gamma$ 为实常数。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）一个质量为 $\mu$、角频率为 $\omega_0$ 的线谐振子，受到微扰 $\hat{H}' = \beta x^2$ 的作用，
+\begin{wen}[label=\arabic*.]
+  \item 用微扰论求出能量的一级修正；
+  \item 求出能量的严格解，并与 (1) 的结果比较。
+\end{wen}
+提示：在线谐振子基底之下，坐标算符的矩阵元为
+\[
+  \bra{m} x \ket{n} = \frac{1}{\alpha}\left[\sqrt{\frac{n}{2}}\delta_{m,n-1} + \sqrt{\frac{n+1}{2}}\delta_{m,n+1}\right]
+\]
+式中，$\alpha = \sqrt{\dfrac{\mu\omega_0}{\hbar}}$。
+\end{minipage}\vfill
+\end{timu}
