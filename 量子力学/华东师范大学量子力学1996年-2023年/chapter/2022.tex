@@ -1,0 +1,82 @@
+% =====================================================================
+%  华东师范大学  量子力学  2022 年真题
+%  来源：原始截图/qz2022_p1.png -- qz2022_p3.png
+% =====================================================================
+\yearhead{2022}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{简答题（30 分）}
+\begin{wen}[label=\arabic*、]
+  \item 对于一维定态薛定谔方程 $\left[-\frac{\hbar^2}{2m}\frac{\dd^2}{\dd x^2} + V(x)\right]\Psi(x) = E\Psi(x)$，如果其势场具有空间反射不变性 $V(x) = V(-x)$，$\Psi(x)$ 是否具有确定的宇称？为什么？
+  \item 算符 $e^{\frac{\ii a \hat{p}_x}{\hbar}}$ 作用在任意态 $\Psi(x)$ 上的结果是什么？请简单证明。
+  \item 中心力场中，角量子数为 $l$ 的粒子能级简并度是多少？如果考虑自旋，氢原子主量子数为 $n$ 的能级简并度为多少？
+  \item 写出一维动量表象中坐标算符的表示形式，以及坐标算符的本征函数表达式。
+  \item 若一个厄米算符 $\hat{A}$ 满足 $\hat{A}^3 = \hat{A}$，考虑到如果两边乘上 $\hat{A}$ 的逆算符后，必然会得到 $\hat{A}^2 = I$。你认为这个结论是否正确？为什么？
+  \item 正常塞曼效应与反常塞曼效应在物理根源上有什么主要区别？
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分 $=$ 5 分 $+$ 15 分）设粒子处于一维无限深方势阱中
+\[
+  V(x) = \begin{cases} 0 & |x| \le \frac{a}{2} \\ \infty & |x| > \frac{a}{2} \end{cases}
+\]
+\begin{wen}
+  \item 求粒子的基态波函数表达式。
+  \item 如果粒子处于该势阱的基态，求其动量分布表达式。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分 $=$ 10 分 $+$ 10 分）若有一种压缩算符的定义为：$\hat{S}(\lambda) = \exp\left\{-\frac{\ii\lambda}{2\hbar}[\hat{x}, \hat{p}]_+\right\}$，其中 $[\hat{A}, \hat{B}]_+ = \hat{A}\hat{B} + \hat{B}\hat{A}$ 为反对易式，试证明：
+\begin{wen}
+  \item 该算符对位置算符的相似变换为 $\hat{S}(\lambda)\hat{x}\hat{S}^{-1}(\lambda) = e^{-\lambda}\hat{x}$。
+  \item 该算符对动量算符的相似变换为 $\hat{S}(\lambda)\hat{p}\hat{S}^{-1}(\lambda) = e^{\lambda}\hat{p}$。
+\end{wen}
+（提示：$e^{\hat{A}}\hat{B}e^{-\hat{A}} = \hat{B} + [\hat{A}, \hat{B}] + \frac{1}{2!}[\hat{A}, [\hat{A}, \hat{B}]] + \cdots$）
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分 $=$ 5 分 $+$ 5 分 $+$ 5 分 $+$ 5 分）在 $t = 0$ 时，氢原子的波函数为 $\Psi(\vec{r}, 0) = \frac{1}{\sqrt{10}}\left(2\Psi_{100} + \Psi_{210} + \sqrt{2}\Psi_{211} + \sqrt{3}\Psi_{21-1}\right)$，其中下标分别为量子数 $n$、$l$、$m$ 的值，不考虑自旋。
+\begin{wen}
+  \item 求体系的平均能量。
+  \item 在任意时刻 $t$ 体系处于 $l = 1, m = 0$ 的态的概率是多少？
+  \item 在任意时刻 $t$ 体系处于 $m = 0$ 的态的概率是多少？
+  \item 写出任意时刻 $t$ 体系波函数 $\Psi(\vec{r}, t)$。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分 $=$ 10 分 $+$ 10 分）质量为 $m$ 的粒子在一维线性势场 $V(x) = \alpha x$ 中运动，$\alpha$ 为实常数，假设动量算符与动量平方算符在 $0$ 时刻的态中的平均值已知。
+\begin{wen}
+  \item 试求动量平均值、动量平方平均值随时间变化的表达式。
+  \item 证明动量的标准差 $\Delta p$ 不随时间变化。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分 $=$ 10 分 $+$ 10 分）在轨道角动量 $l = 1$ 的 $(\hat{L}^2, \hat{L}_z)$ 表象中，三个本征函数为 $\varphi_1 = Y_{11}$；$\varphi_2 = Y_{10}$；$\varphi_3 = Y_{1-1}$。
+\begin{wen}
+  \item 试求出 $\hat{L}_x$、$\hat{L}_y$、$\hat{L}_z$ 的矩阵表示。
+  \item 在上述表象中，求解算符 $\hat{\Omega} = \hat{L}_x\cos\varphi + \hat{L}_y\sin\varphi$ 的本征值与本征态。
+\end{wen}
+（提示：$\hat{L}_\pm Y_{lm} = \sqrt{l(l+1) - m(m\pm 1)}\,\hbar Y_{lm\pm 1}$）
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分 $=$ 14 分 $+$ 6 分）两个自旋为 $1/2$ 的非全同粒子置于 $z$ 轴方向的均匀磁场中，哈密顿量可以写作 $\hat{H} = a\hat{\sigma}_{1z} + b\hat{\sigma}_{2z} + \lambda\hat{\vec{\sigma}}_1\cdot\hat{\vec{\sigma}}_2$ 其中 $a$、$b$、$\lambda$ 都是实数，且有 $|a + b| \gg |\lambda|$。
+\begin{wen}
+  \item 将最后一项看作微扰，用定态微扰求出哈密顿量的能级近似值到二级近似。
+  \item 利用非耦合表象解出该体系的能级精确值，并说明通过怎么样的近似处理可以得到 (1) 中的近似结果。
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}

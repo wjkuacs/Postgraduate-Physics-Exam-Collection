@@ -1,0 +1,200 @@
+% =====================================================================
+%  2007 年  华东师范大学  418 普通物理（仅题干，据原卷整理校对）
+%  原始页面：原始截图/phys2007_p1.png -- phys2007_p5.png
+% =====================================================================
+\yearhead{2007}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（10分）劲度系数为 $k$ 的轻弹簧，一端固定在墙上，另一端连在一个质量为 $m$ 的物体上，如图所示，物体与桌面间的摩擦因数为 $\mu$。初始时刻弹簧处于原长状态，现用恒力 $F$ 拉物体，使物体向右移动，求物体停止时弹簧的伸长量。
+% 原图：原始截图/phys2007_p1.png
+\begin{figbox}
+  \draw[ground] (0,0) -- (0,0.8);
+  \draw[ground] (0,0) -- (4.8,0);
+  \draw[decorate,decoration={coil,amplitude=4pt,segment length=6pt,pre length=3pt,post length=3pt}] (0,0.35) -- (2.2,0.35) node[midway,above=5pt] {$k$};
+  \draw (2.2,0) rectangle (2.9,0.7) node[midway] {$m$};
+  \draw[ax] (2.9,0.35) -- (4.1,0.35) node[midway,above=2pt] {$F$};
+  \draw[ax] (2.55,0) -- (2.55,-0.25) node[below] {$0$};
+  \draw[ax] (4.3,0) -- (4.9,0) node[below] {$x$};
+\end{figbox}
+\end{minipage}
+\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（10分）如图所示，质量为 $m$ 的物体与绕在均质定滑轮上的轻绳相连，定滑轮质量为 $M=2m$，半径为 $R$，转轴光滑，设 $t=0$ 时物体的初速度 $v_0=0$，求：
+  \begin{enumerate}
+  \item 物体下落速度 $v$ 与时间 $t$ 的关系；
+  \item $t=4\,\mathrm{s}$ 时物体下落的距离；
+  \item 绳中的张力 $T$。
+  \end{enumerate}
+% 原图：原始截图/phys2007_p1.png
+\begin{figbox}
+  \draw (0,0) circle (0.75);
+  \draw (0,0) circle (0.63);
+  \fill (0,0) circle (1.5pt) node[left=2pt] {$O$};
+  \draw[ax] (0,0) -- (0.53,0.53) node[midway,above left=0pt] {$R$};
+  \node at (0.32,-0.32) {$M$};
+  \draw (-0.75,0) -- (-0.75,-1.5);
+  \draw (-0.95,-1.5) rectangle (-0.55,-2.1) node[right=1pt,xshift=2pt] {$m$};
+\end{figbox}
+\end{minipage}
+\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（10分）一平面简谐波沿 $x$ 正向传播，如图所示，振幅为 $A$，频率为 $\nu$，传播速度为 $u$。
+  \begin{enumerate}
+  \item $t=0$ 时，在原点 $O$ 处的质元由平衡位置向 $x$ 轴正方向运动，试写出此波的表达式；
+  \item 若经反射面反射的波的振幅和入射波的振幅相等，试写出反射波的表达式，并求在 $x$ 轴上因入射波和反射波叠加而静止的各点的位置。
+  \end{enumerate}
+% 原图：原始截图/phys2007_p2.png
+\begin{figbox}
+  \draw[ax] (-0.3,0) -- (4.0,0) node[below] {$x$};
+  \draw (0,-0.08) -- (0,0.08) node[above=2pt] {$O$};
+  \node[above left] at (2.4,0.05) {$P$};
+  \draw[wall] (2.4,-0.8) rectangle (2.6,1.0);
+  \draw[line width=0.8pt] (2.4,-0.8) -- (2.4,1.0);
+  \node[below] at (2.5,-0.85) {反射面};
+  \node[above] at (1.3,0.95) {波疏};
+  \node[above] at (3.2,0.95) {波密};
+  \draw[ax] (1.1,0.55) -- (2.1,0.55) node[midway,above] {$u$};
+  \draw[dim] (0,-0.45) -- (2.4,-0.45) node[midway,fill=white] {$\dfrac{3}{4}\lambda$};
+\end{figbox}
+\end{minipage}
+\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15分）设有 $N$ 个粒子，其速率分布函数为
+\[
+  f(v)=\begin{cases}
+    \dfrac{a}{v_0}v, & (0<v<v_0), \\[6pt]
+    2a-\dfrac{a}{v_0}v, & (v_0<v<2v_0), \\[6pt]
+    0, & (v>2v_0).
+  \end{cases}
+\]
+（注：原卷第三段印作 $v$，疑为 $0$ 之误。）
+  \begin{enumerate}
+  \item 作出速率分布曲线；
+  \item 由 $N$ 和 $v_0$ 求 $a$；
+  \item 求最概然速率；
+  \item 求 $N$ 个粒子的平均速率；
+  \item 求速率介于 $\left[\dfrac{v_0}{2},v_0\right]$ 区间内分子的平均速率。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（10分）如图所示，$O$ 点与 $A$、$B$ 两点间的距离均为 $a=10\,\mathrm{cm}$，$OCDE$ 是一个矩形框，$A$、$B$ 两处各放有一点电荷，电荷分别为 $+1\times 10^{-5}\,\mathrm{C}$ 和 $-1\times 10^{-5}\,\mathrm{C}$。把另一电荷为 $Q=5\times 10^{-10}\,\mathrm{C}$ 的点电荷从 $C$ 点沿路径 $CDEO$ 移到 $O$ 点，求电场力所做的功为多少？（已知 $\varepsilon_0=8.85\times 10^{-12}\,\mathrm{C}^2/(\mathrm{N\cdot m^2})$）
+% 原图：原始截图/phys2007_p3.png（注：原图 A、B 处标作 -q、+q，与题干正负号顺序相反，按原图重绘）
+\begin{figbox}
+  \draw[dashl] (-1.8,0) -- (3.2,0);
+  \fill (-1.2,0) circle (2pt) node[above=2pt] {$-q$} node[below right=1pt] {$A$};
+  \fill (0,0) circle (1.5pt) node[above left=2pt] {$O$};
+  \fill (1.2,0) circle (2pt) node[above=2pt] {$+q$} node[below right=1pt] {$B$};
+  \fill (2.4,0) circle (1.5pt) node[below right=1pt] {$C$};
+  \draw[thick] (0,0) -- (0,1.2) node[above] {$E$} -- (2.4,1.2) node[above] {$D$} -- (2.4,0);
+  \draw[dim] (2.65,0) -- (2.65,1.2) node[midway,right] {$a$};
+  \node[below] at (-0.6,-0.1) {$a$};
+  \node[below] at (0.6,-0.1) {$a$};
+  \node[below] at (1.8,-0.1) {$a$};
+\end{figbox}
+\end{minipage}
+\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（10分）如图所示，无限长直导线折成 $V$ 形，顶角为 $\theta$，置于 $xy$ 平面内，一个角边与 $x$ 轴重合。当导线中有电流 $I$ 通过时，求 $y$ 轴上一点 $P(0,a)$ 处的磁感应强度的大小。
+% 原图：原始截图/phys2007_p3.png
+\begin{figbox}
+  \draw[ax] (0,0) -- (3.2,0) node[right] {$x$};
+  \draw[ax] (0,0) -- (0,2.1) node[left] {$y$};
+  \draw[thick] (0,0) -- (1.6,1.3);
+  \draw[dashl] (1.6,1.3) -- (2.3,1.87);
+  \draw[->,>=Stealth,thick] (1.2,0.975) -- (1.5,1.22);
+  \draw[->,>=Stealth,thick] (2.1,0) -- (1.7,0);
+  \fill (0,1.4) circle (1.8pt) node[right=3pt] {$P(0,a)$};
+  \draw (0.9,0) arc (0:39:0.9);
+  \node at (1.15,0.32) {$\theta$};
+  \node[above] at (1.9,0.22) {$I$};
+\end{figbox}
+\end{minipage}
+\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（10分）无限长直导线中通以电流 $I$，与导线相距为 $a$ 的地方同平面且平行地放置一个正方形线框 $ABCD$。线框边长为 $b$，并可沿垂直方向远离导线移动。求线框最靠近导线的一边的动生电动势及其方向。
+\end{minipage}
+\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15分）如下左图，$M_1$、$M_2$ 两平面反射镜平行共轴放置，$M_1$ 固定，$M_2$ 固定在一圆桶压电陶瓷（PZT）上（图中三角形标志固定位置）。PZT 上加上右图所示的锯齿波电压时，其长度会发生变化，从而改变两平面镜之间的距离，现用 He-Ne 激光（波长为 $632.8\,\mathrm{nm}$）沿光轴方向从左侧垂直入射到这两个平面镜中。
+  \begin{enumerate}
+  \item 画出 $M_2$ 的右侧白屏上看到的光斑的样式？
+  \item 若电压由 $0$ 增加到 $600\,\mathrm{V}$ 时，光斑中心由亮变暗再变亮如此反复 $2$ 次，试求该 PZT 的电压形变系数为多少 $\mathrm{m/V}$？
+  \item 如何依据光斑的变化判断 PZT 加电压后是伸长还是缩短？
+  \end{enumerate}
+% 原图：原始截图/phys2007_p4.png
+\begin{figbox}
+  \draw[ax] (-2.2,0.5) -- (-1.1,0.5) node[midway,above=1pt] {He-Ne激光};
+  \fill (-1.0,0) rectangle (-0.75,1.0);
+  \node[below] at (-0.88,0) {$M_1$};
+  \draw (-0.88,1.0) -- (-0.98,1.2) -- (-0.78,1.2) -- cycle;
+  \fill (0.2,0) rectangle (0.45,1.0);
+  \node[below] at (0.32,0) {$M_2$};
+  \draw[fill=gray!15] (0.45,0.05) rectangle (1.35,0.95) node[midway] {PZT};
+  \draw (1.35,1.0) -- (1.25,1.2) -- (1.45,1.2) -- cycle;
+  \draw (0.9,-0.65) ellipse (0.32 and 0.24) node {$U$};
+  \draw[ax] (0.9,-0.41) -- (0.9,0.05);
+  \draw (2.2,-0.15) -- (2.9,0) -- (2.9,1.0) -- (2.2,0.85) -- cycle;
+  \node[below] at (2.55,-0.15) {白屏};
+  % 右图 U-t
+  \begin{scope}[shift={(4.2,0)}]
+    \draw[ax] (0,0) -- (2.2,0) node[right] {$t$};
+    \draw[ax] (0,0) -- (0,1.4) node[left] {$U$};
+    \draw[thick] (0,0) -- (1.6,1.15);
+  \end{scope}
+\end{figbox}
+\end{minipage}
+\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20分）现有一未知光栅常数的光栅，要求通过实验的方法来加以测定。实验发现，正入射时，该光栅对 ${}^{23}\mathrm{Na}$ 灯的 D2 线（波长分别为 $589.0$ 和 $589.6\,\mathrm{nm}$）的一级衍射角度差为 $0.0010183\,\mathrm{rad}$，求：
+  \begin{enumerate}
+  \item 该光栅的光栅常数为多少线/mm？
+  \item 正入射时，能否用该光栅观察到 Na 灯 D2 线的二级衍射？
+  \item 如果要观察到二级衍射，应如何安排实验？
+  \end{enumerate}
+\end{minipage}
+\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（10分）试述如何利用一玻璃片（折射率为 $1.5$）从自然光中获得线偏振光？画出实验光路示意图，并标明相应的角度值以及所获得的线偏振光的偏振方向。
+\end{minipage}
+\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20分）分别简述
+  \begin{enumerate}
+  \item Stern-Gerlach 实验；
+  \item 碱金属（如钠）精细光谱结构；
+  \item Zeman 效应；（原卷拼作 Zeman，即 Zeeman 效应）
+  \item 它们共同说明什么？
+  \end{enumerate}
+\end{minipage}
+\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（10分）在进行考古研究时，通常采用放射性同位素测定的方法来鉴定化石的年代，如通常对年代久远的有机体化石采用 ${}^{14}\mathrm{C}$ 的含量来进行鉴定。大气中 ${}^{14}\mathrm{C}$ 是由 ${}^{14}\mathrm{N}$ 在宇宙射线中的中子辐射下转变而来的，${}^{14}\mathrm{C}$ 又会自发衰变为 ${}^{14}\mathrm{N}$。
+
+宇宙射线的剂量基本不随时间变化，因此大气中 ${}^{14}\mathrm{C}$ 含量基本不变。有机体活着时，出于代谢作用，其体内的 ${}^{14}\mathrm{C}/{}^{12}\mathrm{C}$ 的比值与空气中的相同，但一旦它死去后，就不再和外界进行 $\mathrm{C}$ 元素的交换。
+  \begin{enumerate}
+  \item 写出 ${}^{14}\mathrm{C}$ 产生和衰变的核反应方程；
+  \item 若通过测定，某化石中 ${}^{14}\mathrm{C}/{}^{12}\mathrm{C}$ 的比值为空气中的 $40\%$，问该化石距今有多少年？已知 ${}^{14}\mathrm{C}$ 的半衰期为 $5730$ 年。
+  \end{enumerate}
+\end{minipage}
+\vfill
+
+\end{timu}

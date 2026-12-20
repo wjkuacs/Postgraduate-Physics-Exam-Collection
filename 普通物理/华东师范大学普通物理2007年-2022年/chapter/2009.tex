@@ -1,0 +1,145 @@
+% =====================================================================
+%  2009 年  华东师范大学  418 普通物理（仅题干，据原卷整理校对）
+%  原始页面：原始截图/phys2009_p1.png -- phys2009_p3.png
+% =====================================================================
+\yearhead{2009}
+
+{\small （常数 $m_e=9.11\times 10^{-31}\,\mathrm{kg}$，$h=6.63\times 10^{-34}\,\mathrm{J\cdot s}$）}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（10分）一木块能在与水平面成 $\alpha$ 角的斜面上匀速下滑。若使它以速率 $v$ 沿此斜面向上滑动，求：
+  \begin{enumerate}
+  \item 木块与斜面间的摩擦因数；
+  \item 木块能向上滑动的最大距离。
+  \end{enumerate}
+\end{minipage}
+\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15分）如图所示，质量为 $m$、长为 $l$ 的均匀细棒，可绕垂直于棒一端 $O$ 点的水平轴在竖直平面内转动，转轴 $O$ 光滑。先将棒拉至水平位置，然后任其自由落下，求：
+  \begin{enumerate}
+  \item 当棒转过 $60^\circ$ 时棒的角加速度和角速度；
+  \item 棒在到达竖直位置时棒对支点 $O$ 的作用力；
+  \item 若棒在到达竖直位置时，松开 $O$ 点，则问棒将作何种运动？求此后棒下落 $h$ 高度后棒质心的轨迹及角速度和转动的圈数。
+  \end{enumerate}
+% 原图：原始截图/phys2009_p1.png
+\begin{figbox}
+  % 竖直参考线
+  \draw[dashl] (0,0) -- (0,-2.05);
+  % 水平初始位置（虚线）
+  \draw[dashl] (0,-0.08) rectangle (1.95,0.08);
+  \node[above] at (0.98,0.08) {$m$};
+  % 转过 60° 的细棒
+  \begin{scope}[rotate=-60]
+    \draw[line width=0.65pt,fill=white] (0,-0.08) rectangle (1.95,0.08);
+  \end{scope}
+  % 支点 O
+  \fill[white] (0,0) circle (2.2pt);
+  \draw[line width=0.6pt] (0,0) circle (2.2pt);
+  \node[above left=2pt] at (0,0.05) {$O$};
+  % 扫过的圆弧
+  \draw[dashl] (1.95,0) arc (0:-90:1.95);
+  % 角度标注 60°
+  \draw[thinl] (0.55,0) arc (0:-60:0.55);
+  \node at (0.68,-0.32) {$60^\circ$};
+\end{figbox}
+\end{minipage}
+\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（10分）星际空间氢云内的氢原子数密度可达 $10^{10}/\mathrm{m}^3$，温度可达 $10^4\,\mathrm{K}$，求氢云内的压强。
+\end{minipage}
+\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15分）汽缸内储有单原子理想气体，若绝热压缩使其体积减半，求分子的平均速率变为原来的几倍？若为双原子分子理想气体，其结果又如何？
+\end{minipage}
+\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（10分）普通电介质在外电场中极化后，两端出现等量异号电荷。若把它截成两半后分开，再撤去外电场，问这两个半截的电介质上是否带电？为什么？
+\end{minipage}
+\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15分）如图所示，有一密绕平面螺旋线圈，其上通有电流 $I$，总匝数为 $N$，它被限制在半径为 $R_1$ 和 $R_2$ 的两个圆周之间。求此螺旋线中心 $O$ 处的磁感应强度。
+% 原图：原始截图/phys2009_p2.png
+\begin{figbox}
+  % 阿基米德螺旋线：r(theta) = R1 + (R2-R1)*theta/(N*2pi)
+  \draw[line width=0.6pt,domain=0:6*360,samples=360,variable=\t]
+    plot ({(0.32 + 0.72*\t/2160)*cos(\t)}, {(0.32 + 0.72*\t/2160)*sin(\t)});
+  \draw[->,>=Stealth,line width=0.65pt] ({1.04*cos(135)},{1.04*sin(135)}) -- ({1.04*cos(145)},{1.04*sin(145)});
+  \node[above left] at ({1.02*cos(140)},{1.02*sin(140)}) {$I$};
+  % 圆心与半径
+  \fill (0,0) circle (1.3pt);
+  \node[above right=0pt] at (0,0) {$O$};
+  \draw[ax] (0,0) -- ({0.32*cos(-125)},{0.32*sin(-125)});
+  \node[below left=1pt] at ({0.35*cos(-125)},{0.35*sin(-125)}) {$R_1$};
+  \draw[ax] (0,0) -- (1.04,0);
+  \node[right=1pt] at (1.08,0) {$R_2$};
+\end{figbox}
+\end{minipage}
+\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15分）如图所示，有一弯成 $\theta$ 角的金属架 $COD$ 放在磁场中，磁感强度 $B$ 的方向垂直于金属架 $COD$ 所在平面。一导体杆 $MN$ 垂直于 $OD$ 边，并在金属架上以恒定速度 $\vec{v}$ 向右滑动，$\vec{v}$ 与 $MN$ 垂直。设 $t=0$ 时，$x=0$。求下列两情形，框架内的感应电动势。
+  \begin{enumerate}
+  \item 磁场分布均匀，且 $\vec{B}$ 不随时间改变；
+  \item 非均匀的时变磁场 $B=kx\cos\omega t$。
+  \end{enumerate}
+% 原图：原始截图/phys2009_p2.png
+\begin{figbox}
+  % 金属架 COD
+  \draw[line width=0.7pt] (0,0) -- (3.0,1.5) node[above right] {$C$};
+  \draw[line width=0.7pt] (0,0) -- (3.0,0) node[right] {$D$};
+  \node[left] at (0,0) {$O$};
+  % 角度 theta
+  \draw[thinl] (0.7,0) arc (0:26.57:0.7);
+  \node at (0.95,0.22) {$\theta$};
+  % 导体杆 MN
+  \draw[line width=0.95pt] (2.2,-0.25) node[below] {$N$} -- (2.2,1.35) node[above] {$M$};
+  % 速度 v
+  \draw[ax] (2.2,0.55) -- (3.05,0.55) node[right] {$\vec{v}$};
+  % 磁场 B（垂直纸面向外）
+  \draw[line width=0.55pt] (1.65,0.38) circle (0.14);
+  \fill (1.65,0.38) circle (1.2pt);
+  \node[left=3pt] at (1.51,0.38) {$\vec{B}$};
+  % 距离 x
+  \draw[thinl] (0,0) -- (0,-0.55);
+  \draw[dim] (0,-0.42) -- (2.2,-0.42) node[midway,below=1pt] {$x$};
+\end{figbox}
+\end{minipage}
+\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20分）含有两种不同单色波长的光束垂直照射一光栅常数为 $3\,\mu\mathrm{m}$ 的衍射光栅，发现在 $30^\circ$ 角度处这两种波长的谱线重合。
+  \begin{enumerate}
+  \item 试求这两种单色光的波长；
+  \item 分别求出这两种单色光其它谱线重合的角度和不重合的角度。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15分）波长为 $400\,\mathrm{nm}$ 的紫光入射到逸出功为 $2.1\,\mathrm{eV}$ 的金属表面，逸出的光电子在 $2\times 10^{-5}\,\mathrm{T}$ 的匀强磁场中作圆轨道运动，试求作圆轨道运动的最大半径。
+\end{minipage}
+\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（10分）测得波长为 $550\,\mathrm{nm}$ 的一条谱线的宽度为 $10^{-4}\,\mathrm{nm}$，有关原子系统保持在相应能级的平均时间为多少？
+\end{minipage}
+\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15分）试举出 1 个支持电子具有自旋属性的实验名称，画出其实验装置图，阐明实验原理。
+\end{minipage}
+\vfill
+
+\end{timu}

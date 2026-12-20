@@ -1,0 +1,121 @@
+% =====================================================================
+%  华东师范大学  普通物理  历年真题重制版（2007--2022）
+%  仅收录题干，不含解答；原始页面截图见 原始截图/ 目录。
+%  编译：xelatex main.tex  （需 TeX Live 完整版，ctex 宏包）
+% =====================================================================
+\documentclass[11pt,a4paper]{ctexart}
+
+\usepackage[margin=2.25cm,top=2.4cm,bottom=2.2cm]{geometry}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,patterns,decorations.pathmorphing,
+  decorations.markings,angles,quotes,positioning}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,urlcolor=blue]{hyperref}
+
+% ---------------- 附图（据原卷示意图用 TikZ 重绘） ----------------
+\tikzset{
+  fig/.style={line width=0.55pt,>=Stealth,font=\small},
+  dim/.style={<->,>=Stealth,line width=0.4pt},
+  ax/.style={->,>=Stealth,line width=0.55pt},
+  dashl/.style={dashed,line width=0.4pt},
+  thinl/.style={line width=0.4pt},
+  ground/.style={line width=1pt},
+  wall/.style={pattern=north east lines,pattern color=black!50,line width=0.4pt},
+  ball/.style={circle,draw,line width=0.55pt,inner sep=0pt},
+  lbl/.style={font=\small,inner sep=1pt},
+  smlbl/.style={font=\footnotesize,inner sep=0.5pt},
+}
+\newenvironment{figbox}
+  {\par\addvspace{0.5ex}\begin{center}\begin{tikzpicture}[fig]}
+  {\end{tikzpicture}\end{center}\par\addvspace{0.2ex}}
+
+% ---------------- 目录样式 ----------------
+\renewcommand{\cfttoctitlefont}{\hfill\Large\bfseries}
+\renewcommand{\cftaftertoctitle}{\hfill}
+\renewcommand{\contentsname}{目\quad 录}
+\setlength{\cftbeforesecskip}{2pt}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+
+% ---------------- 页面样式 ----------------
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small 华东师范大学\quad 普通物理}
+\fancyhead[R]{\small 历年真题（2007--2022）}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.4ex}
+\linespread{1.32}
+
+% ---------------- 行间公式间距与行内公式样式 ----------------
+\AtBeginDocument{%
+  \everymath{\displaystyle}%
+  \setlength{\abovedisplayskip}{5pt plus 2pt minus 2pt}%
+  \setlength{\belowdisplayskip}{5pt plus 2pt minus 2pt}%
+  \setlength{\abovedisplayshortskip}{3pt plus 1pt}%
+  \setlength{\belowdisplayshortskip}{3pt plus 1pt}%
+}
+
+% 标题：年份小节
+\ctexset{
+  section/format=\Large\bfseries\raggedright,
+  subsection/format=\large\bfseries\raggedright
+}
+\newcommand{\yearhead}[1]{%
+  \clearpage
+  \phantomsection
+  \addcontentsline{toc}{section}{#1\ 年}%
+  \section*{#1 年}%
+  \vspace{-1.2ex}%
+  {\color{blue!45!black}\hrule height 0.8pt}%
+  \vspace{0.6ex}%
+}
+
+% 题目列表
+\newlist{timu}{enumerate}{1}
+\setlist[timu]{label=\textbf{\arabic*．},leftmargin=2.4em,itemsep=0.9ex,
+  topsep=0.45ex,parsep=0pt,labelsep=0.5em}
+% 小问列表（大题内的 (1)、(2)、(3)...）
+\setlist[enumerate]{label=(\arabic*),leftmargin=2.2em,itemsep=0.4ex,
+  topsep=0.35ex,parsep=0pt,labelsep=0.45em}
+
+\setlength{\emergencystretch}{2.5em}
+\tolerance=2000
+\hbadness=10000
+
+% ---------------- 文档信息 ----------------
+\title{\vspace{-1.6cm}
+  {\Huge\bfseries 华东师范大学\quad 普通物理}\\[3mm]
+  {\LARGE 历年真题重制版（2007--2022）}\\[2mm]
+  {\large 收录 2007--2009、2020--2022（共 6 年；注：合集 PDF 中 2013--2015 仅含答案无题干，未收录）}}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+\thispagestyle{empty}
+\vspace{-4mm}
+
+\clearpage
+\input{说明.tex}
+
+\clearpage
+\tableofcontents
+
+\input{chapter/2007.tex}
+\input{chapter/2008.tex}
+\input{chapter/2009.tex}
+\input{chapter/2020.tex}
+\input{chapter/2021.tex}
+\input{chapter/2022.tex}
+
+\end{document}

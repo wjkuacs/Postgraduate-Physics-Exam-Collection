@@ -1,0 +1,297 @@
+% =====================================================================
+%  2022 年  华东师范大学  818 普通物理（仅题干，据原卷整理校对）
+%  原始页面：原始截图/phys2022_p1.png -- phys2022_p5.png
+% =====================================================================
+\yearhead{2022}
+
+\subsection*{一、选择题（每题 3 分）}
+
+\begin{timu}
+
+\item 质量为 $m$ 的物体，从空中下落，除受到重力外，还受到一个与速度平方成正比的阻力作用，比例系数 $k$ 为正常数，该下落物体的收尾速度（最后物体做匀速运动时的速度）将是
+
+A.\,$\sqrt{\dfrac{mg}{k}}$\qquad
+B.\,$\dfrac{g}{2k}$\qquad
+C.\,$gk$\qquad
+D.\,$\sqrt{gk}$
+
+\item 如下图 (a) 为一条长为 $l$ 质量为 $m$ 的单摆；(b) 为长度为 $l$ 质量为 $m$ 能绕水平固定轴 $O$ 自由转动的均质细棒，将它们同时从 $\theta$ 处静止释放，运动到竖直位置的角速度分别为 $\omega_1$、$\omega_2$ 则有
+
+A.\,$\omega_1=\dfrac{\omega_2}{2}$\qquad
+B.\,$\omega_1=\omega_2$\qquad
+C.\,$\omega_1=\dfrac{2\omega_2}{3}$\qquad
+D.\,$\omega_1=\sqrt{2/3}\,\omega_2$
+% 原图：原始截图/phys2022_p1.png（第2题图）
+\begin{figbox}
+  % 顶部固定天花板
+  \fill[wall] (-1.5,0) rectangle (2.6,0.18);
+  \draw[ground] (-1.5,0) -- (2.6,0);
+  % (a) 单摆
+  \begin{scope}[shift={(-0.2,0)}]
+    \node[above right=-1pt,font=\footnotesize] at (0,-0.25) {$O$};
+    \draw[line width=0.65pt] (0,0) -- (0,-1.55);
+    \draw[fill=white,line width=0.65pt] (0,-1.7) circle (0.18);
+    \draw[dashl] (0,0) -- (-0.82,-1.35);
+    \draw[dashl,fill=white] (-0.9,-1.48) circle (0.18);
+    \draw[thinl] (0,-0.45) arc (-90:-121:0.45);
+    \node[font=\footnotesize] at (-0.22,-0.62) {$\theta$};
+    \node[font=\footnotesize] at (-1.2,-0.25) {(a)};
+  \end{scope}
+  % (b) 均质细棒
+  \begin{scope}[shift={(1.8,0)}]
+    \node[above right=-1pt,font=\footnotesize] at (0,-0.25) {$O$};
+    \draw[line width=0.65pt] (-0.06,0) rectangle (0.06,-1.75);
+    \begin{scope}[rotate=-31]
+      \draw[dashl] (-0.06,0) rectangle (0.06,-1.75);
+    \end{scope}
+    \draw[thinl] (0,-0.45) arc (-90:-121:0.45);
+    \node[font=\footnotesize] at (-0.22,-0.62) {$\theta$};
+    \node[font=\footnotesize] at (-1.05,-0.25) {(b)};
+  \end{scope}
+  \node[below,font=\footnotesize] at (0.55,-1.95) {第2题图};
+\end{figbox}
+
+\item 彼此处于热平衡的两个物体存在共同的
+
+A.\,态函数\qquad
+B.\,温度\qquad
+C.\,内能\qquad
+D.\,熵
+
+\item 一定量的理想气体经历某一过程，压强 $P$ 和体积 $V$ 服从 $PV=\text{常数}$，此过程是
+
+A.\,等温\qquad
+B.\,等压\qquad
+C.\,绝热\qquad
+D.\,多方
+
+\item 如下图，长直导线电流 $I$，矩形线圈与其共面，如何平移线圈才能让线圈中出现逆时针方向电流
+
+A.\,向左\qquad
+B.\,向右\qquad
+C.\,向上\qquad
+D.\,向下
+% 原图：原始截图/phys2022_p2.png（第5题图）
+\begin{figbox}
+  \draw[ax,line width=0.7pt] (0,-0.9) -- (0,1.0);
+  \draw[line width=0.7pt] (0.7,-0.45) rectangle (1.5,0.65);
+  \node[below,font=\footnotesize] at (0.75,-0.95) {第5题图};
+\end{figbox}
+
+\item 如下图，长 $L$ 的铜棒在均匀磁场 $B$ 中以角匀角速度 $\omega$（注：原卷印作“以角匀角速度”，疑为“以匀角速度”之误。）绕通过其一端垂直于纸面的定轴转动，$B$ 的方向也垂直于纸面，设 $t=0$ 时，铜棒与 $ob$ 成 $\theta$ 角（$b$ 为一定点）则在任意时刻 $t$，这根铜棒两端的感应电动势为
+
+A.\,$\omega L^2 B\cos(\omega t+\theta)$\qquad
+B.\,$2\omega L^2 B\cos(\omega t+\theta)$\qquad
+C.\,$\omega L^2 B$\qquad
+D.\,$\dfrac{\omega L^2 B}{2}$
+% 原图：原始截图/phys2022_p2.png（第6题图）
+\begin{figbox}
+  % 均匀垂直向里磁场 X
+  \foreach \x in {-1.2,-0.8,-0.4,0,0.4,0.8,1.2} {
+    \foreach \y in {-1.0,-0.6,-0.2,0.2,0.6,1.0} {
+      \node[font=\scriptsize] at (\x,\y) {$\times$};
+    }
+  }
+  % 圆轨迹
+  \draw[line width=0.65pt] (0,0) circle (0.85);
+  % 铜棒与参考位置 ob
+  \draw[dashl,line width=0.65pt] (0,0) -- (0.85,0) node[right=2pt] {$b$};
+  \draw[line width=1.1pt] (0,0) -- ({0.85*cos(60)},{0.85*sin(60)}) node[midway,above left=-1pt] {$L$};
+  \node[below=1pt] at (0,0) {$O$};
+  % 角度 theta
+  \draw[thinl] (0.35,0) arc (0:60:0.35);
+  \node[font=\footnotesize] at (0.44,0.21) {$\theta$};
+  % 角速度箭头
+  \draw[ax,line width=0.6pt] (0.82,0.58) arc (35:58:1.0);
+  \node[above right=-1pt,font=\footnotesize] at (0.72,0.72) {$\omega$};
+  \node[below,font=\footnotesize] at (0,-1.18) {第6题图};
+\end{figbox}
+
+\item 两块平板玻璃构成空气劈尖膜，左边为棱边，用单色平行光垂直入射，若上面的平板玻璃缓缓向上平移，则干涉条纹
+
+A.\,向左平移，间隔变大\qquad
+B.\,向左平移，间隔不变\\
+C.\,向右平移，间隔不变\qquad
+D.\,向右平移，间隔变小
+
+\item 近视眼患者未看清物体，佩戴
+
+A.\,凹透镜\qquad
+B.\,凸透镜\qquad
+C.\,凹面镜\qquad
+D.\,凸面镜
+
+\item 三次电离的 $\mathrm{Be}^{+++}$ 是类氢原子，其基态结合能是
+
+A.\,$30.6\,\mathrm{eV}$\qquad
+B.\,$34.4\,\mathrm{eV}$\qquad
+C.\,$122.4\,\mathrm{eV}$\qquad
+D.\,$217.6\,\mathrm{eV}$
+
+\item 氢原子光谱巴耳末系中，波长最长的谱线为 $\lambda_1$，次长波波长为 $\lambda_2$，则 $\lambda_1/\lambda_2$ 为
+
+A.\,$27/20$\qquad
+B.\,$20/27$\qquad
+C.\,$9/5$\qquad
+D.\,$5/9$
+
+\end{timu}
+
+\subsection*{二、判断题（每题 2 分）}
+
+\begin{timu}
+
+\item 质点的角速度矢量方向不变，仅大小改变，质点做变速直线运动。
+
+\item 刚体对轴的转动惯量取决于钢铁质量质点空间分布与转轴的位置。（注：原卷印作“钢铁”，疑为“刚体”之误。）
+
+\item 一炮弹在水平飞行过程中由于特殊原因突然炸成两块，其中一块做自由下落着（注：原卷如此，疑为“下落，则”或“下落，”之误。）另一块的着地点（阻力不计）比原来的着地点更近。
+
+\item 理想气体的定容热容和定压热容相等。
+
+\item 热力学第一定律是能量守恒定律。
+
+\item 熵增原理适用于开放均匀体系。
+
+\item 一细长螺线管通有电流 $I$，若管中放一磁介质，则管中磁场强度 $H$ 不变，磁感应强度 $B$ 增大。
+
+\item 感应电场中不能像静电场那样，引入电势概念。
+
+\item 一束单色线偏振光其振动方向与 $\dfrac{1}{2}$ 波片的光轴夹角 $\alpha=\dfrac{\pi}{4}$，此偏振光经过玻片后变为圆偏振光。（注：原卷印作“玻片”，疑为“波片”之误。）
+
+\item 晴天的蓝色天空是锐利散射引起的，天空中蓝色光散射强度小于红光，所以天空呈蓝色。（注：原卷印作“锐利”，疑为“瑞利”之误。）
+
+\item 一个多电子原子的电子组态为 $1s^22s^22p^63s^23p^63d^{10}$，这个原子处于基态。
+
+\item 在斯特恩-盖拉赫实验中处于基态 ${}^2\mathrm{S}$ 的银原子，通过不均匀的横向磁场，在屏上可接收到两条光线。
+
+\end{timu}
+
+\clearpage
+\subsection*{三、计算题}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $m$，半径为 $R$ 的均匀圆柱体，从倾斜角为 $\theta$ 的斜面滚下，摩擦系数为 $\mu$
+  \begin{enumerate}
+  \item 求圆柱体对质心轴的转动惯量。
+  \item 写出刚体对质心轴的转动定理。
+  \item 求使该圆柱体在斜面上只滚动不滑动时 $\theta$ 的取值范围
+  \end{enumerate}
+% 原图：原始截图/phys2022_p3.png（第1题图）
+\begin{figbox}
+  \fill[wall] (0,-0.16) rectangle (3.6,0);
+  \draw[ground] (0,0) -- (3.6,0);
+  \draw[line width=0.9pt] (0,1.2) -- (3.6,0);
+  % 圆柱体
+  \draw[line width=0.7pt,fill=white] (1.92,0.88) circle (0.34);
+  % 角度 theta
+  \draw[thinl] (2.9,0) arc (180:161.57:0.7);
+  \node[font=\footnotesize] at (2.7,0.16) {$\theta$};
+  \node[below,font=\footnotesize] at (1.8,-0.25) {第1题图};
+\end{figbox}
+\end{minipage}
+\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量相同，温度为 $T_1$、$T_2$ 的两杯水等压绝热混合中，终态温度为 $\dfrac{T_1+T_2}{2}$，基于热力学基本方程 $dS=(dU+pdV)/T$ 以及焓变与热熔关系（注：原卷印作“热熔”，疑为“热容”之误。）$dH=C_p dT$
+  \begin{enumerate}
+  \item 解释熵在热力学中的定义
+  \item 写出熵增加原理的一种表述方式
+  \item 求此过程中的熵变
+  \end{enumerate}
+\end{minipage}
+\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+带电量为 $q_0$（$q_0>0$）半径为 $R$ 的导体球放在相对介电常数为 $\varepsilon_r$ 的均匀无限大电介质中，真空介电常数为 $\varepsilon_0$
+  \begin{enumerate}
+  \item 利用有电介质时的高斯定理，求电介质内电位移矢量的分布。
+  \item 求电介质内电场强度矢量的分布。
+  \item 求电介质内极化强度矢量的分布。
+  \item 求电介质在与导体球的交界面处的极化电荷密度 $\sigma'_e$。
+  \end{enumerate}
+\end{minipage}
+\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+绕在圆环上的螺线圈叫做螺绕环，已知一螺绕环总匝数为 $N$ 螺绕环每一匝的面积为 $S$，通过螺绕环的电流为 $I$，圆环的周长为 $L$，螺绕环一闸的半径远小于圆环半径（注：原卷印作“一闸”，疑为“一匝”之误。），真空中的磁导率为 $\mu_0$。
+  \begin{enumerate}
+  \item 利用安培环路定理求螺绕环内磁感应强度大小。
+  \item 求通过螺绕环的磁通匝链数。
+  \item 求螺绕环的自感系数。
+  \item 通过螺绕环的电流随时间均匀增加，变化率为 $\dfrac{dI}{dt}$，求螺绕环上的自感电动势大小。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+如图，一牛顿环观测系统，其平凸透镜中心恰好与平板玻璃接触，曲率半径 $R=400\,\mathrm{cm}$，用单色平行光垂直入射，观察反射光形成的牛顿环，测得第 $5$ 个明环半径为 $0.3\,\mathrm{cm}$。
+  \begin{enumerate}
+  \item 求入射光的波长。
+  \item 设图中 $OA$ 为 $1\,\mathrm{cm}$，求在半径为 $OA$ 的范围内，可观察到的明环数目。
+  \item 请简述反射式牛顿环和透射式牛顿环干涉条纹的异同点。
+  \end{enumerate}
+% 原图：原始截图/phys2022_p4.png（第5题图）
+\begin{figbox}
+  % 平板玻璃
+  \draw[line width=0.65pt] (-2.2,-0.32) rectangle (2.2,0);
+  % 平凸透镜
+  \draw[line width=0.65pt] (-2.2,0.45) -- (2.2,0.45);
+  \draw[line width=0.65pt] (-2.2,0.45) .. controls (-1.1,0.08) and (-0.4,0) .. (0,0)
+    .. controls (0.4,0) and (1.1,0.08) .. (2.2,0.45);
+  % O 与 A
+  \node[below=1pt,font=\footnotesize] at (0,-0.02) {$O$};
+  \node[below=1pt,font=\footnotesize] at (1.25,-0.02) {$A$};
+  \node[below,font=\footnotesize] at (0,-0.48) {第5题图};
+\end{figbox}
+\end{minipage}
+\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+波长 $\lambda=600\,\mathrm{nm}$ 的单色光，入射到一光栅上，测的第 $2$ 级主极大的衍射角为 $30^\circ$，且第三级缺级。
+  \begin{enumerate}
+  \item 求光栅常数 $d$ 为多少
+  \item 求透光缝隙可能的最小宽度 $b$ 为多少
+  \item 在确定了上述 $d$ 和 $b$ 后，求在衍射角为 $-90^\circ<\varphi<90^\circ$ 范围内，可能观察到的全部主极大的级次
+  \item 请简述光栅谱线缺级的原因
+  \end{enumerate}
+\end{minipage}
+\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+已知氦原子的两个电子分别被激发到 $2p$ 和 $3d$ 轨道，其所构成的原子态为 ${}^3\mathrm{D}$，试求：
+  \begin{enumerate}
+  \item 两个电子轨道角动量 $|\vec{L}_1|$ 和 $|\vec{L}_2|$ 分别是多少？
+  \item 两个电子自旋角动量 $|\vec{S}_1|$ 和 $|\vec{S}_2|$ 分别是多少？
+  \item 轨道角动量 $\vec{L}_1$ 与 $\vec{L}_2$ 之间的夹角为多大？
+  \item 总角动量 $|\vec{J}|$ 的可能值是多少？
+  \end{enumerate}
+\end{minipage}
+\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+碱金属钠原子光谱中的一条谱线对应的跃迁为在 ${}^2\mathrm{D}_{3/2}\to {}^2\mathrm{P}_{1/2}$，在 $B$ 为 $1\,\mathrm{T}$ 的弱磁场中，发生塞曼效应，已知波尔磁子为 $\mu_B=0.5788\times 10^{-4}\,\mathrm{eV/T}$
+  \begin{enumerate}
+  \item 绘制分裂后的能级跃迁图，标出所有可能的跃迁谱线。
+  \item 从平行于磁场方向观察，原谱线分裂成几条？它们的线偏振特性是什么？
+  \item 试求分裂后的谱线与原谱线之间的波数差。
+  \item 该现象属于正常塞曼效应还是反常塞曼效应？
+  \end{enumerate}
+
+\vspace{1.2ex}
+\noindent\textbf{附：}\\
+\begin{tabular}{@{}ll@{}}
+普适气体常量 $R=8.31\,\mathrm{J/(mol/K)}$（注：原卷如此）\qquad & 普朗克常数 $h=6.626\times 10^{-34}\,\mathrm{J\cdot s}$\\
+阿伏加德罗常数 $N_A=6.02\times 10^{23}\,\mathrm{mol}^{-1}$ & 电子质量 $m_0=9.11\times 10^{-31}\,\mathrm{kg}$\\
+真空介电常数 $\varepsilon_0=8.85\times 10^{-12}\,\mathrm{C}^2/(\mathrm{N\cdot m^2})$ & 元电荷 $e=1.6\times 10^{-19}\,\mathrm{C}$\\
+玻尔兹曼常数 $k_B=1.38\times 10^{-23}\,\mathrm{J/K}$ & 磁导率 $\mu_0=4\pi\times 10^{-7}\,\mathrm{N/A}^2$
+\end{tabular}
+\end{minipage}
+\vfill
+
+\end{timu}
