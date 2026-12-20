@@ -1,0 +1,98 @@
+% ---------------------------------------------------------------------
+%  中南大学 2014 年 量子力学
+%  来源：原始截图/qz2014_p1.png--qz2014_p2.png
+%  共 7 项（一、选择题 10 题分两组 + 二、计算题 5 题）
+% ---------------------------------------------------------------------
+\yearhead{2014}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{一、选择题（每题 6 分，共 60 分；第 1--5 题）}
+\begin{wen}[label=\arabic*.]
+  \item 把粒子的能量 $E$ 和动量 $\mathbf{p}$ 与波的频率 $\nu$ 和波长 $\lambda$ 联系起来的关系是：【注：原卷 (B)(C) 中均印作 $\hbar/\lambda$，疑为 $h/\lambda$ 之误】\\
+    (A) $E = h\nu, \mathbf{p} = \hbar\lambda\mathbf{n}$；\quad (B) $E = h\nu, \mathbf{p} = \frac{\hbar}{\lambda}\mathbf{n}$；\\
+    (C) $E = \hbar\omega, \mathbf{p} = \frac{\hbar}{\lambda}\mathbf{n}$；\quad (D) $E = \hbar\omega, \mathbf{p} = \lambda\hbar\mathbf{n}$.
+  \item 下面关于坐标和动量的测不准关系式子中，哪一个是正确？\\
+    (A) $\Delta x \cdot \Delta p_y \ge \frac{\hbar}{2}$；\quad (B) $\Delta x \cdot \Delta p_x \ge \frac{\hbar}{2}$；\quad (C) $\Delta z \cdot \Delta p_y \ge \frac{\hbar}{2}$；\quad (D) $\Delta y \cdot \Delta p_z \ge \frac{\hbar}{2}$.
+  \item 在坐标表象当中，动量算符的本征函数是：\\
+    (A) $\psi_p(r) = \frac{1}{(2\pi\hbar)^{3/2}} e^{\ii\mathbf{p}\cdot\mathbf{r}/\hbar}$；\quad (B) $\psi_p(r) = \frac{1}{(2\pi)^{3/2}} e^{\ii\mathbf{p}/\mathbf{r}\hbar}$；\\
+    (C) $\psi_p(r) = \frac{1}{(2\pi\hbar)^{3/2}} e^{\ii\hbar/\mathbf{p}\cdot\mathbf{r}}$；\quad (D) $\psi_p(r) = \frac{1}{(2\pi)^{3/2}} e^{\ii\hbar/\mathbf{p}\cdot\mathbf{r}}$.
+  \item 在量子力学中，如果力学量 $A$ 为守恒量，则\\
+    (A) $\hat{H} = \mathrm{Constant}$；\quad (B) $[\hat{A}, \hat{H}] \ne 0$；\quad (C) $\hat{A} = \mathrm{Constant}$；\quad (D) $[\hat{A}, \hat{H}] = 0$.
+  \item 量子线性谐振子的能量是【注：原卷 (A)(C) 选项完全相同，按原卷保留】\\
+    (A) $E_n = \hbar\omega\!\left(n + \frac{1}{2}\right)$；\quad (B) $E_n = \hbar\nu\!\left(1 + \frac{n}{2}\right)$；\quad (C) $E_n = \hbar\omega\!\left(n + \frac{1}{2}\right)$；\quad (D) $E_n = \hbar\nu\!\left(n + \frac{1}{2}\right)$.
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{一、选择题（每题 6 分，共 60 分；第 6--10 题）}
+\begin{wen}[label=\arabic*.,start=6]
+  \item 一个量子体系处在用波函数 $\psi(x)$ 描述的状态，现在要对力学量 $\hat{A}$ 进行测量，假设 $\hat{A}$ 的本征值方程为 $\hat{A}\varphi_n = a_n \varphi_n$，将波函数展开 $\psi = \sum_n c_n \varphi_n$，则\\
+    (A) 可能出现的结果为本征值 $a_n$，其概率是 $c_n$；\quad (B) 可能出现的结果为任意实数，其概率是 $\varphi_n$；\\
+    (C) 可能出现的结果为本征值 $a_n$，其概率是 $|c_n|^2$；\quad (D) 可能出现的结果为本征值 $a_n$，其概率是 $\|\varphi_n\|^2$.
+  \item 在量子力学中，对每一个物理量 $A$，都有一个厄米算符 $\hat{A}$ 与之对应，若体系处在由波函数 $\Psi(r, t)$ 描述的态中，则在 $t$ 时刻，对物理量 $A$ 测量时所得的平均值 $\expv{a}_t$ 为\\
+    (A) $\expv{a}_t = \int \Psi^*(r, t)\hat{A}\,\dd^3 r$；\quad (B) $\expv{a}_t = \int \hat{A}\Psi^*(r, t)\Psi(r, t)\,\dd^3 r$；\\
+    (C) $\expv{a}_t = \int \hat{A}\Psi^*(r, t)\,\dd^3 r$；\quad (D) $\expv{a}_t = \int \Psi^*(r, t)\hat{A}\Psi(r, t)\,\dd^3 r$.
+  \item 关于角动量的算符有一组关系：$[\hat{L}^2, \hat{L}_z] = 0$，因此，$\hat{L}^2$ 和 $\hat{L}_z$ 两者存在有共同本征函数 $Y_{lm}(\theta, \varphi)$，其本征值方程是\\
+    (A) $\hat{L}^2 Y_{lm} = l(l+1)\hbar^2 Y_{lm},\ \hat{L}_z Y_{lm} = m\hbar^2 Y_{lm}$；\quad (B) $\hat{L}^2 Y_{lm} = l(l+1)\hbar Y_{lm},\ \hat{L}_z Y_{lm} = m\hbar Y_{lm}$；\\
+    (C) $\hat{L}^2 Y_{lm} = l(l+1)\hbar^2 Y_{lm},\ \hat{L}_z Y_{lm} = m\hbar Y_{lm}$；\quad (D) $\hat{L}^2 Y_{lm} = l(l+1)\hbar Y_{lm},\ \hat{L}_z Y_{lm} = m\hbar^2 Y_{lm}$.
+  \item 在与时间有关的微扰理论中，由初态 $\Phi_k$ 跃迁到终态 $\Phi_m$ 的概率为：\\
+    (A) $W_{k\to m} = \frac{1}{\hbar^2}\left|\int_0^t H'_{mk} e^{\ii\omega_{mk} t'}\,\dd t'\right|^2$；\quad (B) $W_{k\to m} = \frac{1}{\hbar^2}\left|\int_0^t H'_{mk} e^{\ii\omega_{mk} t'}\,\dd t'\right|$；\\
+    (C) $W_{k\to m} = \left|\int_0^t H'_{mk} e^{\ii\omega_{mk} t'}\,\dd t'\right|^2$；\quad (D) $W_{k\to m} = \frac{1}{\hbar^2}\left|\int_0^\infty H'_{mk} e^{-\ii\omega_{mk} t'}\,\dd t'\right|^2$.
+  \item 对于全同粒子体系来说，\\
+    (A) 其状态波函数必须是正交的；\quad (B) 其状态波函数必须是对称的；\\
+    (C) 其状态波函数必须是反对称的；\quad (D) 其状态波函数须根据粒子的自旋要么是对称的，要么是反对称的.
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{二、计算题 1}\quad（20 分）设 $t = 0$ 时粒子的状态为
+\[
+  \psi(x) = A\left(\sin^2 kx + \frac{1}{2}\cos kx\right)
+\]
+求此时粒子的平均动量和平均动能。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{二、计算题 2}\quad（15 分）粒子处在一维无限深势阱里，势阱的宽度为 $l$。若在初始时刻粒子的波函数为
+\[
+  \Psi(x, 0) = A x(l - x)
+\]
+的形式，试求在 $t$ 时刻粒子的波函数。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{二、计算题 3}\quad（20 分）量子体系处在如下的状态
+\[
+  \psi(\varphi) = A(1 + \cos\varphi)^2
+\]
+试确定算符 $\hat{L}_z$ 可能的本征值和它们的概率。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{二、计算题 4}\quad（20 分）质量为 $m$ 的粒子，在一维势场 $V(x)$ 中运动，其状态波函数为 $\Psi(x, t)$。证明坐标和动量的平均值的时间变化率分别为
+\[
+  \frac{\dd}{\dd t}\expv{x} = \frac{\expv{\hat{p}_x}}{m}, \qquad
+  \frac{\dd}{\dd t}\expv{p} = -\expv{\frac{\dd V}{\dd x}}
+\]
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{二、计算题 5}\quad（15 分）一个电荷为 $q$ 的粒子被束缚在各边为 $2b$ 的立方箱内，现给体系施加一弱电场
+\[
+  \varepsilon = \begin{cases}
+    0, & t < 0 \\
+    \varepsilon_0 e^{-\alpha t}, & t \ge 0
+  \end{cases}
+\]
+$\varepsilon_0$ 垂直于势阱的某一面，$\alpha$ 为正常数。设 $t = 0$ 时刻，带电粒子处于基态，求相当长时间后，粒子跃迁到第一激发态的概率。
+\end{minipage}\vfill
+
+\end{timu}

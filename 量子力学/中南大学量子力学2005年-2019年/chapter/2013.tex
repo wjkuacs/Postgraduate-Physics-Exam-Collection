@@ -1,0 +1,87 @@
+% ---------------------------------------------------------------------
+%  中南大学 2013 年 量子力学
+%  来源：原始截图/qz2013_p1.png--qz2013_p2.png
+%  共 7 项（一、选择题 10 题分两组 + 二、计算题 5 题）
+% ---------------------------------------------------------------------
+\yearhead{2013}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{一、选择题（每题 6 分，共 60 分；第 1--5 题）}
+\begin{wen}[label=\arabic*.]
+  \item 普朗克常数的数量级为（以焦耳$\cdot$秒为单位）：\\
+    (A) $10^{-26}$；\quad (B) $10^{-28}$；\quad (C) $10^{-34}$；\quad (D) $10^{-32}$.
+  \item 质量为 40 克的子弹以 1000 米/秒的速率飞行，和这子弹相应的波长为多少？\\
+    (A) $1.7 \times 10^{-20}$ 米；\quad (B) $1.7 \times 10^{-30}$ 米；\quad (C) $1.7 \times 10^{-35}$ 米；\quad (D) $1.7 \times 10^{-40}$ 米.
+  \item 下面关于坐标和动量的测不准关系式子中，哪一个是正确？【注：原卷 (A)(B) 选项完全相同，且 (A)(B)(C) 均正确，按原卷保留】\\
+    (A) $\Delta x \cdot \Delta p_x \ge \frac{\hbar}{2}$；\quad (B) $\Delta x \cdot \Delta p_x \ge \frac{\hbar}{2}$；\quad (C) $\Delta z \cdot \Delta p_z \ge \frac{\hbar}{2}$；\quad (D) $\Delta y \cdot \Delta p_z \ge \frac{\hbar}{2}$.
+  \item 在量子力学中，如果力学量 $A$ 为守恒量，则\\
+    (A) $[\hat{A}, \hat{H}] = 0$；\quad (B) $[\hat{A}, \hat{H}] \ne 0$；\quad (C) $\hat{A} = \mathrm{Constant}$；\quad (D) $\hat{H} = \mathrm{Constant}$.
+  \item 量子线性谐振子的能量是【注：原卷 (A)(C) 选项完全相同，按原卷保留】\\
+    (A) $E_n = \hbar\omega\!\left(n + \frac{1}{2}\right)$；\quad (B) $E_n = \hbar\nu\!\left(1 + \frac{n}{2}\right)$；\quad (C) $E_n = \hbar\omega\!\left(n + \frac{1}{2}\right)$；\quad (D) $E_n = \hbar\nu\!\left(n + \frac{1}{2}\right)$.
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{一、选择题（每题 6 分，共 60 分；第 6--10 题）}
+\begin{wen}[label=\arabic*.,start=6]
+  \item 一量子体系的状态为 $\psi$，将它用力学量 $A$ 的本征函数展开 $\psi = \sum_n c_n \phi_n$，可以得到测量结果 $a_n$ 的概率是\\
+    (A) $c_n$；\quad (B) $\phi_n$；\quad (C) $|c_n|^2$；\quad (D) $\|\phi_n\|^2$.
+  \item 在量子力学中，对每一个物理量 $A$，都有一个厄米算符 $\hat{A}$ 与之对应，若体系处在由波函数 $\Psi(\mathbf{r}, t)$ 描述的态中，则在 $t$ 时刻，对物理量 $A$ 测量时所得的平均值 $\expv{a}_t$ 为\\
+    (A) $\expv{a}_t = \int \Psi^*(\mathbf{r}, t)\hat{A}\,\dd^3 r$；\quad (B) $\expv{a}_t = \int \hat{A}\Psi^*(\mathbf{r}, t)\Psi(\mathbf{r}, t)\,\dd^3 r$；\\
+    (C) $\expv{a}_t = \int \hat{A}\Psi^*(\mathbf{r}, t)\,\dd^3 r$；\quad (D) $\expv{a}_t = \int \Psi^*(\mathbf{r}, t)\hat{A}\Psi(\mathbf{r}, t)\,\dd^3 r$.
+  \item 轨道角动量平方算符 $\hat{L}^2$ 和角动量在 $z$ 方向分量算符 $\hat{L}_z$ 的共同本征函数为 $Y_{lm}(\theta, \varphi)$，对应的本征值分别为【注：原卷各选项等式右侧均未写 $Y_{lm}$】\\
+    (A) $\hat{L}^2 Y_{lm} = l(l+1)\hbar^2,\ \hat{L}_z Y_{lm} = m\hbar$；\quad (B) $\hat{L}^2 Y_{lm} = l(l+1)\hbar,\ \hat{L}_z Y_{lm} = m\hbar$；\\
+    (C) $\hat{L}^2 Y_{lm} = \sqrt{l(l+1)}\hbar,\ \hat{L}_z Y_{lm} = m\hbar^2$；\quad (D) $\hat{L}^2 Y_{lm} = l(l+1)\hbar,\ \hat{L}_z Y_{lm} = m\hbar^2$.
+  \item 有两个无相互作用的电子，它们的自旋本征函数如下：$\alpha(1)$ 表示第一个电子自旋量子数 $s_1 = \frac{1}{2}$ 及自旋的 $z$ 分量量子数 $s_{1z} = \frac{1}{2}$ 的状态，而 $\alpha(2)$ 表示的是第二个电子类似的状态；$\beta(1)$ 则表示第一个电子自旋量子数 $s_1 = \frac{1}{2}$ 及自旋的 $z$ 分量量子数 $s_{1z} = -\frac{1}{2}$ 的状态，而 $\beta(2)$ 表示第二个电子类似的状态。则这个电子体系具有总自旋量子数 $S = 1$ 和总自旋的 $z$ 分量量子数 $S_z = 1$ 的状态为\\
+    (A) $\alpha(1)\alpha(2)$；\quad (B) $\alpha(1)\beta(2)$；\quad (C) $\beta(1)\alpha(2)$；\quad (D) $\frac{1}{\sqrt{2}}[\alpha(1)\beta(2) + \beta(1)\alpha(2)]$.
+  \item 泡利不相容原理说：\\
+    (A) 自旋为整数和半整数的粒子不能处于同一态中；\quad (B) 自旋为半整数的粒子不能处于同一态中；\\
+    (C) 自旋为整数的粒子不能处于同一态中；\quad (D) 自旋为半整数的粒子能处于同一态中.
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{二、计算题 1}\quad（20 分）已知线性谐振子处于第 $n$ 个定态 $\psi_n(x)$ 之中，其具体形式为
+\[
+  \psi_n(x) = \left(\frac{\alpha}{\sqrt{\pi}\,2^n n!}\right)^{\frac{1}{2}} e^{-\frac{\alpha^2 x^2}{2}} H_n(\alpha x)
+\]
+其中 $\alpha^2 = m\omega/\hbar$。试计算 $x, p, x^2, p^2$ 的平均值及 $\Delta x, \Delta p$。已知厄米多项式的递推关系有：
+\begin{align*}
+  \xi H_n(\xi) &= \frac{1}{2} H_{n+1}(\xi) + n H_{n-1}(\xi) \\
+  \frac{\dd}{\dd \xi} H_n(\xi) &= 2n H_{n-1}(\xi)
+\end{align*}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{二、计算题 2}\quad（15 分）波数算符 $\hat{k}$（$\hat{k} = \hat{p}/h$）【注：原卷如此，应为 $\hat{k} = \hat{p}/\hbar$】的本征函数为 $\psi_k(x) = (2\pi)^{-1/2} e^{\ii kx}$。对于处在一维无限深势阱第 $n$ 能级的粒子，此势阱的宽度为 $l$，试求出波数 $k$ 不同值的概率分布。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{二、计算题 3}\quad（20 分）对于处在状态 $\psi(\varphi) = A\sin\varphi$ 中的体系，试计算平均值 $\expv{(\Delta\varphi)^2}$ 和 $\expv{(\Delta L_z)^2}$ 以及它们的乘积。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{二、计算题 4}\quad（20 分）试对于势场 $V(x)$ 中的哈密顿算符 $\hat{H}$，证明下列对易规则：
+\begin{wen}
+  \item $[\hat{H}, x] = -\dfrac{\ii\hbar}{m}\hat{p}_x$；
+  \item $[\hat{H}, \hat{p}_x] = -\ii\hbar\dfrac{\dd V}{\dd x}$.【注：原卷符号为负号，按标准对易关系应为 $+\ii\hbar\frac{\dd V}{\dd x}$】
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{二、计算题 5}\quad（15 分）粒子在一维无限深势阱 $(0 \le x \le a)$ 中运动，受到微扰作用：
+\[
+  \hat{H}' = \frac{V_0}{a}\bigl(a - |2x - a|\bigr)
+\]
+求第 $n$ 级能级的一级近似表示式。
+\end{minipage}\vfill
+
+\end{timu}

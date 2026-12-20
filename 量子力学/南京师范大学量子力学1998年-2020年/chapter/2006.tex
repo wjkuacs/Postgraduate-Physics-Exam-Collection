@@ -1,0 +1,98 @@
+% =====================================================================
+%  南京师范大学  2006 年  量子力学（共 9 题）
+%  原图：原始截图/qz2006_p1.png, qz2006_p2.png
+% =====================================================================
+\yearhead{2006}
+
+\begin{timu}
+  \item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+    简答题（每小题 5 分）
+    \begin{wen}[label=\arabic*.]
+      \item 量子力学波函数的标准条件是什么？波函数的 Born 统计解释及其数学表达式。
+      \item 以电子为例，说明微观粒子的波粒二象性及其实验验证。
+      \item 考虑定态非简并情况，写出波函数（到一级修正）和能级（到二级修正）的表达式。定态微扰论适用的条件是什么？
+      \item 电子自旋的性质？写出两电子体系的总自旋波函数。
+      \item 两个角动量耦合的无耦合表象、耦合表象，及它们之间的变换。
+    \end{wen}
+  \end{minipage}\vfill
+
+  \item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+    （15 分）一个质量为 $m$ 的粒子在一维有限深方势阱
+    \[
+      U(x) = \begin{cases}
+        U_0 > 0, & |x| > a, \\
+        0, & |x| \le a,
+      \end{cases}
+    \]
+    中运动，求束缚态（$0 < E < U_0$）的能级所满足的方程。
+  \end{minipage}\vfill
+  \newpage
+
+  \item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+    （15 分）首先证明对易关系 $[\mathbf{p}, F(\mathbf{r})] = -\ii\hbar\nabla F(\mathbf{r})$，然后计算对易关系 $\bigl[\mathbf{p}, \frac{1}{r}\bigr]$，$[\mathbf{p}^2, r^2]$。
+
+    提示：若 $\mathbf{A}, \mathbf{B}$ 为矢量算符，$F$ 为标量算符，那么有：
+    \[
+      [\mathbf{A}\cdot\mathbf{B}, F] = [\mathbf{A}, F]\cdot\mathbf{B} + \mathbf{A}\cdot[\mathbf{B}, F]
+    \]
+  \end{minipage}\vfill
+
+  \item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+    （15 分）一个质量为 $m$ 的粒子被限制在一维无限深势阱（$0 \le x \le 2a$）内，$t = 0$ 时其归一化波函数为
+    \[
+      \psi(x, t=0) = \sqrt{\frac{4}{5a}}\left(1 + \cos\frac{\pi x}{2a}\right)\sin\frac{\pi x}{2a}
+    \]
+    求：
+    \begin{wen}[label=(\alph*)]
+      \item 在后来某一时刻 $t = t_0$ 时的波函数 $\psi(x, t_0)$ 是什么？（6 分）
+      \item 体系在 $t = 0$ 和 $t = t_0$ 时的平均能量各是多少？（4 分）
+      \item 在 $t = t_0$ 时，在该势阱的右半部（即 $a \le x \le 2a$）发现粒子的几率是多少？（5 分）
+    \end{wen}
+    计算中可能使用的积分公式：
+    \[
+      \int_a^{2a} \sin\frac{n\pi x}{2a}\sin\frac{m\pi x}{2a}\,\dd x = \begin{cases}
+        \frac{a}{2}, & n = m, \\
+        \frac{2a}{(m-n)(m+n)\pi}\left[-n\cos\frac{n\pi}{2}\sin\frac{m\pi}{2} + m\cos\frac{m\pi}{2}\sin\frac{n\pi}{2}\right], & n \neq m
+      \end{cases}
+    \]
+  \end{minipage}\vfill
+  \newpage
+
+  \item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+    （15 分）二维各项同性谐振子（注：原文如此，“各向同性”误印为“各项同性”），其哈密顿为
+    \[
+      H = -\frac{\hbar^2}{2\mu}\left(\frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2}\right) + \frac{1}{2}\mu\omega^2(x^2 + y^2)
+    \]
+    其中 $\mu$ 为粒子质量。
+    \begin{wen}[label=(\alph*)]
+      \item 写出能量本征波函数和能级表达式；（8 分）
+      \item 讨论能量本征态的简并度和宇称。（7 分）
+    \end{wen}
+  \end{minipage}\vfill
+
+  \item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+    （15 分）求在动量表象（注：原卷如此，疑指角动量表象）中角动量 $L_x$ 的矩阵元和 $L_x^2$ 的矩阵元。
+  \end{minipage}\vfill
+  \newpage
+
+  \item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+    （15 分）一电荷为 $e$ 的线性谐振子受恒定弱电场 $\mathcal{E}$ 作用，电场沿 $x$ 轴正方向。用微扰法求体系的
+    \begin{wen}[label=(\alph*)]
+      \item 能级（二级修正）；（8 分）
+      \item 能量本征波函数（一级修正）。（7 分）
+    \end{wen}
+  \end{minipage}\vfill
+
+  \item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+    （15 分）$\phi_1$ 和 $\phi_2$ 是具有相同本征值的归一化波函数，如果
+    \[
+      \int \phi_1^*\phi_2\,\dd\tau = d
+    \]
+    其中 $d$ 是非零实数，求 $\phi_1$ 和 $\phi_2$ 的归一化线性组合，使其与 (a) $\phi_2$ 正交（8 分）；(b) 与 $\phi_1 - \phi_2$ 正交（7 分）。
+  \end{minipage}\vfill
+  \newpage
+
+  \item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+    （20 分）一个自旋为 $1/2$ 的粒子具有自旋磁矩 $\mu = \mu_0\mathbf{S}$，把该粒子放在沿 $x$ 轴方向的一个常磁场 $\mathbf{B}$ 中。在 $t = 0$ 时，测得其自旋角动量为 $S_z = -\hbar/2$。求在以后任意时刻发现粒子具有 $S_x = \pm\hbar/2$ 的几率。
+  \end{minipage}\vfill
+\end{timu}
