@@ -1,0 +1,50 @@
+% 兰州大学 2010 年量子力学真题
+% 来源：原始截图/qz2010_p1.png
+\yearhead{2010}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）氢原子波函数 $\psi_{nlmm_s}$ 是哪些力学量的本征函数？写出相应的本征值公式，写明各量子数的可能取值，以及该 $\psi_{nlmm_s}$ 的函数构造形式。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）谐振子的基态波函数
+\[\psi_0=\frac{\sqrt{\alpha}}{\pi^{1/4}}e^{-\alpha^2 x^2/2}\]
+是归一化的实函数，其中 $\alpha=\sqrt{\dfrac{m\omega}{\hbar}}$，试计算平均值 $\overline{x}, \overline{p_x}, \overline{x^2}, \overline{xp_x}, \overline{p_x x}$（可以用任何方法）。对于谐振子的各激发态 $\psi_n(x)$，以上 5 种平均值哪些保持不变？
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）如图，$\vec{n}, \vec{k}$ 是 $x\text{-}y$ 平面内单位矢量，$\alpha=45^\circ, \beta=60^\circ$，对于电子自旋算符 $\hat{\vec{s}}=\dfrac{\hbar}{2}\hat{\vec{\sigma}}$，另 $\hat{\sigma}_n=\vec{n}\cdot\hat{\vec{\sigma}}, \hat{\sigma}_k=\vec{k}\cdot\hat{\vec{\sigma}}$，计算 $\hat{\sigma}_k\hat{\sigma}_n, \hat{\sigma}_n\hat{\sigma}_k, \hat{\sigma}_k\hat{\sigma}_n-\hat{\sigma}_n\hat{\sigma}_k, \hat{\sigma}_k\hat{\sigma}_n-\hat{\sigma}_n\hat{\sigma}_k$（注：原卷如此，两处重复，后者疑为 $\hat{\sigma}_k\hat{\sigma}_n+\hat{\sigma}_n\hat{\sigma}_k$ 之笔误），全部结果均用 $\hat{\sigma}_x, \hat{\sigma}_y, \hat{\sigma}_z$ 表示出来。
+% 原图：原始截图/qz2010_p1.png
+\begin{figbox}[scale=0.95]
+  \draw[ax] (-1.0,0) -- (2.1,0) node[right,lbl] {$x$};
+  \draw[ax] (0,-1.6) -- (0,1.9) node[above,lbl] {$y$};
+  \draw[ax] (0,0) -- (45:1.95) node[above right,lbl] {$\vec{n}$};
+  \draw[ax] (0,0) -- (-60:1.65) node[below right,lbl] {$\vec{k}$};
+  \draw[thinl] (0:0.45) arc[start angle=0,end angle=45,radius=0.45];
+  \node[smlbl] at (22.5:0.68) {$\alpha$};
+  \draw[thinl] (0:0.45) arc[start angle=0,end angle=-60,radius=0.45];
+  \node[smlbl] at (-30:0.68) {$\beta$};
+\end{figbox}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）两个质量为 $m$ 的全同粒子同在无限深势阱（$0<x<a$）中运动，二粒子间相互作用可以忽略，单粒子能级记为 $E_n$，能量本征函数记为 $\psi_n(x_i), i=1,2$
+\begin{wen}[label=(\alph*)]
+\item 直接写出 $E_n, \psi_n(x)$ 的具体表示式；
+\item 如粒子无自旋，写出该二粒子系统的最低三个能级以及相应的系统波函数；
+\item 如果是电子，限于该二电子系统的自旋三重态，写出系统的最低二个能级以及相应“轨道”波函数。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）某二能级系统，哈密顿算符 $\hat{H}_0$ 的归一化本征函数记为 $\psi_\alpha, \psi_\beta$ 本征值 $E_\alpha=-4\hbar\omega, E_\beta=4\hbar\omega$，$t=0$ 时系统处于 $\psi_\alpha$ 态。$t>0$ 时，系统受到外来作用，哈密顿算符变成 $\hat{H}=\hat{H}_0+\hat{W}$，已知 $\hat{H}_0$ 表象中 $\hat{W}$ 的矩阵元为 $W_{\alpha\alpha}=W_{\beta\beta}=0, W_{\alpha\beta}=W_{\beta\alpha}=3\hbar\omega$。
+\begin{wen}[label=(\alph*)]
+\item 求 $\hat{H}$ 的本征函数、本征值 $(\psi_1, \psi_2, E_1, E_2)$；
+\item 求 $t>0$ 时系统的波函数 $\psi(t)$，再计算 $|\braket{\psi_\beta}{\psi(t)}|^2$，并说明其意义。
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}

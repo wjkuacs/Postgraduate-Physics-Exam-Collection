@@ -1,0 +1,84 @@
+% 来源：原始截图/qz2012_p1.png、原始截图/qz2012_p2.png
+\yearhead{2012}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+简答题（40 分）
+\begin{wen}[label=(\alph*)]
+  \item 下列实验能够说明力学体系量子化的什么性质？指出测量到的哪些效应是非经典的；并用量子概念解之；并给出适当的方程。\quad A.\ 黑体辐射\quad B.\ 光电效应\quad C.\ 戴维孙-革末实验
+  \item 写出力学量完全集所满足的条件；并以中心力场问题为例说明力学量完全集由哪些算符组成。
+  \item 说明氢原子波函数 $\psi_{nlm}$，各量子数分别对应哪些力学量的本征值？写出其相应的本征值公式；写出各量子数可能的取值。
+  \item 如图为 Mach-Zehnder 干涉仪的示意图，其中 $E$ 为发射源；$S_1$ 和 $S_3$ 都为 $50\%:50\%$ 的光子分束仪，其作用是使得光子各以 $50\%$ 的概率反射和透射；$S_2$ 和 $S_4$ 为平面反射镜，其作用使得光子完全反射；$A_1$ 和 $A_2$ 为光子探测仪。已知光子经过反射时其状态函数获得 $90^\circ$ 的相移；透射时状态函数不变。求：
+  \begin{wen}[label=\roman*.]
+    \item $A_1$ 和 $A_2$ 探测仪各自的计数；
+    \item 去掉 $S_3$ 分束仪，$A_1$ 和 $A_2$ 探测仪各自的计数；
+    \item 如果认为光子是粒子，再次回答以上两个问题，并对比结果。
+  \end{wen}
+  % 原图：原始截图/qz2012_p1.png
+  \begin{figbox}[scale=0.85]
+    \draw[->] (0,0) -- (1.1,0);
+    \draw (1.1,0) -- (3.0,0);
+    \draw[->] (3.0,0) -- (3.0,1.1);
+    \draw (3.0,1.1) -- (3.0,2.0);
+    \draw[->] (3.0,2.0) -- (4.0,2.0);
+    \draw[->] (1.2,0) -- (1.2,1.1);
+    \draw (1.2,1.1) -- (1.2,2.0);
+    \draw[->] (1.2,2.0) -- (2.2,2.0);
+    \draw (2.2,2.0) -- (3.0,2.0);
+    \draw[->] (3.0,2.0) -- (3.0,3.0);
+    \draw[line width=0.8pt] (0.85,-0.35) -- (1.55,0.35);
+    \draw[line width=0.8pt] (2.65,-0.35) -- (3.35,0.35);
+    \draw[line width=0.8pt] (0.85,1.65) -- (1.55,2.35);
+    \draw[line width=0.8pt] (2.65,1.65) -- (3.35,2.35);
+    \node[lbl,above] at (0.35,0.05) {$E$};
+    \node[lbl,below right] at (1.25,-0.05) {$S_1$};
+    \node[lbl,below right] at (3.05,-0.05) {$S_2$};
+    \node[lbl,below right] at (1.25,1.95) {$S_4$};
+    \node[lbl,below right] at (3.05,1.95) {$S_3$};
+    \node[lbl,right] at (3.05,2.85) {$A_1$};
+    \node[lbl,above] at (3.85,2.05) {$A_2$};
+  \end{figbox}
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+计算题（20 分）量子 Zeno 效应指频繁的测量可以使得量子态冻结到其初始态，利用该效应分析以下问题。设某电子的自旋哈密顿量为 $\hat{H} = \dfrac{\hbar\omega_0}{2}\hat{\sigma}_z$，其初态为 $\ket{\psi(0)} = \cos\alpha\ket{+_z} + \sin\alpha\ket{-_z}$，其中 $\ket{\pm_z}$ 满足：$\hat{\sigma}_z\ket{\pm_z} = \pm\ket{\pm_z}$。问：
+\begin{wen}[label=(\alph*)]
+  \item 在 $t = 0$ 时刻对该电子进行自旋 $x$ 分量的测量，求测量值及其相应的几率。
+  \item 若 $t = 0$ 时刻测量值为 $+\hbar/2$；在间隔 $\tau$ 时间段后，再次对自旋的 $x$ 分量进行测量，求测量仍得到 $+\hbar/2$ 的概率 $P_1(\tau)$ 是多少？
+  \item 不断重复以上测量 $N$ 次，求 $t = N\tau = T$ 时刻电子仍处在自旋 $x$ 分量 $+\hbar/2$ 态的概率 $P_N(\tau)$？并讨论有限的时 $T$ 内（原文如此，疑为“有限的时间 $T$ 内”）$\lim\limits_{N\to\infty} P_N(T)$。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+计算题（30 分）在二维转子的 Stark 效应中，二维转子的转动惯量为 $I$、电矩为 $p$、转角为 $\varphi$；将其放入均匀电场 $\mathbf{E}$ 中，其受到微扰势 $V = -pE\cos\varphi$。用微扰法求：
+\begin{wen}[label=(\alph*)]
+  \item 电场导致的转子准确到二阶的能级移动；
+  \item 转子的准确到一阶的本征态。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+计算题（30 分）两个无相互作用质量为 $m$ 的粒子置于一维方势阱中，阱的宽度 $L$，阱外的势能为无穷大。对下列情况写出两粒子体系可具有的三个最低总能量、相应的简并度及上述能量的所有的二粒子波函数。
+\begin{wen}[label=(\alph*)]
+  \item 两个自旋为 $\hbar/2$ 的可区分粒子；
+  \item 两个自旋为 $\hbar/2$ 的不可区分粒子；
+  \item 两个自旋为 $0$ 的不可区分粒子；
+  \item 对以上两种不可区分粒子情况，若两粒子间存在微弱的自旋无关相互作用 $V = a\delta(x_1 - x_2)$，求第一、第二激发态的一级能量修正。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+计算题（30 分）考虑如下势能
+\[
+  V(x) = \begin{cases}
+    0, & x < 0, \\
+    -V_0, & 0 < x < a, \\
+    0, & x > a,
+  \end{cases}
+\]
+其中 $V_0 > 0$，若一质量为 $m$、能量为 $E$ 的粒子从 $x = -\infty$ 处入射，其透射几率和反射几率各是多少？$E$ 为何值时透射几率为 $1$？
+\end{minipage}\vfill
+\end{timu}
