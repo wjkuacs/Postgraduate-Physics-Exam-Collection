@@ -1,0 +1,90 @@
+% =====================================================================
+%  北京师范大学 1999 年招收硕士研究生入学考试量子力学试题
+%  来源：原始截图/qz1999_p1.png, qz1999_p2.png
+% =====================================================================
+\yearhead{1999}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）能量为 $E$ 的粒子束沿 $x$ 轴正方向射向 step 势，证明对于图示的 (a) 和 (b) 两种 step 势，粒子束的反射系数相等。
+
+% 原图：原始截图/qz1999_p1.png
+\begin{figbox}
+  % 图 (a)
+  \begin{scope}[xshift=-2.8cm]
+    \draw[ax] (-1.6,0) -- (2.1,0) node[below,lbl] {$x$};
+    \draw[line width=0.9pt] (-1.5,0) -- (0,0) -- (0,1.15) -- (1.9,1.15);
+    \draw[dim] (-0.95,0) -- node[left,lbl] {$E$} (-0.95,1.85);
+    \draw[ax,line width=0.7pt] (-1.5,1.85) -- (0.35,1.85);
+    \draw[dim] (1.3,0) -- node[right,lbl] {$V$} (1.3,1.15);
+    \node[lbl] at (0.0,-0.45) {(a)};
+  \end{scope}
+  % 图 (b)
+  \begin{scope}[xshift=2.8cm]
+    \draw[ax] (-1.6,0) -- (2.1,0) node[below,lbl] {$x$};
+    \draw[line width=0.9pt] (-1.5,1.15) -- (0,1.15) -- (0,0) -- (1.9,0);
+    \draw[dim] (-1.3,0) -- node[left,lbl] {$E$} (-1.3,1.85);
+    \draw[ax,line width=0.7pt] (-1.5,1.85) -- (0.35,1.85);
+    \draw[dim] (-0.45,0) -- node[left,lbl] {$V$} (-0.45,1.15);
+    \node[lbl] at (0.0,-0.45) {(b)};
+  \end{scope}
+\end{figbox}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）
+\begin{wen}[label=\alph*)]
+\item 试证明算符 $\hat{l}_x = y\hat{p}_z - z\hat{p}_y$，是厄米算符。
+\item 在球坐标下，证明 $\hat{l}_x = \ii\hbar\left(\sin\phi\dfrac{\partial}{\partial\theta} + \cot\theta\cos\phi\dfrac{\partial}{\partial\phi}\right)$ 是厄米算符。
+\item 设 $r^2 = x^2 + y^2 + z^2$，求对易式 $[\hat{l}_x, r^2]$。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）在一维势场 $V = \dfrac{kx^2}{2}$ 中运动的质量为 $m$ 的粒子，受到微扰 $H' = (\delta k)x^2/2,\ \delta k \ll k$。
+\begin{wen}[label=\alph*)]
+\item 利用近似方法求粒子能量的一级修正和二级修正。
+\item 求粒子能量的精确解，并和近似解比较。
+\end{wen}
+提示：递推公式
+\[
+  x\psi_n = \frac{1}{\alpha}\left[\sqrt{\frac{n}{2}}\psi_{n-1} + \sqrt{\frac{n+1}{2}}\psi_{n+1}\right]
+\]
+能量二级修正
+\[
+  E^{(2)} = \sum_n \frac{|H'_{nk}|^2}{E_k^{(0)} - E_n^{(0)}} \quad\text{（注：原卷求和下标缺 $n\neq k$ 条件）}
+\]
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）电子处于沿 $y$ 轴方向的均匀恒定磁场 $\vec{B}$ 中，$t=0$ 时刻，在 $S_z$ 表象中，电子的自旋态为
+\[
+  \xi(0) = \begin{pmatrix} \cos\alpha \\ \sin\alpha \end{pmatrix}
+\]
+不考虑电子的轨道运动，
+\begin{wen}[label=\alph*)]
+\item 求任意 $t>0$ 时刻体系的自旋波函数 $\xi(t)$。
+\item 求 $t$ 时刻电子自旋各分量的平均值。
+\item 指出哪些自旋分量是守恒量，并简述其理由。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）已知氢原子中电子的波函数
+\[
+  \psi(\vec{r},t) = A\left[R_{10}(r)y_{00}(\theta,\phi)\exp\!\left(-\frac{E_1 t}{\hbar}\right) + \sqrt{3}R_{21}(r)y_{11}(\theta,\phi)\exp\!\left(-\frac{E_2 t}{\hbar}\right)\right]
+\]
+（注：原卷指数项缺虚数单位 $\ii$，应为 $-\ii E_n t/\hbar$；且球谐函数印作小写 $y_{lm}$。）其中 $A$ 为任意常数，$E_n = \dfrac{\mu e^4}{2\hbar^2 n^2}, n=1,2,3,\dots$（注：原卷 $E_n$ 漏负号，束缚态应为 $-\dfrac{\mu e^4}{2\hbar^2 n^2}$），$R_{ml}(r)$（注：原卷下标印作 $ml$，一般记作 $nl$）和 $y_{lm}(\theta,\phi)$ 分别为归一化的径向波函数与球谐函数。
+\begin{wen}[label=\alph*)]
+\item 求电子出现在距核 $r$ 到 $r+\dd r$ 的球壳层内的概率。
+\item 求电子能量 $E$、角动量平方 $L^2$ 和角动量 $z$ 分量 $L_z$ 的平均值。
+\item 从某时刻起，原子受到角频率 $\omega = \dfrac{E_2 - E_1}{\hbar}$ 的光照射，电子的波函数将发生怎样变化？（定性说明）
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}

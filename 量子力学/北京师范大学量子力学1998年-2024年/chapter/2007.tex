@@ -1,0 +1,93 @@
+% =====================================================================
+%  北京师范大学 2007 年招收硕士研究生入学考试量子力学试题
+%  来源：原始截图/qz2007_p1.png, qz2007_p2.png
+% =====================================================================
+\yearhead{2007}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）
+\begin{wen}[label=\arabic*.]
+\item 已知氢原子处于本征态
+\[
+  \psi_{211} = \beta r e^{-r/2a} Y_{11}(\theta,\varphi)
+\]
+试确定归一化常数 $\beta$，并计算在球壳 $(r, r+\dd r)$ 中找到电子的几率。
+\item 考虑自旋后，单粒子波函数可表示为
+\[
+  \psi(\vec{r}, s_z) = \begin{pmatrix} \psi(\vec{r}, h/2) \\ \psi(\vec{r}, -h/2) \end{pmatrix} \quad\text{（注：原卷印作 $h/2$，应为 $\hbar/2$）}
+\]
+若氢原子某时刻波函数为
+\[
+  \psi(\vec{r}, s_z) = \begin{pmatrix} \frac{1}{\sqrt{5}}\psi_{211} \\ c(\psi_{211} + \ii\psi_{210}) \end{pmatrix}
+\]
+其中 $\psi_{nlm}$ 为 $\hat{H}, \hat{l}^2, \hat{l}_z$ 的归一化共同本征函数。确定使 $\psi(\vec{r}, s_z)$ 归一的常数 $c$ 以及在该态下测量自旋 $s_z$ 得到的平均值。
+\item 一质量为 $m$ 的粒子沿 $x$ 方向运动，势能为 $V(x)$。设粒子 $t$ 时刻的动量分布几率 $\varphi(p,t)$（注：原卷称“动量分布几率”，实指动量空间波函数）满足动量空间薛定谔方程
+\[
+  \left(\frac{p^2}{2m} - a\frac{\partial^2}{\partial p^2}\right)\varphi(p,t) = \ii\hbar\frac{\partial}{\partial t}\varphi(p,t)
+\]
+其中 $a$ 为常数。求 $V(x)$。
+\item 一质量为 $m$ 的粒子沿 $x$ 方向运动，势能为 $V(x)$。证明在该态下如下关系成立：
+\[
+  \frac{\dd\overline{\hat{x}^2}}{\dd t} = \frac{1}{m}\overline{\hat{x}\hat{p} + \hat{p}\hat{x}}
+\]
+其中 $\overline{\phantom{x}}$ 表示平均值。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）一维空间反射算符 $\hat{B}$ 定义为 $\hat{B}\psi(x) = \psi(-x)$。
+\begin{wen}[label=\arabic*.]
+\item 证明 $\bra{p}\hat{B}\ket{\psi} = \varphi(-p)$，其中 $\varphi(p) = \braket{p}{\psi}$ 为态矢 $\psi$ 在动量表象的表示。
+\item 某一维系统 $\hat{H} = \dfrac{\hat{p}^2}{2m} + V(x)$，通过计算找出 $[\hat{B}, \hat{H}] = 0$ 时，$V(x)$ 所满足的关系。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）一质量为 $m$ 的粒子被束缚在位于 $x=0$ 和 $x=a$ 的两壁中间做一维运动。边界处可等效于无穷大势垒。假设粒子处于基态时，突然将 $x=a$ 处的墙移到 $x=2a$。试计算：
+\begin{wen}[label=\arabic*.]
+\item 墙移动后，粒子处于新势阱基态的几率。
+\item 墙移动后，粒子的能量平均值是多少？
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）两电子自旋记为 $\vec{s}_1, \vec{s}_2, \vec{S} = \vec{s}_1 + \vec{s}_2$，其分量记做 $S_x, S_y, S_z$。若 $\alpha, \beta$ 表示 $s_z$ 的单粒子本征态，本征值分别为 $\dfrac{\hbar}{2}$ 和 $-\dfrac{\hbar}{2}$。试用 $\alpha(1)\alpha(2),\ \alpha(1)\beta(2),\ \beta(1)\alpha(2),\ \beta(1)\beta(2)$ 的线性组合表示 $S_x$ 本征值为 $-\hbar$ 的本征态。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）两个非全同且无自旋粒子，每个粒子的质量都是 $m$，被束缚在 $0 \le x \le a$ 的无限深方势阱中。
+\begin{wen}[label=\arabic*.]
+\item 写出系统能量最低的三个波函数和它们所对应的能量。
+\item 若加入一个 $V(x_1, x_2) = \lambda\delta(x_1 - x_2)$ 的相互作用势，求以上三个态的能量一级修正及波函数的零级修正。
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}
+
+\medskip
+\noindent\textbf{参考公式：}
+\begin{enumerate}[label=\arabic*.,leftmargin=2em,itemsep=0.4ex]
+\item Pauli 矩阵
+\[
+  \sigma_x = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \qquad
+  \sigma_y = \begin{pmatrix} 0 & -\ii \\ \ii & 0 \end{pmatrix}, \qquad
+  \sigma_z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}
+\]
+\item
+\[
+  \int_0^\infty r^n e^{-br}\,\dd r = \frac{n!}{b^{n+1}}
+\]
+\item
+\begin{gather*}
+  \int_0^\pi \sin^2 x\,\dd x = \frac{\pi}{2}, \qquad
+  \int_0^\pi \sin^3 x\,\dd x = \frac{4}{3}, \qquad
+  \int_0^\pi \sin^4 x\,\dd x = \frac{3\pi}{8} \\
+  \int_0^\pi \sin^2 x \sin^2(2x)\,\dd x = \frac{\pi}{4}
+\end{gather*}
+\end{enumerate}

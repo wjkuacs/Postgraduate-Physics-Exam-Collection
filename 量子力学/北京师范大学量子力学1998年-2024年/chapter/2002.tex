@@ -1,0 +1,73 @@
+% =====================================================================
+%  北京师范大学 2002 年招收硕士研究生入学考试量子力学试题
+%  来源：原始截图/qz2002_p1.png, qz2002_p2.png
+% =====================================================================
+\yearhead{2002}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）$t=0$ 时，描写氢原子中的电子的波函数为
+\[
+  \Psi = \begin{bmatrix} \frac{1}{3} R_{31} Y_{11} \\ \frac{2}{3} R_{21} (Y_{11} + Y_{10}) \end{bmatrix}
+\]
+其中 $R_{nl}$ 为径向波函数，$Y_{lm}$ 为球谐函数。求
+\begin{wen}[label=(\alph*)]
+\item 该电子的能量 $E$，角动量平方 $\hat{L}^2$，角动量 $z$ 分量 $L_z$ 和自旋 $z$ 分量 $s_z$ 的可能值及相应几率；
+\item 上述各量的平均值；
+\item 该电子出现在 $r \to r+\dd r$ 的概率；
+\item $t$ 时刻的波函数 $\Psi(r,\theta,\phi,t)$。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）一维情况下，宇称算符 $P$ 的定义为
+\[
+  P\Psi(x) = \Psi(-x).
+\]
+试证明：
+\begin{wen}[label=(\alph*)]
+\item $P$ 是厄米算符；
+\item $P$ 的本征值为 $+1$ 和 $-1$；
+\item $P$ 的分别属于 $+1$ 和 $-1$ 的本征函数 $\Psi_+$ 和 $\Psi_-$ 正交；
+\item $P$ 还是幺正算符。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）中心力场中，粒子的哈密顿量算符为
+\[
+  \hat{H} = \frac{\hat{p}^2}{2\mu} + V(r) = -\frac{\hbar^2}{2\mu}\cdot\frac{1}{r}\frac{\partial^2}{\partial r^2}r + \frac{\hat{L}^2}{2\mu r^2} + V(r).
+\]
+\begin{wen}[label=(\alph*)]
+\item 证明 $[\hat{L}, \hat{H}] = 0$，即角动量 $\mathbf{L}$ 是守恒的。
+\item 列举出几种该量子体系力学量完全集的选取方案。
+\item 如果对该体系外加一沿 $z$ 方向的均匀恒定磁场，那么体系的 $\hat{H}$ 如何改写？此时体系的守恒量有哪些？
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）一束自旋为 $\dfrac{1}{2}$ 的粒子进入斯特恩-盖拉赫装置 $\mathrm{SG\,(I)}$ 后被分成两束。去掉其中 $s_z = \dfrac{1}{2}\hbar$ 的一束，另一束（$s_z = -\dfrac{1}{2}\hbar$）进入第二个斯特恩-盖拉赫装置 $\mathrm{SG\,(II)}$。$\mathrm{SG\,(II)}$ 与 $\mathrm{SG\,(I)}$ 的交角为 $\alpha$。则粒子束穿过 $\mathrm{SG\,(II)}$ 后又被分成两束。求这两束的相对数目之比。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）设简谐振子的 $\hat{H} = \hat{H}_0 + \hat{H}'$，其中 $\hat{H}_0 = -\dfrac{\hbar^2}{2m}\dfrac{\dd^2}{\dd x^2} + \dfrac{1}{2}k_0 x^2$，而 $\hat{H}' = \dfrac{1}{2}k_1 x^2$ 可以看成微扰。用微扰论计算基态能量本征值，并与精确解比较。
+
+参考公式：
+\begin{align*}
+  x\phi_n(x) &= \sqrt{\frac{n}{2}}\phi_{n-1}(x) + \sqrt{\frac{n+1}{2}}\phi_{n+1}(x), \\
+  x^2\phi_n &= \sqrt{\frac{n}{2}}x\phi_{n-1} + \sqrt{\frac{n+1}{2}}x\phi_{n+1} \\
+  &= \frac{1}{2}\sqrt{n(n-1)}\phi_{n-2} + \left(n+\frac{1}{2}\right)\phi_n + \frac{1}{2}\sqrt{(n+1)(n+2)}\phi_{n+2}.
+\end{align*}
+（注：原卷参考公式省去系数 $1/\alpha$ 及 $1/\alpha^2$，系按无量纲坐标 $\xi=\alpha x$ 书写。）
+
+能量一级修正公式：$E^{(1)} = H'_{kk} = (\Psi_k^{(0)}, H'\Psi_k^{(0)})$
+
+能量二级修正公式：$E^{(2)} = \displaystyle\sum_{n\neq k}\frac{|H'_{nk}|^2}{E_k^{(0)} - E_n^{(0)}}$.
+\end{minipage}\vfill
+
+\end{timu}

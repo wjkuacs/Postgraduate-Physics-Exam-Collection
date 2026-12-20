@@ -1,0 +1,166 @@
+% =====================================================================
+%  北京师范大学  2021 年  普通物理（普物综合 726）
+%  来源：原始截图/phys2021_p1.png -- phys2021_p4.png
+% =====================================================================
+\yearhead{2021}
+{\small\textbf{科目名称：}普物综合（代码：726）\quad
+\textbf{考试时间：}三小时\quad
+\textbf{满分：}150 分\quad
+\textbf{适用专业：}物理学院等相关专业\par
+\textbf{注意：}\textcircled{\scriptsize 1} 所有答案必须写在答题纸或答题卡上，写在本试题纸或草稿纸上均无效；\textcircled{\scriptsize 2} 本科目不允许使用计算器；\textcircled{\scriptsize 3} 本试题纸须随答题纸一起装入试题袋中交回！\par}
+\vspace{0.4ex}
+
+\begin{timu}[leftmargin=2.6em]
+
+% ==================== 第 一 题 ====================
+\item[\textbf{一、}] \begin{minipage}[t][0.40\textheight][t]{\linewidth}
+试证明动量守恒定律和动量定理在伽利略变换下的不变性。
+\end{minipage}\vfill
+
+% ==================== 第 二 题 ====================
+\item[\textbf{二、}] \begin{minipage}[t][0.40\textheight][t]{\linewidth}
+一质量为 $m$ 半径为 $r$ 的匀质实心小球，沿半径为 $R$ 的圆弧形轨道自静止无滑滚下，小球和轨道都在竖直面内。最初小球质心与圆弧中心同高度。试求：
+\begin{enumerate}
+  \item 小球运动到最低点时的速率；
+  \item 在这一点上小球作用于轨道上的正压力。
+\end{enumerate}
+\end{minipage}\vfill
+
+\newpage
+
+% ==================== 第 三 题 ====================
+\item[\textbf{三、}] \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+试将复摆的周期写成单摆的公式 $T=2\pi\sqrt{l_{\mathrm{eff}}/g}$，这里 $l_{\mathrm{eff}}$ 称为复摆的等值摆长。并求证：一个长杆的打击中心长度恰为复摆的等值摆长。
+\end{minipage}\vfill
+
+% ==================== 第 四 题 ====================
+\item[\textbf{四、}] \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+现有一个有心力场，已知距力心为 $r$ 处的排斥力表达式为 $f=k/r^2$（$k$ 为常量）。
+\begin{enumerate}
+  \item 求此力场的势能；
+  \item 一质量为 $m$ 的粒子以速度 $v_0$，瞄准距离为 $b$ 的远处入射。求它能达到的离力心最近的距离；
+  \item 粒子在此处的速度。
+\end{enumerate}
+\end{minipage}\vfill
+
+\newpage
+
+% ==================== 第 五 题 ====================
+\item[\textbf{五、}] \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+如图，某种刚性双原子分子组成的理想气体经过 $\mathrm{A}\to\mathrm{D}\to\mathrm{C}\to\mathrm{B}\to\mathrm{A}$ 过程，其中由两绝热、两等容过程构成，已知绝热压缩比 $\frac{v_2}{v_1}=k$，请推导循环效率 $\eta$。
+% 原图：原始截图/phys2021_p2.png
+\begin{figbox}[scale=0.95]
+  % 坐标轴
+  \draw[ax] (0,0) -- (3.8,0) node[lbl,below=1pt] {$V$};
+  \draw[ax] (0,0) -- (0,2.7) node[lbl,left=1pt] {$p$};
+  % 等容虚线
+  \draw[dashl] (0.75,0) node[lbl,below=1pt] {$V_1$} -- (0.75,2.2);
+  \draw[dashl] (2.85,0) node[lbl,below=1pt] {$V_2$} -- (2.85,0.95);
+  % 等容线 A->D 和 C->B
+  \draw[line width=0.8pt] (2.85,0.38) -- (2.85,0.95);
+  \draw[line width=0.8pt] (0.75,2.2) -- (0.75,1.45);
+  % 两条绝热线 D->C 和 B->A
+  \draw[line width=0.8pt] (2.85,0.95) .. controls (1.9,1.10) and (1.25,1.48) .. (0.75,2.2);
+  \draw[line width=0.8pt] (0.75,1.45) .. controls (1.25,0.85) and (1.9,0.52) .. (2.85,0.38);
+  % 箭头（A->D->C->B->A）
+  \draw[-{Stealth[length=4pt]},line width=0.8pt] (2.85,0.58) -- (2.85,0.74);
+  \draw[-{Stealth[length=4pt]},line width=0.8pt] (1.65,1.25) -- (1.45,1.38);
+  \draw[-{Stealth[length=4pt]},line width=0.8pt] (0.75,1.90) -- (0.75,1.74);
+  \draw[-{Stealth[length=4pt]},line width=0.8pt] (1.50,0.72) -- (1.70,0.61);
+  % 顶点标签与圆点
+  \foreach \pt/\name/\pos in {
+    (2.85,0.38)/A/right,
+    (2.85,0.95)/D/right,
+    (0.75,2.2)/C/left,
+    (0.75,1.45)/B/left}
+    {\fill \pt circle (1.5pt); \node[lbl,\pos=2pt] at \pt {$\name$};}
+\end{figbox}
+\end{minipage}\vfill
+
+% ==================== 第 六 题 ====================
+\item[\textbf{六、}] \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+高温物体热容为 $C_1$，初始的绝对温度为 $T_1$，低温物体热容为 $C_2$，初始的绝对温度为 $T_2$，两物体的热容都是常量。一个可逆卡诺热机在两物体之间工作，两物体和热机作为一个整体不与外界发生热量交换，热机反复工作直到两物体温度相等。请推导两物体最终的共同温度 $T$ 和热机在此可逆过程中输出功 $W$ 的表达式。
+\end{minipage}\vfill
+
+\newpage
+
+% ==================== 第 七 题 ====================
+\item[\textbf{七、}] \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+写出真空中的麦克斯韦方程组，并简要说明其与法拉第电磁感应定律和安培环路定律的关系。
+\end{minipage}\vfill
+
+% ==================== 第 八 题 ====================
+\item[\textbf{八、}] \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+边长为 $L$ 的正方形导线框的总阻值为 $R$，现以速度 $v$ 把它拉出如图所示的阴影区域。这片区域内存在指向纸外的匀强磁场，大小为 $B$。考虑正方形框左顶点距阴影区域边界为 $x$ 的时刻：
+\begin{enumerate}
+  \item 此时需施加多大的力才能保持方框以匀速 $v$ 运动，给出拉力 $F$ 的解析表达式；
+  \item 通过计算来证明从 $x=x_0$（假设 $x_0$ 小于 $L/\sqrt{2}$）到 $x=0$ 期间，拉力做功等于耗散在电阻上的能量。
+\end{enumerate}
+% 原图：原始截图/phys2021_p3.png
+\begin{figbox}[scale=0.95]
+  % 阴影磁场区域
+  \fill[pattern=north west lines,pattern color=black!45] (-1.6,-1.25) rectangle (0.35,1.25);
+  % 倾斜 45° 的正方形线框
+  \draw[line width=0.8pt] (-0.5,0) -- (0.7,1.2) -- (1.9,0) -- (0.7,-1.2) -- cycle;
+  % 距离 x 标注
+  \draw[dim] (-0.48,0) -- (0.35,0) node[midway,above=1pt,lbl] {$x$};
+  % 边长 L 标注
+  \node[lbl,right=1pt] at (1.52,0.52) {$L$};
+  % 速度箭头 v
+  \draw[->,line width=0.8pt] (1.3,0.92) -- (1.82,0.92);
+  \node[lbl,above=1pt] at (1.56,0.92) {$v$};
+\end{figbox}
+\end{minipage}\vfill
+
+\newpage
+
+% ==================== 第 九 题 ====================
+\item[\textbf{九、}] \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+利用安培环路定律求解下面的问题：
+\begin{enumerate}
+  \item 某半径为 $R$ 的实心圆柱体长度很长，携带有均匀分布的电荷，体电荷密度为 $\rho$，该圆柱体绕其轴以角速度 $\omega$ 转动。求其中轴线上任意一点的磁场；
+  \item 若所有的电荷都集中于圆柱体的表面，重新计算中轴线上任意一点的磁场。
+\end{enumerate}
+% 原图：原始截图/phys2021_p3.png
+\begin{figbox}[scale=0.95]
+  % 圆柱体侧面
+  \draw[line width=0.75pt] (-0.95,-1.05) -- (-0.95,1.05);
+  \draw[line width=0.75pt] (0.95,-1.05) -- (0.95,1.05);
+  % 顶面椭圆
+  \draw[line width=0.75pt] (0,1.05) ellipse (0.95 and 0.24);
+  % 底面椭圆（前半实线、后半虚线）
+  \draw[line width=0.75pt] (-0.95,-1.05) arc (180:360:0.95 and 0.24);
+  \draw[dashl,line width=0.65pt] (0.95,-1.05) arc (0:180:0.95 and 0.24);
+  % 中轴线（点划线）
+  \draw[dash pattern=on 4pt off 2pt on 1pt off 2pt,line width=0.65pt] (0,-1.45) -- (0,1.72);
+  % 半径箭头 R
+  \draw[->,line width=0.65pt] (0,1.05) -- (-0.95,1.05) node[lbl,left=2pt] {$R$};
+  % 角速度箭头 ω
+  \draw[->,line width=0.65pt] (-0.32,1.52) .. controls (-0.38,1.35) and (0.38,1.35) .. (0.32,1.52);
+  \node[lbl,right=2pt] at (0.34,1.55) {$\omega$};
+\end{figbox}
+\end{minipage}\vfill
+
+% ==================== 第 十 题 ====================
+\item[\textbf{十、}] \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+两带正电荷的点电荷 $Q$ 分别位于点 $(\pm L, 0)$，另外一个带正电 $q$，质量为 $m$ 的粒子开始时位于这两个点的中点处。现让它出现一个小小的偏移 $x$，$x$ 远小于 $L$。若限制该粒子在两电荷 $Q$ 的连线上运动，
+\begin{enumerate}
+  \item 证明它在振幅较小的的（原卷如此，多一「的」字）情况下的运动符合简谐振动，并计算振动的角频率。
+  \item 如图所示，无限大的导电平面上有一半球状的凸起，凸起半径为 $R$。有一电荷 $Q$ 位于凸起的顶端上方距离为 $R$ 处。找出能令电场垂直于半球表面和无限大平面的镜像电荷，并准确写出镜像电荷的位置和电量。
+\end{enumerate}
+% 原图：原始截图/phys2021_p4.png
+\begin{figbox}[scale=0.95]
+  % 无限大导电平面与半球状凸起
+  \draw[line width=0.8pt] (-2.0,0) -- (-0.85,0) arc (180:0:0.85) -- (2.0,0);
+  % 球心圆点与点电荷 Q
+  \fill (0,0) circle (1.5pt);
+  \fill (0,1.7) circle (1.5pt);
+  \node[lbl,left=2pt] at (0,1.7) {$Q$};
+  % 竖直虚线与两段 R 标注
+  \draw[dashl,line width=0.65pt] (0,0) -- (0,1.7);
+  \node[lbl,right=2pt] at (0,1.28) {$R$};
+  \node[lbl,right=2pt] at (0,0.42) {$R$};
+\end{figbox}
+\end{minipage}\vfill
+
+\end{timu}

@@ -1,0 +1,60 @@
+% =====================================================================
+%  北京师范大学 2005 年招收硕士研究生入学考试量子力学试题
+%  来源：原始截图/qz2005_p1.png
+% =====================================================================
+\yearhead{2005}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）一个电子被限制在一维谐振子势场中，活动范围 $\sqrt{\overline{(x-\bar{x})^2}} = 10^{-10}\,\mathrm{m}$。求激发电子到第一激发态所需的能量（用 $\mathrm{eV}$ 表示）（$\hbar = 7\times 10^{-22}\,\mathrm{MeV\cdot s}$，$m_e = 0.5\times \mathrm{MeV}/c^2$（注：原卷多印一个乘号 $\times$），$c = 3\times 10^8\,\mathrm{m/s}$）。
+
+提示：谐振子能量本征函数可以写成 $\psi_n,\ n=0,1,2,\cdots,\ \alpha = \sqrt{m_e\omega/\hbar}$
+\begin{align*}
+  x\psi_n &= \frac{1}{\alpha}\left[\sqrt{n/2}\,\psi_{n-1} + \sqrt{(n+1)/2}\,\psi_{n+1}\right] \\
+  x^2\psi_n &= \frac{1}{2\alpha^2}\left[\sqrt{n(n-1)}\,\psi_{n-2} + (2n+1)\psi_n + \sqrt{(n+1)(n+2)}\,\psi_{n+2}\right] \\
+  \frac{\dd}{\dd x}\psi_n &= \alpha\left[\sqrt{n/2}\,\psi_{n-1} - \sqrt{(n+1)/2}\,\psi_{n+1}\right] \\
+  \frac{\dd^2}{\dd x^2}\psi_n &= \frac{\alpha^2}{2}\left[\sqrt{n(n-1)}\,\psi_{n-2} - (2n+1)\psi_n + \sqrt{(n+1)(n+2)}\,\psi_{n+2}\right]
+\end{align*}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）一个电子被限制在二维各向同性谐振子势场中（特征频率为 $\omega$）。
+\begin{wen}
+\item 写出其哈密顿量，利用一维谐振子能级公式找到此电子的能级公式和简并度。
+\item 请推导电子的径向运动方程，并讨论其在 $\rho\to\infty$ 时的渐近解。
+\end{wen}
+提示：极坐标下 $\nabla^2 = \dfrac{\partial^2}{\partial\rho^2} + \dfrac{1}{\rho}\dfrac{\partial}{\partial\rho} + \dfrac{1}{\rho^2}\dfrac{\partial^2}{\partial\varphi^2}$
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）（注：原卷各小题标分合计 50 分，与大题标题不符）两个质量为 $\mu$ 的粒子，被禁闭在特征频率为 $\omega$ 的一维谐振子势场中，彼此无相互作用（此题中波函数无须写出具体形式）：
+\begin{wen}
+\item 如果两个粒子无自旋可分辨，写出系统的基态（两个都在自己的基态）和第一激发能级（一个在基态，另一个在第一激发态）的波函数和能量（注意兼并情形）。（10 分）
+\item 如果两个粒子是不可分辨的无自旋玻色子，写出系统的基态和第一激发态的能量和波函数。如果粒子间相互作用势为 $\lambda\delta(x_1 - x_2)$，计算基态能级到一级微扰项。（15 分）
+\item 如果两个粒子是不可分辨的自旋 $1/2$ 粒子，写出基态能级和波函数（考虑自旋）。如果粒子间相互作用能为：$-J\vec{s}_1\cdot\vec{s}_2$，计算基态能量。（15 分）
+\item 同 (3)，解除势阱，两个粒子一左一右飞出。有两个探测器分别（同时）测量它们的 $y$ 方向自旋角动量。请问测量结果为两电子自旋反向的几率是多少？（10 分）
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）中心力场中电子自旋与轨道角动量存在耦合能 $\xi(r)\vec{L}\cdot\vec{S}$，总角动量 $\vec{J} = \vec{L} + \vec{S}$。$\Phi_{ljm_j}$ 是 $\hat{J}^2, \hat{L}^2, \hat{S}^2, \hat{J}_z$ 的共同本征态。现有一电子处于 $3p_{1/2}$ 态，且 $m_j = 1/2$。
+\begin{wen}
+\item 在一级近似下，$\xi(r)$ 可用常数 $\bar{\xi}$ 代替，请问电子的能量与 $3p_{3/2}$ 态差多少？
+\item 请计算该电子产生的平均磁矩，并由此计算在 $z$ 方向均匀磁场 $B$ 中电子的能量改变多少？（注：磁矩 $\mu_z = -\dfrac{e}{2m_e c}(l_z + 2s_z)$）
+\begin{align*}
+  \Phi_{ljm_j} &= \frac{1}{\sqrt{2l+1}}\left[\sqrt{l+m+1}\,Y_{lm}\alpha + \sqrt{l-m}\,Y_{lm+1}\beta\right],\ \text{当 } j=l+1/2,\ m_j=m+1/2 \\
+  \Phi_{ljm_j} &= \frac{1}{\sqrt{2l+1}}\left[-\sqrt{l-m}\,Y_{lm}\alpha + \sqrt{l+m+1}\,Y_{lm+1}\beta\right],\ \text{当 } j=l-1/2,\ m_j=m+1/2
+\end{align*}
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）一个定域（空间位置不动）的电子（自旋 $1/2$）处于 $z$ 方向强磁场 $B_z$ 中。自旋朝下（$z$ 轴负方向）。此时加上一个 $y$ 方向交变弱磁场 $B_y\cos(\omega t)$。其频率 $\omega$ 可调。自旋朝上与朝下态的能量差可写成 $\hbar\omega_0$。在 $\omega_0 \approx \omega \gg 1$ 的条件下，用微扰方法求出很短时间 $\tau$ 后粒子自旋朝上的几率。
+\end{minipage}\vfill
+
+\end{timu}

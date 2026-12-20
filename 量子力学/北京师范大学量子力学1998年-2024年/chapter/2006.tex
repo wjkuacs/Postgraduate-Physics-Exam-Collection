@@ -1,0 +1,63 @@
+% =====================================================================
+%  北京师范大学 2006 年招收硕士研究生入学考试量子力学试题
+%  来源：原始截图/qz2006_p1.png
+% =====================================================================
+\yearhead{2006}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）考虑一个质量为 $m$ 的粒子处于一维简谐振子势中：$V(x) = \dfrac{1}{2}m\omega^2 x^2$。
+\begin{wen}
+\item 对基态 $\psi_0$，计算其坐标涨落和动量涨落。
+\item 如果振子受到微扰 $\lambda\delta(x)$，请计算基态能级到一级微扰。
+\item 如果该粒子带电且处于基态，受到光照而发生跃迁，请问可能跃迁到的能级有哪些？给出说明。
+\end{wen}
+提示：谐振子能量本征函数可以写成 $\psi_n,\ n=0,1,2,\cdots$：
+\begin{align*}
+  \psi_0 &= \left(\frac{m\omega}{\pi\hbar}\right)^{1/4} e^{-\frac{m\omega}{2\hbar}x^2}; \qquad \alpha = \sqrt{\frac{m\omega}{\hbar}} \\
+  x\psi_n &= \frac{1}{\alpha}\left[\sqrt{\frac{n}{2}}\,\psi_{n-1} + \sqrt{\frac{n+1}{2}}\,\psi_{n+1}\right] \\
+  x^2\psi_n &= \frac{1}{2\alpha^2}\left[\sqrt{n(n-1)}\,\psi_{n-2} + (2n+1)\psi_n + \sqrt{(n+1)(n+2)}\,\psi_{n+2}\right] \\
+  \frac{\dd}{\dd x}\psi_n &= \alpha\left[\sqrt{\frac{n}{2}}\,\psi_{n-1} - \sqrt{\frac{n+1}{2}}\,\psi_{n+1}\right] \\
+  \frac{\dd^2}{\dd x^2}\psi_n &= \frac{\alpha^2}{2}\left[\sqrt{n(n-1)}\,\psi_{n-2} - (2n+1)\psi_n + \sqrt{(n+1)(n+2)}\,\psi_{n+2}\right]
+\end{align*}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）$t=0$ 时氢原子的波函数为 $\psi(r,0) = \dfrac{1}{\sqrt{10}}\bigl(2\psi_{100} + \psi_{210} + \sqrt{2}\psi_{211} + \sqrt{3}\psi_{21-1}\bigr)$。忽略自旋和跃迁。
+\begin{wen}
+\item 写出系统能量、角动量平方 $l^2$ 及角动量 $z$ 分量 $l_z$ 的可能测值（表示成基本物理量的函数即可）。
+\item 上述物理量的可能测值出现的几率和期望值（或称统计平均值）。
+\item 写出 $t$ 时刻的波函数。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）设晶体中存在空穴，每个空穴束缚一个电子。可将电子看成被束缚在二维正方盒子（无法穿透）中，盒子边长约为 $1\,\text{\AA}$。晶体处在室温。这些空穴中的电子会强烈吸收某些波长的电磁波。请粗略计算这些电磁波的最长波长（要求数值结果）。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）一个质量为 $m$ 的无自旋粒子被限制在半径为 $R_1$ 和 $R_2$ 的两个不可穿透的同心球面之间运动，不存在其它势。求粒子的基态能量和归一化波函数。提示：
+\[
+  -\hbar^2\nabla^2 = -\frac{\hbar^2}{r}\frac{\partial^2}{\partial r^2}r + \frac{\mathbf{l}^2}{r^2}
+\]
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）两个电子被紧紧地束缚在晶体的相邻位置上，可分辨，也不考虑它们的空间运动。它们的自旋分别为 $s_1$ 和 $s_2$。两个电子之间的相互作用可以用如下的哈密顿量表示：$H = -J\bigl[s_{1x}s_{2x} - s_{1y}s_{2y}\bigr]$，其中 $J$ 是一个常数。
+\begin{wen}
+\item 求出这个系统的能级和属于各个能级的本征态（自旋部分）。
+\item 现在在 $z$ 方向加上一个匀强磁场 $B$，求出系统的能级。
+\item 接上问，请画出能级随 $B$ 变化的示意图。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）碱金属原子是电中性的，它的磁矩等于最外层电子（$s$ 态）的自旋磁矩。一束碱金属原子通过一个 Stern-Gerlach 装置后会根据其外层电子的磁矩分成两束。上面的一束的最外层电子自旋朝上（定为 $z$ 方向）。这束原子花费时间 $\tau$ 穿过一个匀强磁场（$x$ 方向），到达另一个同样设置的 Stern-Gerlach 装置。问两个探测器测到的原子数目之比。提示：电子自旋角动量与磁矩的关系 $\mu = -\dfrac{e}{m_e c}\mathbf{s}$
+\end{minipage}\vfill
+
+\end{timu}

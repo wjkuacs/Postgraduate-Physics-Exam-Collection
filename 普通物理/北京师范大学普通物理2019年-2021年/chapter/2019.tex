@@ -1,0 +1,188 @@
+% =====================================================================
+%  北京师范大学  2019 年  普通物理（普物综合 813）
+%  来源：原始截图/phys2019_p1.png -- phys2019_p4.png
+% =====================================================================
+\yearhead{2019}
+{\small\textbf{科目名称：}普物综合（代码：813）\quad
+\textbf{考试时间：}三小时\quad
+\textbf{满分：}150 分\quad
+\textbf{适用专业：}物理学院等相关专业\par
+\textbf{注意：}\textcircled{\scriptsize 1} 所有答案必须写在答题纸或答题卡上，写在本试题纸或草稿纸上均无效；\textcircled{\scriptsize 2} 本科目不允许使用计算器；\textcircled{\scriptsize 3} 本试题纸须随答题纸一起装入试题袋中交回！\par}
+\vspace{0.6ex}
+{\bfseries 一、计算题（每题 15 分）}
+
+\begin{timu}
+
+% ==================== 第 1 题 ====================
+\item \begin{minipage}[t][0.39\textheight][t]{\linewidth}
+一个质量为 $m$ 的小球在玻璃管内无摩擦与弹性系数为 $k$ 的弹簧相连，玻璃管水平放在桌面上，弹簧穿过桌面上的小孔，另一端与地面相连．弹簧原长为地面到小孔的距离，用外力维持玻璃管在水平面上以恒定角速度 $\omega$ 转动．$t=0$ 时 $\theta=0$，$r=r_0$，小球径向速度为 $v_r$．小球的运动轨迹为 $r=r_0 \mathrm{e}^{\frac{\theta}{2}}$．求 $\omega$ 和 $v_r$．
+% 原图：原始截图/phys2019_p1.png
+\begin{figbox}[scale=0.95]
+  % 桌面（倾斜平行四边形）
+  \draw[line width=0.8pt] (-1.8,-0.5) -- (1.0,-0.5) -- (2.8,1.0) -- (0.0,1.0) -- cycle;
+  % 小孔 O
+  \fill (0.0,0.0) circle (1.6pt);
+  \node[lbl,left=3pt] at (-0.05,-0.02) {$O$};
+  % 水平参考箭头 r
+  \draw[->,line width=0.6pt] (0.0,0.0) -- (1.3,0.0) node[lbl,above=1pt] {$r$};
+  % 玻璃管（倾斜双线）
+  \begin{scope}[rotate=36]
+    \draw[line width=0.65pt] (0.0,0.12) -- (1.65,0.12);
+    \draw[line width=0.65pt] (0.0,-0.12) -- (1.65,-0.12);
+    \draw[line width=0.65pt] (1.65,-0.12) arc (-90:90:0.12);
+    % 管内弹簧
+    \draw[decorate,decoration={zigzag,amplitude=2pt,segment length=4.5pt},thinl] (0.0,0.0) -- (1.15,0.0);
+    % 小球
+    \fill (1.22,0.0) circle (3.2pt);
+  \end{scope}
+  % 夹角 θ
+  \draw[thinl] (0.58,0.0) arc (0:36:0.58);
+  \node[smlbl] at (0.68,0.22) {$\theta$};
+  % 桌面下方弹簧与地面
+  \draw[decorate,decoration={zigzag,amplitude=2.6pt,segment length=5.5pt},thinl] (0.0,-0.5) -- (0.0,-1.3);
+  \draw[ground] (-0.65,-1.3) -- (0.65,-1.3);
+  \foreach \x in {-0.55,-0.33,-0.11,0.11,0.33,0.55}
+    \draw[thinl] (\x,-1.3) -- (\x+0.12,-1.44);
+\end{figbox}
+\end{minipage}\vfill
+
+% ==================== 第 2 题 ====================
+\item \begin{minipage}[t][0.39\textheight][t]{\linewidth}
+地球质量为 $m_e$，半径为 $r_e$，太阳质量为 $m_s$，日地距离为 $r_s$．要使飞行器摆脱地球引力，继而摆脱太阳引力，最小发射速度是多少？
+\end{minipage}\vfill
+
+\newpage
+
+% ==================== 第 3 题 ====================
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+长度为 $l$ 质量为 $m$ 的杆可绕上端固定点自由旋转，质量为 $m_0$ 速度为 $v$ 子弹射入木杆，求最大旋转角度．
+% 原图：原始截图/phys2019_p2.png
+\begin{figbox}[scale=0.95]
+  % 竖直杆与上端转轴
+  \fill (1.6,1.3) circle (2.2pt);
+  \draw[line width=1.1pt] (1.6,1.3) -- (1.6,-1.1);
+  % 子弹
+  \draw[line width=0.65pt] (-0.6,-0.75) -- (-0.1,-0.75)
+    .. controls (0.12,-0.75) and (0.28,-0.80) .. (0.36,-0.85)
+    .. controls (0.28,-0.90) and (0.12,-0.95) .. (-0.1,-0.95)
+    -- (-0.6,-0.95) -- cycle;
+  % 速度箭头
+  \draw[->,line width=0.6pt] (-0.55,-1.12) -- (0.32,-1.12) node[lbl,right=2pt] {$v$};
+\end{figbox}
+\end{minipage}\vfill
+
+% ==================== 第 4 题 ====================
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+求刚体的转动惯量：
+\begin{enumerate}
+  \item 空心球；
+  \item 绕端点转动的硬棒．
+\end{enumerate}
+\end{minipage}\vfill
+
+\newpage
+
+% ==================== 第 5 题 ====================
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+$1$ 摩尔刚性双原子分子理想气体做两个等温过程，两个等容过程构成的循环，求热机的效率 $\eta$．
+% 原图：原始截图/phys2019_p2.png
+\begin{figbox}[scale=0.95]
+  % 坐标轴
+  \draw[ax] (0,0) -- (3.8,0) node[lbl,above=1pt] {$V$};
+  \draw[ax] (0,0) -- (0,2.8) node[lbl,right=2pt] {$P$};
+  % 等容线 V1, V2
+  \draw[dash pattern=on 4pt off 2pt on 1pt off 2pt,thinl] (1.2,0) node[lbl,below=1pt] {$V_1$} -- (1.2,1.25);
+  \draw[dash pattern=on 4pt off 2pt on 1pt off 2pt,thinl] (2.4,0) node[lbl,below=1pt] {$V_2$} -- (2.4,0.55);
+  % 循环曲线（T1 上等温线、T2 下等温线、两等容线）
+  \draw[line width=0.7pt] (1.2,2.2) .. controls (1.55,1.82) and (1.95,1.58) .. (2.4,1.38);
+  \draw[line width=0.7pt] (1.2,1.25) .. controls (1.55,0.92) and (1.95,0.72) .. (2.4,0.55);
+  \draw[line width=0.7pt] (1.2,1.25) -- (1.2,2.2);
+  \draw[line width=0.7pt] (2.4,1.38) -- (2.4,0.55);
+  % 箭头（顺时针）
+  \draw[-{Stealth[length=4pt]},line width=0.7pt] (1.2,1.65) -- (1.2,1.80);
+  \draw[-{Stealth[length=4pt]},line width=0.7pt] (2.4,1.02) -- (2.4,0.88);
+  % 标签 T1, T2
+  \node[lbl] at (1.88,1.86) {$T_1$};
+  \node[lbl] at (1.85,1.00) {$T_2$};
+\end{figbox}
+\end{minipage}\vfill
+
+% ==================== 第 6 题 ====================
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+绝热容器被绝热板分割成两个部分，一部分刚性双原子分子气体，初态 $V_1$、$T_1$；另一部分为单原子分子气体，初态为 $V_2$、$T_2$；将绝热板换成可自由移动的导热板，求平衡时的 $T$ 和 $\Delta S$．
+\end{minipage}\vfill
+
+\newpage
+
+% ==================== 第 7 题 ====================
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+带电量为 $Q$ 的导体球，从赤道将其分成两个完全相同的半球，求他们之间的斥力．
+\end{minipage}\vfill
+
+% ==================== 第 8 题 ====================
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+如图所示，半径为 $R_1$ 的导体球带电量是 $q$，在它外面有一个同心的金属球壳，其内外壁的半径分别为 $R_2=2R_1$ 和 $R_3=3R_1$，在距离 $d=4R_1$ 处放置一个电量为 $Q$ 的点电荷，将球壳接地，问：
+\begin{enumerate}
+  \item 球壳带电量是多大？
+  \item 如果将导线将壳内导体球与球壳相连，球壳带电量是多少
+\end{enumerate}
+% 原图：原始截图/phys2019_p3.png
+\begin{figbox}[scale=0.95]
+  % 外球壳阴影环（R2 到 R3）
+  \fill[black!28,even odd rule] (0,0) circle (1.35) (0,0) circle (0.90);
+  \draw[line width=0.65pt] (0,0) circle (1.35);
+  \draw[line width=0.65pt] (0,0) circle (0.90);
+  % 内导体球（R1）
+  \draw[line width=0.65pt] (0,0) circle (0.45);
+  % 球心电荷 q
+  \fill (0,0) circle (1.3pt);
+  \node[lbl,left=2pt] at (-0.02,0.0) {$q$};
+  % 点电荷 Q 及距离 d
+  \fill (2.35,0) circle (1.8pt);
+  \node[lbl,above right=1pt] at (2.35,0) {$Q$};
+  \draw[->,thinl] (2.35,0) -- (0.04,0);
+  \node[lbl,above=2pt] at (1.72,0) {$d$};
+\end{figbox}
+\end{minipage}\vfill
+
+\newpage
+
+% ==================== 第 9 题 ====================
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+如图所示，一个厚度为 $d$，在 $y$、$z$ 方向无限大的导体板载有沿 $y$ 轴正方向流动的体电流．电流密度为 $\vec{j}=kx\hat{e}_y$（$k$ 为常数）．设导体板相对磁导率为 $\mu=1$，在导体板两侧充满均匀介质，相对磁导率分别为 $\mu_1$ 和 $\mu_2$．求：空间各点的磁场强度．
+% 原图：原始截图/phys2019_p3.png
+\begin{figbox}[scale=0.95]
+  % 导体板两界面
+  \draw[line width=0.65pt] (-0.9,-1.35) -- (-0.9,1.35);
+  \draw[line width=0.65pt] (0.9,-1.35) -- (0.9,1.35);
+  % 电流方向箭头 j
+  \draw[->,line width=0.65pt] (0.0,-0.85) -- (0.0,0.85);
+  \node[lbl,left=2pt] at (-0.15,0.60) {$j$};
+  % 介质标签
+  \node[lbl,left=2pt] at (-0.9,-0.25) {$\mu_1$};
+  \node[lbl] at (0.32,-0.75) {$\mu$};
+  \node[lbl,right=2pt] at (0.9,-0.25) {$\mu_2$};
+\end{figbox}
+\end{minipage}\vfill
+
+% ==================== 第 10 题 ====================
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一带点（原卷如此，应为「带电」）半圆环，绕 $O$，$O'$ 轴以 $\omega$ 角速度转动，电荷线密度为 $\lambda$，半径为 $a$，求 $O$ 点磁场 $\bm{B}$，磁矩 $\bm{P}_m$．
+% 原图：原始截图/phys2019_p4.png
+\begin{figbox}[scale=0.95]
+  % 转轴
+  \draw[line width=0.6pt] (0,-1.55) -- (0,1.75);
+  % 半圆环
+  \draw[line width=0.7pt] (0,-1.15) arc (-90:90:1.15);
+  % 圆心 O
+  \fill (0,0) circle (1.5pt);
+  % 半径标注 a
+  \draw[dim] (-0.25,0) -- (-0.25,1.15) node[midway,left=2pt,lbl] {$a$};
+  % 转动箭头 ω
+  \draw[->,line width=0.65pt] (-0.16,1.52) .. controls (-0.22,1.38) and (0.22,1.38) .. (0.16,1.52);
+  \draw[line width=0.65pt] (0.16,1.52) .. controls (0.10,1.58) and (-0.10,1.58) .. (-0.16,1.52);
+  \node[lbl,right=2pt] at (0.22,1.48) {$\omega$};
+\end{figbox}
+\end{minipage}\vfill
+
+\end{timu}

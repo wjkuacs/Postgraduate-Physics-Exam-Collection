@@ -1,0 +1,127 @@
+% 来源：分类后原件/北京师范大学/量子力学/北京师范大学量子力学历年真题汇编.pdf（原页 14--15）
+% 原始截图：原始截图/qz2010_p1.png, 原始截图/qz2010_p2.png
+
+\yearhead{2010}
+
+\textbf{参考公式：}
+\begin{enumerate}[label=\arabic*.,leftmargin=2.0em,itemsep=0.3ex,topsep=0.2ex,parsep=0pt]
+  \item 微扰论能量二级修正公式：$E_k^{(2)} = \sum_n \dfrac{|H'_{nk}|^2}{E_k^{(0)} - E_n^{(0)}}$
+  \item 泡利矩阵：$\sigma_x = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$，$\sigma_y = \begin{pmatrix} 0 & -\ii \\ \ii & 0 \end{pmatrix}$，$\sigma_z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$
+  \item 一维谐振子波函数的递推公式：$x\psi_n(x) = \dfrac{1}{\alpha\sqrt{2}}\left[\sqrt{n}\,\psi_{n-1} + \sqrt{n+1}\,\psi_{n+1}\right]$，其中 $\alpha = \sqrt{\dfrac{m\omega}{\hbar}}$．
+\end{enumerate}
+
+\begin{timu}
+\item \textbf{单选或多重选择题（共 55 分）多选、少选、选错均不得分。}
+\begin{wen}[label=\arabic*.]
+  \item 若 $A\,B$ 为厄米算符（注：原卷如此，意指 $A,B$ 均为厄米算符），则以下算符中的厄米算符有
+
+  (A) $AB + BA$ \qquad (B) $[A,B]$ \qquad (C) $\ii[A,B]$ \qquad (D) 以上都不是
+
+  \item $A$ 为一线性算符，$A^+$ 为其厄米共轭算符．下列哪些算符的平均值必为非负实数？
+
+  (A) $A^2$ \qquad (B) $(A^+)^2$ \qquad (C) $AA^+$ \qquad (D) 以上都不是
+
+  \item 一经典粒子从 $x = 0$ 由静止向右做匀加速运动，下面哪副图（注：原卷作“副”）描述其经典概率分布？
+
+  % 原图：原始截图/qz2010_p1.png
+  \begin{figbox}[x=0.85cm,y=0.85cm]
+    % (A)
+    \begin{scope}[shift={(0,0)}]
+      \draw[ax] (0,0) -- (2.3,0) node[below,smlbl] {$x$};
+      \draw[ax] (0,0) -- (0,2.1) node[left,smlbl] {$\rho$};
+      \draw[line width=0.65pt] (0,0) -- (1.85,1.85);
+      \node[below,smlbl] at (1.1,-0.25) {(A)};
+    \end{scope}
+    % (B)
+    \begin{scope}[shift={(3.1,0)}]
+      \draw[ax] (0,0) -- (2.3,0) node[below,smlbl] {$x$};
+      \draw[ax] (0,0) -- (0,2.1) node[left,smlbl] {$\rho$};
+      \draw[line width=0.65pt,domain=0:1.85,samples=60] plot (\x,{0.55*\x*\x});
+      \node[below,smlbl] at (1.1,-0.25) {(B)};
+    \end{scope}
+    % (C)
+    \begin{scope}[shift={(6.2,0)}]
+      \draw[ax] (0,0) -- (2.3,0) node[below,smlbl] {$x$};
+      \draw[ax] (0,0) -- (0,2.1) node[left,smlbl] {$\rho$};
+      \draw[line width=0.65pt] (0.28,0) .. controls (0.65,1.65) and (1.15,1.6) .. (1.88,0);
+      \node[below,smlbl] at (1.1,-0.25) {(C)};
+    \end{scope}
+    % (D)
+    \begin{scope}[shift={(9.3,0)}]
+      \draw[ax] (0,0) -- (2.3,0) node[below,smlbl] {$x$};
+      \draw[ax] (0,0) -- (0,2.1) node[left,smlbl] {$\rho$};
+      \draw[line width=0.65pt,domain=0.055:1.95,samples=80] plot (\x,{0.45/sqrt(\x)});
+      \node[below,smlbl] at (1.1,-0.25) {(D)};
+    \end{scope}
+  \end{figbox}
+
+  \item 以下叙述正确的是
+  \begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.15ex,topsep=0.15ex,parsep=0pt]
+    \item 两个定态的叠加是定态
+    \item 若两算符存在共同本征态，则两算符必对易
+    \item 在定态下，几率流密度 $\vec{J}$ 满足 $\nabla\cdot\vec{J} = 0$
+    \item 定态必定是能量本征态
+  \end{enumerate}
+
+  \item 一维无限深方势阱（$0 \le x \le a$）中的粒子，处于能量为 $2.0\,\mathrm{eV}$ 的某个本征态，该态对应的概率密度分布如图所示，则基态能量是
+
+  % 原图：原始截图/qz2010_p1.png
+  \begin{figbox}[x=1.0cm,y=0.95cm]
+    \draw[ax] (0,0) -- (4.2,0) node[below,smlbl] {$x$};
+    \draw[ax] (0,0) -- (0,2.5) node[left,smlbl] {$\rho$};
+    \draw[line width=0.65pt,domain=0:3.2,samples=120] plot (\x,{1.9*(sin(deg(3.1415926*\x/1.6)))^2});
+    \node[below,smlbl] at (0,-0.02) {$0$};
+    \node[below,smlbl] at (1.6,-0.02) {$a/2$};
+    \node[below,smlbl] at (3.2,-0.02) {$a$};
+  \end{figbox}
+
+  (A) $0\,\mathrm{eV}$ \qquad (B) $0.5\,\mathrm{eV}$ \qquad (C) $1.0\,\mathrm{eV}$ \qquad (D) $1.5\,\mathrm{eV}$
+
+  \newpage
+
+  \item[(1)] \hspace{-1.6em}6(1). 测量一个自由电子的自旋角动量的 $x$ 分量，发现是 $\hbar/2$．接着测其自旋的 $y$ 分量，可能得到的结果（概率不为零）
+
+  (A) $\hbar/2$ \qquad (B) $-\hbar/2$ \qquad (C) $0$ \qquad (D) $\hbar$
+
+  \item[(2)] \hspace{-1.6em}6(2). 期望值（平均值）是
+
+  (A) $\hbar/2$ \qquad (B) $-\hbar/2$ \qquad (C) $0$ \qquad (D) $\hbar$
+
+  \item[(3)] \hspace{-1.6em}7(1). 两个自旋为 $1/2$ 且无相互作用粒子处于自旋单态．一向左（粒子 1）一向右（粒子 2）飞离容器．测量粒子 1 的 $z$ 方向自旋分量的期望值是
+
+  (A) $\hbar/2$ \qquad (B) $-\hbar/2$ \qquad (C) $0$ \qquad (D) $\hbar$
+
+  \item[(4)] \hspace{-1.6em}7(2). 测量粒子 1 的 $x$ 方向自旋分量的期望值是
+
+  (A) $\hbar/2$ \qquad (B) $-\hbar/2$ \qquad (C) $0$ \qquad (D) $\hbar$
+
+  \item[(5)] \hspace{-1.6em}7(3). 如果测量粒子 1 的 $z$ 方向自旋分量得 $\hbar/2$，那么可以断定粒子 2 的 $z$ 方向自旋分量为 $-\hbar/2$ 几率为
+
+  (A) $1/2$ \qquad (B) $1/4$ \qquad (C) $1$ \qquad (D) $0$
+
+  \item[(6)] \hspace{-1.6em}7(4). 测量粒子 1 的 $x$ 方向自旋分量得 $\hbar/2$，那么可以断定粒子 2 的 $z$ 方向自旋分量为 $\hbar/2$ 几率为
+
+  (A) $1/2$ \qquad (B) $1/4$ \qquad (C) $1$ \qquad (D) $0$
+\end{wen}
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（30 分）}设 $\vec{n} = (\sin\theta\cos\varphi, \sin\theta\sin\varphi, \cos\theta)$ 是 $(\theta,\varphi)$ 方向的单位矢量，$\sigma_n = \vec{\sigma}\cdot\vec{n}$ 为该方向的泡利算符．
+\begin{wen}
+  \item 求 $\sigma_n$ 的本征态 $\ket{+}_n, \ket{-}_n$；
+  \item 证明 $\ket{+}_n\bra{+} = (1 + \vec{n}\cdot\vec{\sigma})/2$（注：原卷右括号 $\bra{+}$ 漏印下标 $n$，即 $\ket{+}_n{}_n\bra{+}$）．
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（30 分）}考虑竖直放置的谐振子势（固有频率 $\omega$）内有一个质量为 $m$ 的粒子．请利用微扰方法求引力对基态的影响（到二级微扰）．
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（35 分）}一个电子被束缚在半径为 $R$ 的球形盒子中（不可穿透）．求电子处于基态时对盒壁的压力．
+\end{minipage}\vfill
+
+\end{timu}

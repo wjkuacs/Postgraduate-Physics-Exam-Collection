@@ -1,0 +1,95 @@
+% 来源：分类后原件/北京师范大学/量子力学/北京师范大学量子力学历年真题汇编.pdf（原页 19--20）
+% 原始截图：原始截图/qz2013_p1.png, 原始截图/qz2013_p2.png
+
+\yearhead{2013}
+
+\textbf{参考公式：}
+\begin{enumerate}[label=\arabic*.,leftmargin=2.0em,itemsep=0.3ex,topsep=0.2ex,parsep=0pt]
+  \item 概率流密度：$\vec{j} = \dfrac{\hbar}{2m\ii}\left[\Psi^*\nabla\Psi - \Psi\nabla\Psi^*\right]$
+  \item 泡利矩阵：$\sigma_x = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$，$\sigma_y = \begin{pmatrix} 0 & -\ii \\ \ii & 0 \end{pmatrix}$，$\sigma_z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$
+  \item 谐振子波函数的递推公式：
+  \[x\psi_n(x) = \frac{1}{\alpha\sqrt{2}}\left[\sqrt{n}\,\psi_{n-1} + \sqrt{n+1}\,\psi_{n+1}\right],\quad\text{其中 }\alpha = \sqrt{\frac{m\omega}{\hbar}}\]
+\end{enumerate}
+
+\begin{timu}
+\item \textbf{单选或多重选择题（共 25 分）多选、少选、选错均不得分。}
+\begin{wen}[label=\arabic*.]
+  \item 在球坐标系下，波函数 $\Psi(r)$ 取如下形式．其中可归一化的有
+
+  (A) $r^{-1}e^{-r}$ \qquad (B) $r^{-3/2}e^{-r}$ \qquad (C) $r^{-1}$ \qquad (D) $r^{-2}$
+
+  \item 若 $\hat{A}, \hat{B}$ 为厄米算符，则下列表达式正确的是
+  \begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.1ex,topsep=0.1ex,parsep=0pt]
+    \item $\bra{\varphi}\hat{A}\ket{\psi} = \bra{\psi}\hat{A}\ket{\varphi}$
+    \item $\bra{\psi}\hat{A}\hat{B}\ket{\psi} = \bra{\psi}\hat{B}\hat{A}\ket{\psi}$
+    \item $\ii[\hat{A}\hat{B}]$ 的平均值必为实数（注：原卷漏印逗号，即 $[\hat{A},\hat{B}]$）
+    \item $\hat{A}^2$ 的平均值只可能是零或正实数
+  \end{enumerate}
+
+  \item 厄米算符 $\hat{A}$ 在某表象下的表示矩阵记作 $A$，则在表象变换下不变的量有
+
+  (A) $A$ 的行列式 \qquad (B) $A$ 的迹 \qquad (C) $A$ 的对角元都是实数 \qquad (D) $A$ 总是对称的
+
+  \item 三维各向同性谐振子（不考虑自旋）可能的简并度有
+
+  (A) $2$ \qquad (B) $3$ \qquad (C) $4$ \qquad (D) $5$
+
+  \item 粒子在定态下，
+  \begin{enumerate}[label=(\Alph*),leftmargin=2.2em,itemsep=0.1ex,topsep=0.1ex,parsep=0pt]
+    \item 波函数不随时间变化
+    \item 粒子的几率分布不随时间变化
+    \item 粒子能量的平均值不随时间变化
+    \item 粒子动量的平均值不随时间变化
+  \end{enumerate}
+\end{wen}
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}如图，一维势函数仅在有限区域内非零，在势函数为零区域的定态薛定谔方程的解在图中已给出．找出常数 $A,B,C,D$ 所满足的普遍关系式（不依赖于势函数的具体形式）．\textsf{【不清】}（注：原卷截图 \texttt{qz2013\_p1.png} 与 \texttt{qz2013\_p2.png} 均缺失该题所指示意图）
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}两无相互作用的一维非全同谐振子的哈密顿量为：
+\[H_0 = -\frac{\hbar}{2m}\left(\frac{\partial^2}{\partial x_1^2} + \frac{\partial^2}{\partial x_2^2}\right) + \frac{1}{2}m\omega^2(x_1^2 + x_2^2)\]
+（注：原卷动能项分子印作 $\hbar$，疑为 $\hbar^2$ 之误．）
+
+若加入微扰 $H' = 2\lambda x_1 x_2$，求：
+\begin{wen}
+  \item 基态能量的一级修正；
+  \item 用简并态微扰法求第一激发态的能量修正及对应的波函数（一维谐振子的波函数可用 $\varphi_n(x_1), \varphi_n(x_2)$ 表示）
+  \item 严格求解 $H = H_0 + H'$ 的能级，与 (2) 的结果比较．
+\end{wen}
+（提示：通过坐标变换将 $H$ 表示为两个一维谐振子相加的形式）
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}考虑一个约束在半径为 $R$ 高为 $D$ 的圆柱的环形外表面上的电子（$D \ll 2\pi R$），取轴向为 $z$ 方向．求：
+\begin{wen}
+  \item 忽略电子自旋，计算电子的能级和能量本征函数；
+  \item 写出基态及第一激发态的波函数并说明其简并度；
+  \item 考虑电子自旋与角动量的耦合能 $\xi l_z s_z$，其中 $\xi$ 为常数，$l_z, s_z$ 为轨道与自旋角动量的 $z$ 分量，计算第一激发态的分裂情况，写出对应的波函数．
+\end{wen}
+（提示：柱坐标下 $\nabla^2 = \frac{\partial^2}{\partial\rho^2} + \frac{1}{\rho}\frac{\partial}{\partial\rho} + \frac{1}{\rho^2}\frac{\partial^2}{\partial\varphi^2} + \frac{\partial^2}{\partial z^2}$）
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}同上题，仍考虑约束在半径为 $R$ 高为 $D$ 的圆柱的环形外表面上的电子（$D \ll 2\pi R$）．将圆柱面放入 $z$ 方向的匀强磁场 $B$ 中，计算电子第一激发态精细结构在磁场中的塞曼分裂．
+
+（提示：塞曼能可以写成 $\frac{eB(l_z + 2s_z)}{2m_e c}$）
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\textbf{（25 分）}两个电子的自旋分别为 $\vec{s}_1$ 和 $\vec{s}_2$，它们之间的相互作用可以用如下的哈密顿量表示：$H = J\vec{s}_1\cdot\vec{s}_2$，其中 $J$ 是常数．求：
+\begin{wen}
+  \item 在非耦合表象下写出 $H$ 的矩阵；
+  \item 在耦合表象下写出 $H$ 的矩阵；
+  \item 写出从非耦合表象到耦合表象的变换矩阵．
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}
