@@ -1,0 +1,106 @@
+% =====================================================================
+%  2016 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2016_p1.png, 原始截图/phys2016_p2.png
+% =====================================================================
+\yearhead{2016}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+身高相同的 A、B 两人，肩膀上分别扛着长为 $l$、质量为 $m$ 的均质圆木的两端，
+  开始时 A、B 和圆木处于静止，现在 A 突然撤下圆木，试求：A 撤去圆木的瞬间，
+  B 肩膀所受圆木的压力。
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一摩托车以速率 $v$ 在地面行驶，轮胎与地面摩擦因数为 $\mu$。试求：
+  \begin{enumerate}
+    \item 转弯时轨道最小曲率半径的表达式；
+    \item 摩托车与竖直线之间最大倾角的表达式。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+在光滑水平面，两个质量为 $m_1$ 和 $m_2$ 的小球（质点），用长为 $l$ 不可伸长的
+  轻线连接。开始时线正好拉直，$m_1$ 和 $m_2$ 与轻线构成的系统静止，现有一质量为
+  $m_0$ 的小球以速度 $v_0$ 沿着与轻线垂直的方向与 $m_2$ 发生完全弹性碰撞，碰后，
+  轻线始终拉直，针对 $m_1$ 和 $m_2$ 与轻线构成的系统，试求：
+  \begin{enumerate}
+    \item 系统相对质心的角动量多大？
+    \item 线中的张力多大？
+  \end{enumerate}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+在如图所示理想气体的可逆循环中，$T_1=300\,\mathrm{K}$，$T_2=400\,\mathrm{K}$，试求：
+  \begin{enumerate}
+    \item 该循环效率；
+    \item 若一个循环过程吸收热量 $Q_1=234\times10^{7}\,\mathrm{J}$，可对外输出多少有用功？
+  \end{enumerate}
+  \par\smallskip
+  % 原图：原始截图/phys2016_p2.png
+  \begin{figbox}
+    % 坐标轴
+    \draw[ax] (0,0) -- (4.15,0) node[right,smlbl] {$V$};
+    \draw[ax] (0,0) -- (0,2.85) node[above,smlbl] {$p$};
+    \node[smlbl,below left] at (0,0) {$O$};
+    % 布雷顿循环（gamma=1.4）：T2(1.00,2.20), T3(1.85,2.20), T4(3.50,0.90), T1(1.892,0.90)
+    \coordinate (P1) at (1.892,0.90);
+    \coordinate (P2) at (1.00,2.20);
+    \coordinate (P3) at (1.85,2.20);
+    \coordinate (P4) at (3.50,0.90);
+    % 2->3 等压吸热
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.52 with {\arrow{Stealth}}}]
+      (P2) -- (P3);
+    % 3->4 绝热膨胀
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.50 with {\arrow{Stealth}}}]
+      plot[domain=1.85:3.50,samples=40] (\x,{2.20*pow(1.85/\x,1.4)});
+    % 4->1 等压放热
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.52 with {\arrow{Stealth}}}]
+      (P4) -- (P1);
+    % 1->2 绝热压缩
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.50 with {\arrow{Stealth}}}]
+      plot[domain=1.892:1.00,samples=40] (\x,{2.20*pow(1.00/\x,1.4)});
+    % 压强投影虚线
+    \draw[dashl] (0,2.20) -- (P2);
+    \draw[dashl] (0,0.90) -- (P1);
+    \node[smlbl,left] at (-0.06,2.20) {$p_2$};
+    \node[smlbl,left] at (-0.06,0.90) {$p_1$};
+    % 状态点与温度
+    \foreach \pt in {P1,P2,P3,P4} \fill (\pt) circle (0.04);
+    \node[smlbl,below left] at (P1) {$T_1$};
+    \node[smlbl,above left] at (P2) {$T_2$};
+    \node[smlbl,above right] at (P3) {$T_3$};
+    \node[smlbl,below right] at (P4) {$T_4$};
+    % 吸热 Q1 / 放热 Q2
+    \draw[ax] (1.42,2.68) -- (1.42,2.24);
+    \node[smlbl,above] at (1.42,2.68) {$Q_1$};
+    \draw[ax] (2.70,0.86) -- (2.70,0.42);
+    \node[smlbl,below] at (2.70,0.40) {$Q_2$};
+    % 绝热标注
+    \node[smlbl,left] at (1.30,1.48) {绝热};
+    \node[smlbl,right] at (2.72,1.52) {绝热};
+  \end{figbox}
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+电量为 $q$ 的点电荷处于带电导体球壳球心，已知导体球壳带电 $Q$，内外半径为
+  $R_1$ 和 $R_2$。试求：
+  \begin{enumerate}
+    \item 空间各区域电场强度的分布；
+    \item 空间各区域电势的分布（取无穷远处为电势零点）。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+将一根导线围成等边三角形线框，线框边长 $2a$，线框中通有电流强度为 $I$ 的稳恒
+  电流。试求：
+  \begin{enumerate}
+    \item 三角形三边中线交点 $O$ 处磁感应强度的大小与方向；
+    \item 三角形线框磁矩。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\end{timu}

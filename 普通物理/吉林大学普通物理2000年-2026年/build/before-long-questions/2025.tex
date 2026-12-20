@@ -1,0 +1,178 @@
+% =====================================================================
+%  2025 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2025_p1.png, 原始截图/phys2025_p2.png,
+%            原始截图/phys2025_p3.png, 原始截图/phys2025_p4.png
+% =====================================================================
+\yearhead{2025}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+用细绳将质量为 $m$、全长为 $L$ 的匀质柔软链条系于顶棚，链条下端离地面高度为
+  $h$。假设 $t=0$ 时刻将细绳剪断，链条由静止开始自由下落。试求：链条落到地面的长度
+  达到 $\frac{1}{3}L$ 时，链条对地面的总作用力大小。
+  \par\smallskip
+  % 原图：原始截图/phys2025_p1.png
+  \begin{figbox}
+    % 天花板（固定面）
+    \draw[wall] (-1.35,2.5) rectangle (1.35,2.72);
+    \draw[ground] (-1.35,2.5) -- (1.35,2.5);
+    % 悬点
+    \draw (0,2.5) -- (0,2.36);
+    % 链条（链环相扣）
+    \foreach \i in {0,...,9} {
+      \draw[line width=0.4pt]
+        ({0.035*mod(\i,2)-0.0175},{2.265-0.17*\i}) ellipse (0.075 and 0.095);
+    }
+    \node[smlbl,right] at (0.18,1.45) {$m$};
+    % 链条长度 L
+    \draw[thinl] (0,2.36) -- (0.6,2.36);
+    \draw[thinl] (0,0.64) -- (0.6,0.64);
+    \draw[dim] (0.55,2.36) -- (0.55,0.64) node[midway,right,lbl] {$L$};
+    % 下端离地高度 h
+    \draw[dim] (-0.5,0.64) -- (-0.5,0) node[midway,right,smlbl] {$h$};
+    % 地面
+    \draw[ground] (-1.35,0) -- (1.35,0);
+  \end{figbox}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+两物块质量分别为 $m$ 与 $\frac{m}{2}$，由跨过均质圆盘滑轮的不可伸长轻细绳连接，
+  绳与滑轮间无相对滑动。滑轮质量为 $M=2m$、半径为 $R$，可绕过中心的光滑水平轴转动，
+  不计绳子的质量与变形。滑轮上方通过一根质量可忽略、劲度系数为 $k$ 的轻质弹簧悬挂于
+  顶棚。试求：将滑轮的运动视为竖直方向的简谐运动时，该系统的动力学微分方程（选取
+  系统静平衡位置为坐标原点）。
+  \par\smallskip
+  % 原图：原始截图/phys2025_p2.png
+  \begin{figbox}
+    % 天花板（固定面）
+    \draw[wall] (-0.85,3.2) rectangle (0.85,3.4);
+    \draw[ground] (-0.85,3.2) -- (0.85,3.2);
+    % 弹簧
+    \draw[thinl,decorate,
+      decoration={zigzag,amplitude=0.8mm,segment length=1.3mm}]
+      (0,3.2) -- (0,2.5);
+    \node[smlbl,right] at (0.17,2.85) {$k$};
+    % 滑轮
+    \draw (0,1.9) circle (0.6);
+    \node[smlbl] at (-0.3,2.02) {$M$};
+    \draw[ax] (0,1.9) -- (0.424,2.324);
+    \node[smlbl,anchor=west] at (0.30,1.98) {$R$};
+    % 绳与两端物体
+    \draw (-0.6,1.9) -- (-0.6,0.72);
+    \draw (0.6,1.9) -- (0.6,1.22);
+    \draw[line width=0.55pt] (-0.82,0.28) rectangle (-0.38,0.72);
+    \node[smlbl] at (-0.6,0.5) {$m$};
+    \draw[line width=0.55pt] (0.38,0.82) rectangle (0.82,1.22);
+    \node[smlbl] at (0.6,1.02) {$\frac{m}{2}$};
+    % 两段绳的张力方向
+    \draw[ax] (-0.6,1.32) -- (-0.6,1.14);
+    \node[smlbl,anchor=east] at (-0.72,1.32) {$T_1$};
+    \draw[ax] (0.6,1.76) -- (0.6,1.6);
+    \node[smlbl,anchor=west] at (0.72,1.76) {$T_2$};
+  \end{figbox}
+\end{minipage}
+\vfill
+
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+倾角为 $\theta$ 的固定光滑斜面上放置一半径为 $R$、质量为 $m$ 的均匀小球。初始时
+  小球质心速度为零，绕过球心且平行于斜面的水平轴以初始角速度 $\omega_0$ 旋转。小球在
+  摩擦力作用下沿斜面发生运动。试求：
+  (1) 为使小球在摩擦停止前能沿斜面向下运动，球与斜面间滑动摩擦因数 $\mu$ 的最小值；
+  (2) 小球沿斜面下滑的最大位移（路程）。
+  \par\smallskip
+  % 原图：对照原卷：../普物/2025（647）.pdf，第1页
+  \begin{figbox}
+    \draw[ground] (-1.6,0) -- (1.6,0);
+    \draw ( -1.55,0.15) -- (1.45,1.65);
+    \draw (0.1,0.95) circle (0.48);
+    \fill (0.1,0.95) circle (0.03);
+    \draw[ax] (0.1,0.95) -- (0.52,1.18) node[midway,above,smlbl] {$R$};
+    \node[smlbl] at (0.1,0.95) {$m$};
+    \draw[thinl] (-1.1,0.15) arc (0:25:0.5);
+    \node[smlbl] at (-0.63,0.35) {$\theta$};
+    \draw[ax] (-0.3,1.35) arc (140:30:0.45 and 0.35);
+    \node[smlbl,above] at (0.05,1.72) {$\omega_0$};
+  \end{figbox}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+$1\,\mathrm{mol}$ 理想气体（绝热指数为 $\gamma$）经历如图所示的准静态循环过程：
+  $1\to2$ 为等压过程，$2\to3$ 为等容过程，$3\to1$ 为绝热过程。已知状态 1 的状态参量为
+  $p_1,V_1,T_1$，状态 3 的体积为 $V_3$。试求：
+  (1) 各分过程 $1\to2$、$2\to3$、$3\to1$ 中气体吸热量 $Q$ 及对外所做的功 $A$；
+  (2) 该循环过程的热机效率 $\eta$；
+  (3) 各分过程的熵变 $\Delta S_{12}$、$\Delta S_{23}$ 及 $\Delta S_{31}$。
+  \par\smallskip
+  % 原图：对照原卷：../普物/2025（647）.pdf，第1页
+  \begin{figbox}
+    \draw[ax] (0,0) -- (3.8,0) node[below right,smlbl] {$V$};
+    \draw[ax] (0,0) -- (0,2.8) node[above left,smlbl] {$p$};
+    \coordinate (A) at (0.85,2.0);
+    \coordinate (B) at (2.85,2.0);
+    \coordinate (C) at (2.85,0.75);
+    \fill (A) circle (0.04) node[above left,smlbl] {$1$};
+    \fill (B) circle (0.04) node[above,smlbl] {$2$};
+    \fill (C) circle (0.04) node[below right,smlbl] {$3$};
+    \draw[dashl] (A) -- (0.85,0);
+    \draw[dashl] (A) -- (0,2.0);
+    \draw[dashl] (C) -- (2.85,0);
+    \draw[ax] (1.2,2.0) -- (1.65,2.0);
+    \draw[ax] (2.85,1.7) -- (2.85,1.35);
+    \draw[ax] (2.55,0.92) .. controls (2.0,1.15) and (1.4,1.55) .. (1.05,1.88);
+    \node[smlbl,left] at (0,2.0) {$p_1$};
+    \node[smlbl,below] at (0.85,0) {$V_1$};
+    \node[smlbl,below] at (2.85,0) {$V_3$};
+  \end{figbox}
+\end{minipage}
+\vfill
+
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+如图所示，三块面积很大、边长均为 $L$ 的平行均匀带电厚金属导体平板，板间间距
+  均为 $d$ 且满足 $d\ll L$。三块板初始所带总电荷量自左至右分别为 $q$、$2q$ 与 $3q$。
+  试求：
+  (1) 体系达到静电平衡时，各导体平板左、右表面上的电荷面密度分布；
+  (2) 若使用导线将第 1 板与第 3 板同时接地，求此时各板表面的电荷分布情况。
+  \par\smallskip
+  % 原图：对照原卷：../普物/2025（647）.pdf，第2页
+  \begin{figbox}
+    \draw[line width=1.1pt] (-1.5,-0.7) rectangle (-1.34,0.7);
+    \draw[line width=1.1pt] (-0.08,-0.7) rectangle (0.08,0.7);
+    \draw[line width=1.1pt] (1.34,-0.7) rectangle (1.5,0.7);
+    \node[smlbl,above] at (-1.42,0.78) {$1\;(q)$};
+    \node[smlbl,above] at (0,0.78) {$2\;(2q)$};
+    \node[smlbl,right] at (1.6,0) {$3\;(3q)$};
+    \draw[dim] (-1.34,-0.92) -- (-0.08,-0.92) node[midway,below,smlbl] {$d$};
+    \draw[dim] (0.08,-0.92) -- (1.34,-0.92) node[midway,below,smlbl] {$d$};
+    \draw[dim] (-2.5,-0.7) -- (-2.5,0.7) node[midway,left,smlbl] {$L$};
+  \end{figbox}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一截面半径为 $R$ 的无限长密绕直螺线管，内部同轴填充两层均匀各向同性磁介质：
+  内层 $0\le r\le R_1$ 区域相对磁导率为 $\mu_1$，外层 $R_1<r\le R$ 区域相对磁导率为
+  $\mu_2$。螺线管沿轴线方向单位长度密绕 $n$ 匝线圈，通有恒定励磁电流 $I$。试求：
+  (1) 管内各区域的磁场强度 $H(r)$ 与磁感应强度 $B(r)$；
+  (2) 两层磁介质内部的磁化强度 $M(r)$；
+  (3) 两种磁介质交界面（$r=R_1$）处的束缚磁化面电流密度 $\alpha'$；
+  (4) 该螺线管单位长度内所储存的自感磁场能量 $w_m$。
+  \par\smallskip
+  % 原图：对照原卷：../普物/2025（647）.pdf，第2页
+  \begin{figbox}
+    \draw (0,0) circle (1.15);
+    \draw[thinl] (0,0) circle (0.62);
+    \foreach \a in {0,12,...,348} {\draw[thinl] (\a:1.10) -- (\a:1.20);}
+    \fill (0,0) circle (0.03);
+    \draw[ax] (0,0) -- (35:0.62);
+    \node[smlbl,above right] at (0.48,0.40) {$R_1$};
+    \draw[ax] (0,0) -- (-40:1.15);
+    \node[smlbl,below right] at (0.80,-0.68) {$R$};
+    \node[smlbl] at (0,0.25) {$\mu_1$};
+    \node[smlbl] at (0.83,0.25) {$\mu_2$};
+    \node[smlbl,above] at (0,1.38) {$n,\ I$};
+  \end{figbox}
+\end{minipage}
+\vfill
+\end{timu}

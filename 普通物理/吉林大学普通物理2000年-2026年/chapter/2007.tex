@@ -1,0 +1,196 @@
+% =====================================================================
+%  2007 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2007_p1.png, 原始截图/phys2007_p2.png,
+%            原始截图/phys2007_p3.png
+% =====================================================================
+\yearhead{2007}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+长为 $l$ 的光滑刚性细杆，绕过其一端的竖直轴在水平面上相对地面作匀角速度
+  转动，角速度为 $\omega$，如题一图所示。杆上有一质量为 $m$ 的小环（质点），小环
+  以相对杆初速度 $v_0$ 从轴沿杆向外运动，试求：
+  \begin{enumerate}
+    \item 小环脱离杆后相对地面速度；
+    \item 脱离杆前，距离转轴 $r_0$ 处受到杆对其作用力；
+    \item 小环开始运动至刚好脱离时所用时间。
+  \end{enumerate}
+
+  （积分公式：$\displaystyle\int\frac{dx}{\sqrt{a+cx^{2}}}
+  =\frac{1}{\sqrt{c}}\ln\!\left(2cx+2\sqrt{c}\sqrt{a+cx^{2}}\right)+C$）
+  \par\smallskip
+  % 原图：原始截图/phys2007_p1.png
+  \begin{figbox}
+    % 竖直转轴
+    \draw[dashl] (0,-0.85) -- (0,1.20);
+    \draw[line width=0.7pt] (0,-0.65) -- (0,0.95);
+    \fill (0,0) circle (0.045);
+    \node[smlbl,left] at (-0.08,0) {$O$};
+    % 绕竖直轴转动角速度 omega
+    \draw[ax] (-0.38,0.72) arc[start angle=160, end angle=390,
+      x radius=0.40, y radius=0.13];
+    \node[smlbl,right] at (0.42,0.78) {$\omega$};
+    % 光滑刚性细杆（长 l）
+    \draw[line width=1.1pt] (0,0) -- (2.50,0);
+    % 套在杆上的小环 m 与沿杆向外的初速度 v0
+    \draw[fill=white,line width=0.8pt] (0.95,0) circle (0.12);
+    \node[smlbl,above] at (0.95,0.16) {$m$};
+    \draw[ax] (1.10,0.14) -- (1.68,0.14) node[midway,above,smlbl] {$v_0$};
+    % 杆长 l
+    \draw[dashl] (2.50,0) -- (2.50,-0.46);
+    \draw[dim] (0,-0.38) -- (2.50,-0.38) node[midway,below,smlbl] {$l$};
+  \end{figbox}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $m$ 的小球用长为 $l$ 的轻绳悬挂于支架上的 $O$ 点，支架固定在矩形木板上，
+  板与支架质量为 $M$，整个装置放在光滑水平桌面上。今将小球拉至 $A$ 点，即绳处于
+  水平位置，在小球与木板均静止的情况下释放小球。
+  \begin{enumerate}
+    \item 当小球运动到 $B$ 点，即绳与铅垂线夹角为 $\theta$ 时，木板速度 $V$；
+    \item 试问小球从 $A$ 点到最低点 $C$ 的过程中，绳子是否对小球做功？若做功，则求出
+    此功？
+  \end{enumerate}
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量 $M$、半径为 $R$ 的弹性球在水平面上作纯滚动，球心速度 $v_0$，与粗糙墙面
+  碰撞后反弹，设恢复系数为 $e$，球与地面和墙面间摩擦因数均为 $\mu$，碰撞时球与
+  地面摩擦忽略。碰后一段时间，球开始作纯滚动，求此时球心速度。
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+1. 一摩尔理想气体进行如图循环，其中 $AB$ 等温、$BC$ 绝热、$CD$ 等温、
+  $DA$ 绝热，求：
+  \begin{enumerate}
+    \item 循环效率；
+    \item 一个循环后气体和外界总熵变。
+  \end{enumerate}
+  \par\smallskip
+  % 原图：原始截图/phys2007_p2.png（图 1：卡诺循环）
+  \begin{figbox}
+    % 坐标轴
+    \draw[ax] (0,0) -- (0,2.75) node[above,smlbl] {$p$};
+    \draw[ax] (0,0) -- (3.85,0) node[right,smlbl] {$V$};
+    \node[smlbl,below left] at (0,0) {$O$};
+    % 卡诺循环：两条等温线及更陡的绝热线，方向 A->B->C->D->A
+    \coordinate (A) at (1.00,2.40);
+    \coordinate (B) at (1.60,1.50);
+    \coordinate (C) at (3.20,0.5684);
+    \coordinate (D) at (2.00,0.9094);
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+      plot[domain=1.00:1.60,samples=35] (\x,{2.40/\x});
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+      plot[domain=1.60:3.20,samples=35] (\x,{1.50*pow(1.60/\x,1.4)});
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+      plot[domain=3.20:2.00,samples=35] (\x,{1.81886/\x});
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+      plot[domain=2.00:1.00,samples=35] (\x,{2.40*pow(1.00/\x,1.4)});
+    \foreach \pt in {A,B,C,D} \fill (\pt) circle (0.04);
+    \node[smlbl,above left] at (A) {$A(T_1)$};
+    \node[smlbl,above right] at (B) {$B(T_1)$};
+    \node[smlbl,below right] at (C) {$C(T_2)$};
+    \node[smlbl,below left] at (D) {$D(T_2)$};
+  \end{figbox}
+
+  2. 一容器被分隔成体积相同的两部分，充入同种气体，压强和分子数密度分别是
+  $p_1$、$n_{01}$ 和 $p_2$、$n_{02}$，两边温度相同。今在隔板上开一个面积为 $S$
+  的小孔，证明每秒通过小孔的气体质量为
+  $M=\sqrt{\dfrac{m}{2\pi kT}}\,S(p_1-p_2)$，其中 $m$ 是分子质量，$k$ 为
+  玻尔兹曼常量。
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+如图，一大导体平板接地，若在距导体板为 $d$ 处放一点电荷 $-q$，求：
+  \begin{enumerate}
+    \item 导体板表面感应电荷面密度；
+    \item 点电荷受力；
+    \item 将点电荷 $-q$ 移至无穷远，电场力的功。
+  \end{enumerate}
+  \par\smallskip
+  % 原图：原始截图/phys2007_p3.png
+  \begin{figbox}
+    % 接地的无限大导体平板（斜线阴影）
+    \draw[wall] (-0.18,-1.05) rectangle (0,1.15);
+    \draw[line width=0.8pt] (0,-1.05) -- (0,1.15);
+    % 接地符号
+    \draw[thinl] (-0.09,-1.05) -- (-0.09,-1.28);
+    \draw[line width=0.7pt] (-0.31,-1.28) -- (0.13,-1.28);
+    \draw[line width=0.7pt] (-0.23,-1.38) -- (0.05,-1.38);
+    \draw[line width=0.7pt] (-0.15,-1.48) -- (-0.03,-1.48);
+    % 点电荷 -q
+    \fill (1.65,0.05) circle (0.055);
+    \node[smlbl,right] at (1.74,0.05) {$-q$};
+    % 距离 d
+    \draw[dashl] (0,0.05) -- (1.65,0.05);
+    \draw[dashl] (1.65,0.05) -- (1.65,-0.32);
+    \draw[dim] (0,-0.25) -- (1.65,-0.25) node[midway,below,smlbl] {$d$};
+  \end{figbox}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+无限长直导线将其中部的一段折成如 (a)、(b)、(c) 所示，导线中通有电流 $I$，
+  求上述三种情况 $O$ 点磁感应强度。
+  \par\smallskip
+  % 原图：原始截图/phys2007_p3.png
+  \begin{figbox}
+    % ============ (a) 四分之一圆弧 ============
+    \begin{scope}
+      \draw[line width=0.8pt,postaction={decorate},
+        decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+        (-1.45,0) -- (-0.70,0);
+      \draw[line width=0.8pt,postaction={decorate},
+        decoration={markings,mark=at position 0.52 with {\arrow{Stealth}}}]
+        (-0.70,0) arc[start angle=180, end angle=90, radius=0.70];
+      \draw[line width=0.8pt,postaction={decorate},
+        decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+        (0,0.70) -- (0,1.45);
+      \draw[dashl] (0,0) -- (-0.70,0) (0,0) -- (0,0.70);
+      \fill (0,0) circle (0.035);
+      \node[smlbl,below right] at (0.04,-0.04) {$O$};
+      \node[smlbl,below] at (-0.35,-0.04) {$R$};
+      \node[smlbl,above] at (-1.10,0.06) {$I$};
+      \node[smlbl] at (-0.65,-0.65) {(a)};
+    \end{scope}
+    % ============ (b) 半圆弧 ============
+    \begin{scope}[shift={(2.35,0.55)}]
+      \draw[line width=0.8pt,postaction={decorate},
+        decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+        (-0.68,-1.00) -- (-0.68,0);
+      \draw[line width=0.8pt,postaction={decorate},
+        decoration={markings,mark=at position 0.52 with {\arrow{Stealth}}}]
+        (-0.68,0) arc[start angle=180, end angle=0, radius=0.68];
+      \draw[line width=0.8pt,postaction={decorate},
+        decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+        (0.68,0) -- (0.68,-1.00);
+      \draw[dashl] (-0.68,0) -- (0.68,0);
+      \draw[dashl] (0,0) -- (0,0.68);
+      \fill (0,0) circle (0.035);
+      \node[smlbl,below] at (0,-0.06) {$O$};
+      \node[smlbl,right] at (0.03,0.34) {$R$};
+      \node[smlbl,left] at (-0.72,-0.45) {$I$};
+      \node[smlbl] at (0,-1.20) {(b)};
+    \end{scope}
+    % ============ (c) 完整圆环（直线切于底部） ============
+    \begin{scope}[shift={(5.05,0.55)}]
+      \draw[line width=0.8pt,postaction={decorate},
+        decoration={markings,mark=at position 0.25 with {\arrow{Stealth}}}]
+        (0,-0.60) arc[start angle=-90, end angle=270, radius=0.60];
+      \draw[line width=0.8pt,postaction={decorate},
+        decoration={markings,mark=at position 0.28 with {\arrow{Stealth}},
+                             mark=at position 0.78 with {\arrow{Stealth}}}]
+        (-1.15,-0.60) -- (1.15,-0.60);
+      \fill (0,0) circle (0.035);
+      \node[smlbl,above left] at (-0.02,0.03) {$O$};
+      \draw[dashl] (0,0) -- (0,-0.60);
+      \node[smlbl,right] at (0.03,-0.30) {$R$};
+      \node[smlbl,below] at (-0.82,-0.64) {$I$};
+      \node[smlbl] at (0,-1.20) {(c)};
+    \end{scope}
+  \end{figbox}
+\end{minipage}
+\vfill
+\end{timu}

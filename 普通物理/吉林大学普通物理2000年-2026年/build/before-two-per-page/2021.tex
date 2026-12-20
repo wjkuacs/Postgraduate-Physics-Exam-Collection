@@ -1,0 +1,147 @@
+% =====================================================================
+%  2021 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2021_p1.png, 原始截图/phys2021_p2.png
+% =====================================================================
+\yearhead{2021}
+
+\begin{timu}
+
+\item 质量为 $m=50\,\mathrm{kg}$ 的人站在电梯的秤上，电梯开始运动时，秤读数为 $75\,\mathrm{kg}$，求：
+
+(1) 电梯的加速度大小和方向；
+
+(2) 若读数为 $25\,\mathrm{kg}$，此时电梯的加速度大小和方向；
+
+(3) 电梯加速度多大时，秤读数为 0？（重力加速度取 $g=9.8\,\mathrm{m/s^2}$。）
+
+\par\smallskip
+% 原图：原始扫描/phys2021_p1.png
+\begin{figbox}
+  % 电梯轿厢、秤与站立的人
+  \draw[line width=0.8pt] (-1.5,0) -- (-1.5,2.35) -- (1.5,2.35) -- (1.5,0);
+  \draw (-0.45,0.08) rectangle (0.45,0.28);
+  \node[smlbl,below] at (0,-0.03) {秤};
+  \draw[line width=0.9pt] (0,0.90) circle (0.14);
+  \draw[line width=0.9pt] (0,0.34) -- (0,0.76);
+  \draw[line width=0.9pt] (0,0.72) -- (-0.28,0.50) (0,0.72) -- (0.28,0.50);
+  \draw[line width=0.9pt] (0,0.3) -- (-0.18,0.28) (0,0.3) -- (0.18,0.28);
+  \draw[ax] (1.05,0.35) -- (1.05,1.05) node[above,smlbl] {$a$};
+\end{figbox}
+
+  \workslot
+  \workkeep
+\item 质量为 $m$ 的物体从光滑轨道顶端 $A$ 点，由静止开始沿轨道滑下，沿半径为 $R$ 的圆环部分最低点 $B$ 与另一质量为 $m_0$ 的静止物体发生弹性碰撞，碰撞后 $m_0$ 沿圆环上升，并在高度为 $h_0$ 处脱离圆环，而 $m$ 则沿轨道上升后又滑下，并在 $m_0$ 脱离点脱离圆环，试求：
+
+(1) $m$ 与 $m_0$ 之比；
+
+(2) $A$ 点高度 $h$。
+
+\par\smallskip
+% 原图：原始截图/phys2021_p1.png
+\begin{figbox}
+  % 轨道与地面
+  \draw[ground] (-2.8,0) -- (1.7,0);
+  \draw[thinl] (-2.0,0) -- (-2.0,1.6);
+  \draw[ax] (-2.0,1.6) -- (0.6,0);
+  \fill (-2.0,1.6) circle (0.045);
+  \node[smlbl,above] at (-2.0,1.68) {$m$};
+  \node[smlbl,left] at (-2.06,1.48) {$A$};
+  \draw[dim] (-2.5,0) -- (-2.5,1.6) node[midway,left,lbl] {$h$};
+  % 竖直圆环，B 为最低点
+  \draw[line width=0.8pt] (0.6,0.7) circle (0.7);
+  \fill (0.6,0.7) circle (0.03);
+  \node[smlbl,below] at (0.6,-0.07) {$B$};
+  \node[smlbl,above] at (0.62,0.18) {$m_0$};
+  \draw[ax] (0.6,0.7) -- (1.095,0.205) node[pos=0.6,above right,smlbl] {$R$};
+  % m0 在高度 h0 处脱离圆环
+  \fill (1.232,1.0) circle (0.03);
+  \draw[dashl] (-0.032,1.0) -- (1.232,1.0);
+  \draw[dashl] (1.232,1.0) -- (1.75,1.0);
+  \draw[dim] (1.75,0) -- (1.75,1.0) node[midway,right,smlbl] {$h_0$};
+  \draw[ax] (1.232,1.0) -- (1.04,1.41);
+\end{figbox}
+
+  \workslot
+  \workkeep
+\item 质量为 $m$ 的子弹以速度 $v_0$ 射入质量为 $m_0$、半径为 $R$ 的均质圆盘的边缘，并留在其中，$v_0$ 的方向与入射处圆盘半径垂直，求以下两种情况下子弹射入圆盘后系统动能：
+
+(1) 盘心处有一垂直盘面的光滑固定轴；
+
+(2) 圆盘是自由的。
+
+\par\smallskip
+% 原图：原始截图/phys2021_p1.png
+\begin{figbox}
+  % 均质圆盘
+  \draw[line width=0.8pt] (0,0) circle (1.0);
+  \fill (0,0) circle (0.03);
+  \node[smlbl,below left] at (-0.03,-0.05) {$O$};
+  \draw[thinl] (0,0) -- (0,1.0);
+  \draw[ax] (0,0) -- (-55:1.0) node[pos=0.62,above right,smlbl] {$R$};
+  % 子弹 m 以 v0 沿盘边切线射入
+  \draw[ax] (-1.55,1.0) -- (0,1.0) node[pos=0.55,above,lbl] {$v_0$};
+  \fill (-1.7,1.0) circle (0.045);
+  \node[smlbl,left] at (-1.76,1.0) {$m$};
+\end{figbox}
+
+  \workslot
+  \workkeep
+\item (1) 试以温度 $T$ 为纵坐标、熵 $S$ 为横坐标画出卡诺循环图线；
+
+(2) 证明在 $T$-$S$ 图中任何曲线下的面积在数值上表示这一过程系统与外界交换热量；
+
+(3) 由 $T$-$S$ 图推出卡诺循环效率。
+
+  \workslot
+  \workkeep
+\item 两个无限大的均匀带电平板平行放置，两板之间距离为 $d$，两平板所带电荷面密度均为 $\sigma$（$\sigma>0$），求：
+
+(1) 各区域电场强度；
+
+(2) 两板间电势差。
+
+\par\smallskip
+% 原图：原始截图/phys2021_p2.png
+\begin{figbox}
+  % 两无限大均匀带电平板，其间及两侧分别为 I、II、III 区
+  \draw[line width=0.8pt] (-0.72,-0.9) rectangle (-0.64,0.9);
+  \draw[line width=0.8pt] (0.64,-0.9) rectangle (0.72,0.9);
+  \node[smlbl,above] at (-0.68,0.9) {$\sigma$};
+  \node[smlbl,above] at (0.68,0.9) {$\sigma$};
+  \node[smlbl] at (-1.25,0) {$\mathrm{I}$};
+  \node[smlbl] at (0,0) {$\mathrm{II}$};
+  \node[smlbl] at (1.25,0) {$\mathrm{III}$};
+\end{figbox}
+
+\newpage
+  \workslot
+  \workkeep
+\item 在半径为 $R$ 的长圆柱形区域内存在轴对称的均匀磁场 $B$，大小随时间变化为 $B=kt$（$k>0$ 为常数），方向垂直纸面向里。一边长为 $l$ 的正方形平面导体回路 $abcd$ 置于均匀磁场中，图中导体回路的 $ab$ 边在圆柱形区域的直径上，且圆柱形区域的圆心 $O$ 为 $ab$ 边的中点，求：
+
+(1) 空间各处的感生（涡旋）电场强度分布；
+
+(2) 导体回路各边 $ab$、$bc$、$cd$、$da$ 上的感应电动势以及回路的总感应电动势。
+
+\par\smallskip
+% 原图：原始截图/phys2021_p2.png
+\begin{figbox}
+  % 圆柱形磁场区域，× 表示磁场垂直纸面向里
+  \draw[line width=0.8pt] (0,0) circle (1.28);
+  \foreach \x/\y in {-1.0/0.25, -0.62/0.95, 0.15/1.1, 0.62/1.0,
+                     0.75/-0.95, 0.35/-1.15, -0.55/-1.05, -1.1/-0.45}
+    \draw[thinl] (\x-0.06,\y-0.06) -- (\x+0.06,\y+0.06)
+                 (\x-0.06,\y+0.06) -- (\x+0.06,\y-0.06);
+  % 正方形回路 abcd：ab 边在直径上，其中点 O 即圆心
+  \draw[line width=0.8pt] (0,0.45) -- (0.9,0.45) -- (0.9,-0.45)
+    -- (0,-0.45) -- cycle;
+  \fill (0,0) circle (0.03);
+  \node[smlbl,above] at (0,0.6) {$a$};
+  \node[smlbl,above right] at (0.86,0.47) {$d$};
+  \node[smlbl,below] at (0,-0.6) {$b$};
+  \node[smlbl,below right] at (0.86,-0.47) {$c$};
+  \node[smlbl,left] at (-0.08,0.02) {$O$};
+  \node[smlbl,below] at (0.45,-0.46) {$l$};
+\end{figbox}
+
+  \workslot
+\end{timu}

@@ -1,0 +1,165 @@
+% =====================================================================
+%  2018 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2018_p1.png, 原始截图/phys2018_p2.png
+% =====================================================================
+\yearhead{2018}
+
+\begin{timu}
+
+\item 三块质量分别为 $m_1=m$、$m_2=2m$、$m_3=3m$ 的物块叠放在水平面上，已知物块各接触面间及物块与水平面间的摩擦因数均为 $\mu$。
+
+(1) 现有一水平力 $F$ 作用在最底下的物块上，$F$ 至少多大，才能抽出最底下的物块？
+
+(2) 若水平力 $F$ 作用在中间物块，$F$ 至少多大，才能抽出中间物块？
+
+\par\smallskip
+% 原图：原始截图/phys2018_p1.png
+\begin{figbox}
+  % 水平面
+  \draw[wall] (-1.75,-0.16) rectangle (1.75,0);
+  \draw[ground] (-1.75,0) -- (1.75,0);
+  % 三块物块自下而上叠放：3m、2m、m
+  \draw (-0.75,0) rectangle (0.75,0.5);
+  \draw (-0.60,0.5) rectangle (0.60,1.0);
+  \draw (-0.45,1.0) rectangle (0.45,1.5);
+  \node[lbl] at (0,0.25) {$3m$};
+  \node[lbl] at (0,0.75) {$2m$};
+  \node[lbl] at (0,1.25) {$m$};
+\end{figbox}
+
+  \workslot
+  \workkeep
+\item 质量为 $M$ 的长木板放在光滑水平面上，在水平恒力 $F$ 作用下由静止开始向右运动。当速度达到 $v_0$ 时，将质量为 $m=\frac{M}{4}$ 的物块轻放到长木板右端。已知物块与木板间的动摩擦因数为 $\mu=\frac{F}{4Mg}$。求：
+
+(1) 物块多长时间后与长木板保持相对静止？
+
+(2) 相对静止时的共同速度是多少？
+
+(3) 从开始放置到相对静止这段时间，物块在长木板上滑行距离多大？
+
+\par\smallskip
+% 原图：原始截图/phys2018_p1.png
+\begin{figbox}
+  % 光滑水平面
+  \draw[wall] (-2.4,-0.16) rectangle (2.4,0);
+  \draw[ground] (-2.4,0) -- (2.4,0);
+  % 长木板 M
+  \draw (-2.2,0) rectangle (1.35,0.55);
+  \node[lbl] at (-0.6,0.275) {$M$};
+  % 轻放在右端的物块 m
+  \draw (0.70,0.55) rectangle (1.35,1.05);
+  \node[lbl] at (1.025,0.80) {$m$};
+  % 水平恒力 F 作用于木板
+  \draw[ax] (1.35,0.30) -- (2.15,0.30) node[right,lbl] {$F$};
+\end{figbox}
+
+  \workslot
+  \workkeep
+\item 如图，长为 $3l$、质量为 $m$ 的均匀细杆，可绕过 $O$ 点的水平轴转动，$O$ 点距杆一端长度为 $l$。现使细杆由水平位置从静止开始自由释放，求：
+
+(1) 杆与水平面夹角为 $\theta$ 时的角速度；
+
+(2) 杆在与水平面夹角为 $\theta$ 时，轴对杆的作用力。
+
+\par\smallskip
+% 原图：原始截图/phys2018_p2.png
+\begin{figbox}
+  % 初始水平位置：O 距左端 l，右端距 O 为 2l
+  \draw[line width=1pt] (-1.00,0) -- (2.00,0);
+  \node[smlbl,above] at (-0.50,0.05) {$l$};
+  \node[smlbl,above] at (1.00,0.06) {$2l$};
+  \fill (0,0) circle (0.05);
+  \node[smlbl,below left] at (-0.04,-0.05) {$O$};
+  % 转过角度 θ 后的杆（虚线），质心 C 距 O 为 l/2
+  \draw[dashl] (-0.819,0.574) -- (1.638,-1.148);
+  \fill (0.410,-0.287) circle (0.045);
+  \node[smlbl] at (0.27,-0.48) {$C$};
+  % 夹角 θ（自水平位置量起）
+  \draw (0.75,0) arc (0:-35:0.75);
+  \node[smlbl] at (0.90,-0.30) {$\theta$};
+  % 轴对杆的作用力
+  \draw[ax] (0,0) -- (-0.14,0.80) node[above left,smlbl] {$F$};
+\end{figbox}
+
+  \workslot
+  \workkeep
+\item 用一个可以无摩擦自由移动且不漏气的导热隔板将一刚性绝热容器分为 $\mathrm{I}$、$\mathrm{II}$ 两部分，I 部盛有 $1\,\mathrm{mol}$ 氦气，II 部盛有 $1\,\mathrm{mol}$ 氧气。开始时氦气温度为 $T_1=300\,\mathrm{K}$，氧气温度为 $T_2=600\,\mathrm{K}$，两气体压强均为 $p_0=1\,\mathrm{atm}$。设氧分子可视为刚性双原子分子。求整个系统最终达到热力学平衡时的温度 $T'$ 与压强 $p'$。
+
+\par\smallskip
+% 原图：原始截图/phys2018_p2.png
+\begin{figbox}
+  % 绝热容器由可移动、导热且不漏气的隔板分为 I、II 两室
+  \draw[line width=0.8pt] (-1.8,-0.75) rectangle (1.8,0.75);
+  \draw[line width=1.1pt] (0,-0.75) -- (0,0.75);
+  \node[lbl] at (-0.9,0.25) {$\mathrm{I}$};
+  \node[lbl] at (0.9,0.25) {$\mathrm{II}$};
+  \node[smlbl] at (-0.9,-0.22) {He};
+  \node[smlbl] at (0.9,-0.22) {$\mathrm{O}_2$};
+\end{figbox}
+
+  \workslot
+  \workkeep
+\item 一对半径分别为 $R_1$ 和 $R_2$ 的无限长共轴薄导体圆筒均匀带电（$R_1<R_2$），内筒和外筒沿轴线单位长度的电量分别为 $\lambda_1$ 和 $\lambda_2$。求：
+
+(1) 各区域的电场强度；
+
+(2) 内外的电势差；
+
+(3) 单位长度的电容。
+
+\par\smallskip
+% 原图：原始截图/phys2018_p2.png
+\begin{figbox}
+  % 同轴圆筒横截面
+  \draw (0,0) circle (1.40);   % 外筒
+  \draw (0,0) circle (0.70);   % 内筒
+  \fill (0,0) circle (0.035);
+  \node[smlbl,below left] at (-0.04,-0.04) {$O$};
+  % 半径
+  \draw[ax] (0,0) -- (42:0.70);
+  \node[smlbl,right] at (0.58,0.56) {$R_1$};
+  \draw[ax] (0,0) -- (-46:1.40);
+  \node[smlbl,below right] at (0.94,-1.02) {$R_2$};
+  % 单位长度电荷
+  \node[smlbl] at (-0.98,0.52) {$\lambda$};
+  \node[smlbl] at (-1.66,0.40) {$-\lambda$};
+\end{figbox}
+
+  \workslot
+  \workkeep
+\item 半径为 $R$ 的圆环均匀带电，电量为 $q$，圆环以角速度 $\omega$ 绕轴线匀速转动。$P$ 为轴线上一点，距圆心 $O$ 距离为 $x$，求：
+
+(1) 圆环圆心 $O$ 点和轴线上 $P$ 点的磁感应强度；
+
+(2) 沿 $OP$ 方向加一磁感应强度为 $B$ 的均匀磁场，转动圆环所受磁场力矩。
+
+\par\smallskip
+% 原图：原始截图/phys2018_p2.png
+\begin{figbox}
+  % 圆环（侧视为椭圆），绕轴线转动
+  \draw (-1.30,0) ellipse (0.30 and 0.95);
+  \fill (-1.30,0) circle (0.03);
+  \draw[thinl] (-1.30,0) -- (-1.30,0.95);
+  \node[smlbl,left] at (-1.63,0.60) {$R$};
+  \node[smlbl,below] at (-1.30,-0.08) {$O$};
+  % 转动方向 ω
+  \draw[ax] (-1.456,1.11) arc (150:20:0.18);
+  \node[smlbl,left] at (-1.60,1.02) {$\omega$};
+  % 轴线，P 点在轴线上，距 O 为 x
+  \draw[dashl] (-1.30,0) -- (2.30,0);
+  \fill (1.35,0) circle (0.035);
+  \node[smlbl,below] at (1.35,-0.13) {$P$};
+  \draw[dim] (-1.30,-1.10) -- (1.35,-1.10);
+  \draw[dashl] (-1.30,-0.30) -- (-1.30,-1.16);
+  \draw[dashl] (1.35,-0.30) -- (1.35,-1.16);
+  \node[smlbl,below] at (0.02,-1.13) {$x$};
+  % 环上一点到 P 的距离 r
+  \draw[thinl] (-1.30,0.95) -- (1.35,0);
+  \node[smlbl,above] at (-0.02,0.58) {$r$};
+  % 沿 OP 方向的外加磁场 B
+  \draw[ax] (1.70,0) -- (2.50,0);
+  \node[smlbl,above] at (2.14,0.06) {$B$};
+\end{figbox}
+
+  \workslot
+\end{timu}

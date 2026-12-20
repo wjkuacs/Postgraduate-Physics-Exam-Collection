@@ -1,0 +1,194 @@
+% =====================================================================
+%  2008 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2008_p1.png, 原始截图/phys2008_p2.png
+% =====================================================================
+\yearhead{2008}
+
+\begin{timu}
+
+\item 在光滑半球形碗底静止的放一个光滑小球 $B$（质点），另一个与 $B$ 完全相同的
+  小球 $A$ 从高为 $H$ 的碗内壁由静止下落，若 $A$、$B$ 碰撞是非完全弹性的，恢复
+  系数 $e$，求：$B$ 球能上升的最大高度 $h$。
+  \par\smallskip
+  % 原图：原始截图/phys2008_p1.png
+  \begin{figbox}
+    % 半球形碗
+    \draw[line width=0.9pt] (-1.7,1.7) arc (180:360:1.7);
+    % 碗底水平参考线
+    \draw[thinl] (-2.35,0) -- (2.35,0);
+    % A 球：碗口左侧内壁
+    \node[ball,minimum size=5mm] at (-1.44,1.55) {};
+    \node[smlbl,above left] at (-1.66,1.92) {$A$};
+    % B 球：碗底
+    \node[ball,minimum size=5mm] at (0,0.25) {};
+    \node[smlbl,above] at (0.02,0.54) {$B$};
+    % 碰后 B 上升至高度 h
+    \node[ball,dashed,minimum size=5mm] at (1.14,0.88) {};
+    % H：A 距碗底的高度
+    \draw[dim] (-2.05,0) -- (-2.05,1.55) node[midway,left,lbl] {$H$};
+    \draw[dashl] (-1.7,1.55) -- (-2.1,1.55);
+    % h：B 上升的高度
+    \draw[dim] (1.9,0) -- (1.9,0.88) node[midway,right,lbl] {$h$};
+    \draw[dashl] (1.14,0.88) -- (1.95,0.88);
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 质量 $m$ 长为 $L$ 的细杆，其一端可绕光滑水平固定轴在竖直面自由转动，初始杆
+  静止。一质量为 $m$ 的子弹（质点）以速度 $v_0$ 射入细杆另一端并留在其中，求：
+  作用后瞬间，系统绕固定轴的角速度，质心速度及轴对杆的作用力。
+  \par\smallskip
+  % 原图：原始截图/phys2008_p1.png
+  \begin{figbox}
+    % 固定天花板
+    \draw[wall] (-1.05,1.62) rectangle (1.05,1.82);
+    % 转轴 O
+    \fill (0,1.6) circle (0.05);
+    \node[smlbl,left] at (-0.12,1.50) {$O$};
+    % 细杆
+    \draw[line width=1.3pt] (-0.05,1.6) -- (-0.05,-0.4)
+      -- (0.05,-0.4) -- (0.05,1.6);
+    \node[smlbl,left] at (-0.2,0.55) {$m$};
+    % 杆长 L
+    \draw[dim] (0.6,1.55) -- (0.6,-0.4) node[midway,right,lbl] {$L$};
+    \draw[dashl] (0.05,1.55) -- (0.65,1.55);
+    \draw[dashl] (0.05,-0.4) -- (0.65,-0.4);
+    % 子弹
+    \fill (-0.78,-0.4) circle (0.055);
+    \node[smlbl,below] at (-0.78,-0.54) {$m$};
+    \draw[ax] (-0.70,-0.4) -- (-0.05,-0.4);
+    \node[smlbl,above] at (-0.38,-0.31) {$v_0$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 质量为 $M$ 的木板，水平的放在两个质量为 $m$ 半径为 $r$ 的圆柱体上，板用两个
+  劲度系数均为 $k$ 的弹簧连接，弹簧水平地拴在两固定点上。当系统运动时，柱与板及
+  柱与地面均作纯滚动，试问：系统是否作简谐振动？若是，求周期。
+  \par\smallskip
+  % 原图：原始截图/phys2008_p1.png
+  \begin{figbox}
+    % 两侧固定墙与地面
+    \draw[wall] (-3.6,0) rectangle (-3.4,2.1);
+    \draw[wall] (3.4,0) rectangle (3.6,2.1);
+    \draw[wall] (-3.4,-0.22) rectangle (3.4,0);
+    % 木板 M
+    \draw (2.15,0.7) rectangle (-2.15,1.12);
+    \node[lbl,above] at (0,1.16) {$M$};
+    \fill (0,0.91) circle (0.035);
+    \node[smlbl,right] at (0.05,0.91) {$O$};
+    % 两个圆柱体
+    \draw (1.2,0.35) circle (0.35);
+    \draw (-1.2,0.35) circle (0.35);
+    \fill (-1.2,0.35) circle (0.02);
+    \fill (1.2,0.35) circle (0.02);
+    \node[smlbl,below left] at (1.2,0.3) {$m$};
+    \draw[dim] (-1.2,0.35) -- (-0.87,0.35) node[midway,above=1.5pt,smlbl] {$r$};
+    % 两侧弹簧
+    \draw[thinl,decorate,decoration={coil,segment length=2.2mm,amplitude=1.8mm,
+      pre length=1mm,post length=1mm}] (-3.4,0.91) -- (-2.15,0.91);
+    \draw[thinl,decorate,decoration={coil,segment length=2.2mm,amplitude=1.8mm,
+      pre length=1mm,post length=1mm}] (2.15,0.91) -- (3.4,0.91);
+    \node[smlbl,above] at (-2.8,1.16) {$k$};
+    \node[smlbl,above] at (2.8,1.16) {$k$};
+    % 柱受力方向
+    \draw[ax] (-1.5,0.665) -- (-1.9,0.665);
+    \node[smlbl,below] at (-1.68,0.58) {$f_2$};
+    \draw[ax] (-1.16,0.05) -- (-0.72,0.05);
+    \node[smlbl,right] at (-0.7,0.05) {$f_1$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 理想气体作卡诺循环，高温热源 $373\,\mathrm{K}$，冷却器温度 $273\,\mathrm{K}$，
+  每一循环净功 $8\,\mathrm{kJ}$。今维持冷却温度不变，提高热源温度，使净功增为
+  $10\,\mathrm{kJ}$，若两循环工作于相同的绝热线，求：
+  (1) 热源温度；
+  (2) 效率；
+  (3) 一循环后冷却器熵变；
+  (4) 一循环后理想气体、热源、冷却器的总熵变。
+  \par\smallskip
+  % 原图：原始截图/phys2008_p2.png
+  \begin{figbox}
+    \draw[ax] (0,0) -- (0,2.25) node[above,lbl] {$p$};
+    \draw[ax] (0,0) -- (3.35,0) node[right,lbl] {$V$};
+    % 1--2 高温等温线（T1）
+    \draw[->] (0.68,1.96) .. controls (1.15,1.48) and (2.25,1.32) .. (2.62,1.26);
+    \node[smlbl,above left] at (0.66,1.98) {$1$};
+    \node[smlbl,above right] at (2.64,1.3) {$2$};
+    % 2--3 绝热线
+    \draw[->] (2.62,1.26) .. controls (2.76,1.02) and (2.9,0.82) .. (3.0,0.62);
+    \node[smlbl,right] at (3.02,0.62) {$3$};
+    % 3--4 低温等温线（T2）
+    \draw[->] (3.0,0.62) .. controls (2.4,0.64) and (1.42,0.74) .. (1.12,0.94);
+    \node[smlbl,below left] at (1.08,0.88) {$4$};
+    % 4--1 绝热线
+    \draw[->] (1.12,0.94) .. controls (0.97,1.34) and (0.82,1.72) .. (0.68,1.96);
+    % 等温线标注
+    \node[smlbl] at (2.3,1.62) {$T_1$};
+    \node[smlbl] at (2.3,0.44) {$T_2$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 两块正方形大导体板 $1$ 和 $2$ 平行放置，每块边长 $L$，板间距为 $d$（$d\ll L$），
+  将 $1$ 和 $2$ 分别带电 $q$ 和 $2q$，求：
+  (1) 两板的电荷分布；
+  (2) 在两板之间充满均匀介质，介电常数 $\varepsilon$，平衡后，两导体板电荷分布，
+  介质表面极化电荷密度及两板间电位差。
+  \par\smallskip
+  % 原图：原始截图/phys2008_p2.png
+  \begin{figbox}
+    % 两平行导体板
+    \draw[fill=white] (-0.6,-1.1) rectangle (-0.45,1.1);
+    \draw[fill=white] (0.45,-1.1) rectangle (0.6,1.1);
+    % 各表面电荷密度（错位标注：σ1 σ2 属板 1 两侧，σ3 σ4 属板 2 两侧）
+    \node[smlbl] at (-0.82,0.8) {$\sigma_1$};
+    \node[smlbl] at (-0.26,0.46) {$\sigma_2$};
+    \node[smlbl] at (0.26,0.8) {$\sigma_3$};
+    \node[smlbl] at (0.82,0.46) {$\sigma_4$};
+    % 板 1、2 所带电量
+    \node[lbl] at (-0.53,1.62) {$q$};
+    \node[lbl] at (0.53,1.62) {$2q$};
+    \node[smlbl,left] at (-0.78,0) {$1$};
+    \node[smlbl,right] at (0.78,0) {$2$};
+    % 板间距 d
+    \draw[dashl] (-0.45,-1.1) -- (-0.45,-1.35);
+    \draw[dashl] (0.45,-1.1) -- (0.45,-1.35);
+    \draw[dim] (-0.45,-1.28) -- (0.45,-1.28) node[midway,below,lbl] {$d$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 均匀磁场分布在半径为 $R$ 的圆柱形区域，磁感应强度大小随时间变化规律为
+  $B=kt$，方向垂直纸面向里，在其中放一个等腰梯形金属框 $ABCD$，已知 $AB=R$，
+  $CD=R/2$，求：
+  (1) 涡旋电场强度；
+  (2) 金属框 $AB$ 和 $CD$ 边的电动势；
+  (3) 金属框 $ABCD$ 中的感应电动势。
+  \par\smallskip
+  % 原图：原始截图/phys2008_p2.png
+  \begin{figbox}
+    % 圆柱形磁场区域
+    \draw (0,0) circle (1.5);
+    % 磁场垂直纸面向里
+    \foreach \x/\y in {0/1.25, -0.72/1.02, 0.72/1.02, -1.15/0.45, 1.15/0.45,
+      -1.25/-0.2, 1.25/-0.2, -0.95/-0.72, 0.95/-0.72, 0/0.6,
+      -0.55/-0.35, 0.55/-0.35}
+      \draw[thinl] (\x-0.05,\y-0.05) -- (\x+0.05,\y+0.05)
+        (\x-0.05,\y+0.05) -- (\x+0.05,\y-0.05);
+    % 半径 R
+    \fill (0,0) circle (0.035);
+    \node[smlbl,above right] at (0.04,0.06) {$O$};
+    \draw[ax] (0,0) -- (-1.06,1.06);
+    \node[smlbl] at (-0.47,0.69) {$R$};
+    % 等腰梯形 ABCD
+    \draw (-0.75,-1.3) -- (0.75,-1.3) -- (0.375,-0.65) -- (-0.375,-0.65) -- cycle;
+    \node[smlbl,below left] at (-0.8,-1.34) {$A$};
+    \node[smlbl,below right] at (0.8,-1.34) {$B$};
+    \node[smlbl,right] at (0.44,-0.62) {$C$};
+    \node[smlbl,left] at (-0.44,-0.62) {$D$};
+  \end{figbox}
+
+  \workslot
+\end{timu}

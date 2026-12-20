@@ -1,0 +1,176 @@
+% =====================================================================
+%  2024 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2024_p1.png, 原始截图/phys2024_p2.png,
+%            原始截图/phys2024_p3.png
+% =====================================================================
+\yearhead{2024}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $m$ 和 $m'$ 的两质点，用原长为 $a$ 的弹性绳相连，劲度系数为
+  $k=\dfrac{2mm'}{m+m'}\omega^{2}$，将此系统放在光滑水平管道内，管子绕一端以
+  恒定角速度 $\omega$ 在水平面转动，开始时，两质点相对管子静止，两质点间距离
+  为 $a$，求任意时刻两质点间距离。
+
+  \par\smallskip
+  % 原图：原始截图/phys2024_p1.png
+  \begin{figbox}
+    % 绕 O 转动的光滑管内，两质点由弹性绳相连
+    \fill (0,0) circle (0.035);
+    \node[smlbl,below left] at (-0.04,-0.04) {$O$};
+    \draw[thinl] (0,0) -- (3.0,0);
+    \draw[line width=1pt] (0.25,-0.12) -- (2.85,-0.12) -- (2.85,0.12) -- (0.25,0.12);
+    \fill (1.05,0) circle (0.09);
+    \fill (2.25,0) circle (0.09);
+    \node[smlbl,above] at (1.05,0.14) {$m$};
+    \node[smlbl,above] at (2.25,0.14) {$m'$};
+    \draw[decorate,decoration={coil,aspect=0.55,segment length=4pt,amplitude=2pt}]
+      (1.14,0) -- (2.16,0);
+    \draw[ax] (0,0) -- (0.72,0.78);
+    \node[smlbl,above] at (0.45,0.63) {$a$};
+    \draw[ax] (0.6,-0.58) arc (-45:35:0.84);
+    \node[smlbl] at (0.83,-0.64) {$\omega$};
+  \end{figbox}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+半径为 $R$ 的光滑圆环用细线竖直悬挂在固定支点上，环上对称串有两个质量均为
+  $m$ 的小珠子。开始时让两珠子从圆环顶端同时由静止释放并向两侧下滑，若圆环质量
+  为 $m_0$。求当 $m$ 和 $m_0$ 满足何种关系时圆环才会向上跳起；当圆环刚升起时，小珠子
+  所在位置的半径与竖直细线之间的夹角 $\theta$ 为多少？
+
+  \par\smallskip
+  % 原图：原始截图/phys2024_p1.png
+  \begin{figbox}
+    % 悬挂圆环，两个相同小珠从环顶端沿两侧下滑
+    \draw (0,0.62) circle (0.92);
+    \draw[line width=0.8pt] (0,1.54) -- (0,2.05);
+    \fill (0,2.05) circle (0.04);
+    \node[smlbl,above] at (0,2.1) {固定点};
+    \draw[thinl] (0,0.62) -- (0,1.54);
+    \fill (-0.08,1.53) circle (0.07);
+    \fill (0.08,1.53) circle (0.07);
+    \node[smlbl,left] at (-0.18,1.5) {$m$};
+    \node[smlbl,right] at (0.18,1.5) {$m$};
+    \draw[ax] (-0.15,1.38) -- (-0.46,1.15);
+    \draw[ax] (0.15,1.38) -- (0.46,1.15);
+    \draw[thinl] (0,0.62) -- (-0.53,1.37);
+    \draw[thinl] (0,0.75) arc (90:125:0.23);
+    \node[smlbl] at (-0.27,0.95) {$\theta$};
+    \node[smlbl,below] at (0,-0.35) {$R$};
+  \end{figbox}
+\end{minipage}
+\vfill
+
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+半径为 $R$、质量为 $m$ 的匀质圆环静止在水平地面上，它的水平直径右端连着
+  一个质量同为 $m$ 的质点 $P$，系统由静止释放后，假设环与地面没有相对滑动，
+  试求圆环转过 $\theta$ 角时，系统质心速度 $\vec{V}_C$ 和圆环角加速度 $\alpha$。
+  \par\smallskip
+  % 原图：原始截图/phys2024_p2.png
+  \begin{figbox}
+    % 地面
+    \draw[ground] (-2.05,0) -- (2.05,0);
+    % 匀质圆环（静止在水平地面上，与地面相切）
+    \draw (0,1) circle (1);
+    % 水平直径（初始时质点 P 所在方位）
+    \draw[dashl] (-1,1) -- (1,1);
+    % 圆心 O、半径 OP（转过的角 theta）
+    \fill (0,1) circle (0.03);
+    \node[smlbl,right] at (0.06,1.17) {$O$};
+    \draw (0,1) -- (0.766,0.357);
+    \fill (0.766,0.357) circle (0.04);
+    \node[lbl,anchor=north west] at (0.80,0.34) {$P$};
+    \draw[thinl] (0.32,1) arc (0:-40:0.32);
+    \node[smlbl] at (0.42,0.88) {$\theta$};
+    % P 点绕圆心转动的速度 omega*R（沿切向）
+    \draw[ax] (0.766,0.357) -- (0.560,0.112);
+    \node[smlbl,anchor=east] at (0.53,0.25) {$\omega R$};
+  \end{figbox}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一部水力机，输入两束流量相同、温度为 $T_1$ 和 $T_2$ 的热、冷水源，并输出
+  一束高速水流，温度为 $T_0$，水的比热容 $c$ 为常量，两束水流入时的定向动能可
+  忽略，整个系统与外界绝热，试问：
+  (1) 从喷嘴喷出的高速水流的速度是多少？用 $T_1$、$T_2$、$T_0$ 表示；
+  (2) 喷出的最大速度是多少？用 $T_1$、$T_2$ 表示。
+\end{minipage}
+\vfill
+
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+平行板电容器极板面积为 $S$，板间距为 $d$（$\sqrt{S}\gg d$），极板间充满
+  两层厚度分别为 $d_1$ 和 $d_2$ 的均匀电介质，相对介电常数分别为 $\varepsilon_{r1}$ 和
+  $\varepsilon_{r2}$，且 $d=d_1+d_2$，上下极板分别带 $\pm Q$ 的恒定电量，求：
+  (1) 极板间各介质层内的电场强度大小 $E_1$ 与 $E_2$；
+  (2) 两介质交界面上极化电荷的总电量 $q'$；
+  (3) 平行板电容器的电容 $C$；
+  (4) 将介电常数为 $\varepsilon_{r1}$ 的电介质缓慢、无摩擦地抽出，外力需要做多少功？
+  \par\smallskip
+  % 原图：原始截图/phys2024_p2.png
+  \begin{figbox}
+    % 电介质块轮廓
+    \draw[thinl] (-1,1.3) rectangle (1,0);
+    % 上下极板
+    \draw[line width=1pt] (-1,1.3) -- (1,1.3);
+    \draw[line width=1pt] (-1,0) -- (1,0);
+    % 两层介质分界面
+    \draw[line width=0.8pt] (-1,0.55) -- (1,0.55);
+    \node[lbl] at (0,0.93) {$\varepsilon_{r1}$};
+    \node[lbl] at (0,0.27) {$\varepsilon_{r2}$};
+    % 厚度标注 d1、d2
+    \draw[dim] (1.25,0.55) -- (1.25,1.3) node[midway,right,lbl] {$d_1$};
+    \draw[dim] (1.25,0) -- (1.25,0.55) node[midway,right,lbl] {$d_2$};
+    % 极板电荷
+    \node[lbl,above left] at (1,1.3) {$+Q$};
+    \node[lbl,below left] at (1,0) {$-Q$};
+  \end{figbox}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+半径为 $a$ 的圆柱形区域有垂直纸面向里的均匀磁场，大小随时间变化的规律为
+  $B=kt$。将半径为 $a$ 的导体环套在磁场边界，环上有 $L$、$M$、$N$ 对称三点，
+  在 $LN$ 之间联一电流计 $G$，圆环总电阻为 $R$，电流计内阻为 $r$，求：
+  (1) 圆环周界处的感生（涡旋）电场强度大小 $E_{\text{感}}$；
+  (2) 圆环上 $LM$、$MN$、$NL$ 段导线内以及外接导线 $LGN$ 内的感应电动势；
+  (3) 通过电流计 $G$ 的电流强度大小与方向。
+  \par\smallskip
+  % 原图：原始截图/phys2024_p3.png
+  \begin{figbox}
+    % 导体环（套在磁场边界上）
+    \draw (0,0) circle (1.1);
+    % 圆心
+    \fill (0,0) circle (0.03);
+    \node[smlbl,below] at (0,-0.05) {$O$};
+    % 垂直纸面向里的均匀磁场
+    \foreach \p in {(-0.55,0.45),(-0.28,0.68),(0.55,0.45),(0.28,0.68),(-0.14,-0.62),(0.24,-0.62)}
+      \node[smlbl] at \p {$\times$};
+    % 环上感应电流（逆时针）方向
+    \draw[ax] (137:1.1) arc (137:155:1.1);
+    \draw[ax] (277:1.1) arc (277:295:1.1);
+    \draw[ax] (-24:1.1) arc (-24:-6:1.1);
+    % 环上对称三点 L、M、N 及其半径
+    \fill (90:1.1) circle (0.05);
+    \node[lbl,above] at (0,1.12) {$L$};
+    \fill (210:1.1) circle (0.05);
+    \node[lbl,anchor=east] at (-1.0,-0.56) {$M$};
+    \fill (330:1.1) circle (0.05);
+    \node[lbl,anchor=north west] at (1.0,-0.62) {$N$};
+    \draw[dashl] (0,0) -- (90:1.1);
+    \draw[dashl] (0,0) -- (210:1.1);
+    \draw[dashl] (0,0) -- (330:1.1);
+    % 在 L、N 之间经电流计 G 接通
+    \draw (90:1.1) -- (2.2,1.1) -- (2.2,0.19);
+    \draw (2.2,-0.15) -- (2.2,-0.55) -- (330:1.1);
+    \draw (2.2,0.02) circle (0.17);
+    \node[smlbl] at (2.2,0.02) {$G$};
+    % 电流方向（沿外电路由 N 经 G 流向 L）
+    \draw[ax] (1.45,1.1) -- (0.75,1.1);
+    \draw[ax] (1.35,-0.55) -- (1.85,-0.55);
+  \end{figbox}
+\end{minipage}
+\vfill
+\end{timu}

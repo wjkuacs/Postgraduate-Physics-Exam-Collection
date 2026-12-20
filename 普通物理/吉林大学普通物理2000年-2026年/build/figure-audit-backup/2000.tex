@@ -1,0 +1,157 @@
+% =====================================================================
+%  2000 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2000_p1.png, 原始截图/phys2000_p2.png,
+%            原始截图/phys2000_p3.png
+% =====================================================================
+\yearhead{2000}
+
+\begin{timu}
+
+\item 如图，一质量为 $M$ 的人站在铁道上的小车上，小车以速度 $V$ 沿无倾斜、
+  半径为 $R$ 的圆轨道运动。人相对车始终静止并保持相同姿势站立，质心距小车
+  水平面高度 $L$，两脚间距离为 $d$，求：人每只脚对小车的压力。
+  \par\smallskip
+  % 原图：原始截图/phys2000_p1.png
+  \begin{figbox}
+    % 小车/轨面
+    \draw[ground] (-4.4,0) -- (3.4,0);
+    % 圆轨道半径 R（虚线 + 尺寸）
+    \draw[dashl] (-3.9,1.85) -- (-0.1,1.85);
+    \draw[dim] (-3.9,1.85) -- (-0.1,1.85);
+    \node[lbl,above] at (-2.0,1.9) {$R$};
+    % 小车沿轨道运动的速度及人的质量
+    \draw[ax] (-3.0,0.15) -- (-2.2,0.15) node[above,smlbl] {$V$};
+    % 人：头、躯干、两腿（两脚间距 d）
+    \draw (0.3,2.05) circle (0.3);             % 头
+    \draw[thinl] (0.3,1.75) -- (0.3,1.55);     % 颈
+    \draw[line width=0.9pt] (-0.25,1.55) -- (0.85,1.55);   % 肩
+    \draw[line width=0.9pt] (0.3,1.55) -- (0.3,1.1);       % 躯干
+    \draw[line width=0.9pt] (0.3,1.1) -- (0.05,0);         % 左腿
+    \draw[line width=0.9pt] (0.3,1.1) -- (0.55,0);         % 右腿
+    \node[smlbl,above] at (0.3,2.58) {$M$};
+    \draw[line width=0.9pt] (-0.25,1.55) -- (-0.05,1.15);  % 左臂
+    \draw[line width=0.9pt] (0.85,1.55) -- (1.05,1.15);    % 右臂
+    % 质心位置
+    \fill (0.3,1.1) circle (0.045);
+    \node[smlbl,left] at (0.26,1.05) {$C$};
+    % 质心高度 L
+    \draw[dashl] (1.75,0) -- (1.75,1.1);
+    \draw[dim] (1.75,0) -- (1.75,1.1);
+    \node[lbl,right] at (1.8,0.55) {$L$};
+    % 两脚间距 d
+    \draw[dim] (0.05,-0.42) -- (0.55,-0.42);
+    \draw[dashl] (0.05,0) -- (0.05,-0.5);
+    \draw[dashl] (0.55,0) -- (0.55,-0.5);
+    \node[lbl,below] at (0.3,-0.45) {$d$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 质量为 $m$、长为 $L$ 的均匀细杆，可绕过杆一端的光滑固定轴 $O$ 转动。
+  开始时，杆静止于水平面内，另一质量也为 $m$ 的小球，以速度 $V_0$ 垂直打在
+  杆另一端发生非完全弹性碰撞，碰撞恢复系数 $e$，求碰后瞬间，杆转动角速度
+  及小球速度。
+
+  \workslot
+  \workkeep
+\item 由一长为 $L$、质量为 $m$ 的杆和一质量为 $M$、半径为 $R$ 的圆盘组成的
+  复摆，求在以下两种情况的小角摆动的周期和等值摆长：(1) 圆盘与杆固连；
+  (2) 圆盘与杆之间由光滑轴相连，圆盘可绕此轴旋转。
+
+\newpage
+  \workslot
+  \workkeep
+\item 分别根据 I、II、III 过程，计算理想气体从初态 $1(p_1,V_1,T_1)$ 到
+  末态 $2(p_2,V_2,T_2)$ 的熵变，并比较结果。（注：$1\!-\!a$ 等压，
+  $a\!-\!2$ 等容，$1\!-\!b$ 等温，$b\!-\!2$ 等容，$1\!-\!c$ 绝热，
+  $c\!-\!2$ 等压）
+  \par\smallskip
+  % 原图：原始截图/phys2000_p2.png
+  \begin{figbox}
+    % 坐标轴
+    \draw[ax] (0,0) -- (3.8,0) node[below] {$V$};
+    \draw[ax] (0,0) -- (0,2.95) node[left] {$p$};
+    % 过程 I：1-a 等压, a-2 等容
+    \draw[ax] (0.90,2.50) -- (3.10,2.50);
+    \draw[ax] (3.10,2.50) -- (3.10,0.55);
+    \node[smlbl,above] at (2.00,2.58) {I};
+    % 过程 II：1-b 等温, b-2 等容（与 a-2 同一等容线）
+    \draw[postaction={decorate},
+          decoration={markings,mark=at position 0.45 with {\arrow{Stealth}}}]
+      (0.90,2.50) .. controls (1.90,1.55) and (2.60,1.00) .. (3.10,0.726);
+    \node[smlbl,above left] at (2.30,1.38) {II};
+    % 过程 III：1-c 绝热, c-2 等压
+    \draw[postaction={decorate},
+          decoration={markings,mark=at position 0.45 with {\arrow{Stealth}}}]
+      (0.90,2.50) .. controls (1.55,1.55) and (2.10,1.00) .. (2.65,0.55);
+    \node[smlbl,below left] at (1.70,1.02) {III};
+    \draw[ax] (2.65,0.55) -- (3.10,0.55);
+    % 辅助虚线
+    \draw[dashl] (0.90,2.50) -- (0.90,0);
+    \draw[dashl] (0.90,2.50) -- (0,2.50);
+    % 状态点
+    \fill (0.90,2.50) circle (0.045);
+    \fill (3.10,2.50) circle (0.045);
+    \fill (3.10,0.55) circle (0.045);
+    \fill (3.10,0.726) circle (0.045);
+    \fill (2.65,0.55) circle (0.045);
+    % 标注
+    \node[smlbl,above left] at (0.86,2.56) {$1$};
+    \node[smlbl,right] at (3.16,2.50) {$a$};
+    \node[smlbl,right] at (3.16,0.80) {$b$};
+    \node[smlbl,below] at (3.10,0.46) {$2$};
+    \node[smlbl,below] at (2.62,0.42) {$c$};
+    \draw[thinl] (-0.08,2.50) -- (0.08,2.50);
+    \node[smlbl,left] at (-0.10,2.50) {$p_1$};
+    \draw[thinl] (-0.08,0.55) -- (0.08,0.55);
+    \node[smlbl,left] at (-0.10,0.55) {$p_2$};
+    \draw[thinl] (0.90,0.07) -- (0.90,-0.07);
+    \node[smlbl,below] at (0.90,-0.10) {$V_1$};
+    \draw[thinl] (3.10,0.07) -- (3.10,-0.07);
+    \node[smlbl,below] at (3.10,-0.10) {$V_2$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 半径为 $a$ 的导体球被半径为 $b$ 的同心导体球壳包围，两球间充满各向同性
+  的电介质，介电常数随 $r$ 变化，在距球心 $r$ 处，
+  $\varepsilon_r=\dfrac{Ab}{r}$，$A$ 为常数，$\varepsilon_r$ 是相对介电常数，
+  内球带电 $q$，外球接地。求：(1) 介质内距球心 $r$ 处的电场强度；
+  (2) 介质内距球心 $r$ 处的电势；(3) 介质内任一点极化电荷体密度；
+  (4) 介质表面极化电荷面密度；(5) 电容器的电容。
+
+  \workslot
+  \workkeep
+\item 同轴电缆由半径 $R_1$ 的长直圆柱导线（实心）与同轴半径 $R_2$ 的薄圆柱筒
+  组成，其间充满磁导率为 $\mu_2$ 的均匀磁介质，导线磁导率为 $\mu_1$，
+  电流强度为 $I$ 的电流由导线流入，由圆筒流出，电流在导线截面均匀分布，求：
+  (1) 介质内外磁场强度；(2) 介质内外磁感应强度；(3) 介质外表面
+  （$r=R_2$）的磁化电流面密度；(4) 单位长度自感系数。
+  \par\smallskip
+  % 原图：原始截图/phys2000_p3.png
+  \begin{figbox}
+    % 同轴电缆横截面：内导线（半径 R1，磁导率 μ1）
+    % 与外圆筒（半径 R2，薄壳）之间为磁导率 μ2 的介质
+    \draw (0,0) circle (1.45);   % 外圆筒
+    \draw (0,0) circle (0.62);   % 内导线
+    \fill (0,0) circle (0.035);
+    \node[smlbl,below left] at (-0.05,-0.05) {$O$};
+    % 半径与径向坐标
+    \draw[ax] (0,0) -- (54:0.62);
+    \node[smlbl,right] at (0.50,0.72) {$R_1$};
+    \draw[ax] (0,0) -- (-40:1.45);
+    \node[smlbl,right] at (1.16,-1.10) {$R_2$};
+    \draw[ax] (0,0) -- (14:1.80);
+    \node[smlbl,right] at (1.76,0.48) {$r$};
+    % 磁导率
+    \node[smlbl] at (-0.16,-0.44) {$\mu_1$};
+    \node[smlbl] at (0.52,1.06) {$\mu_2$};
+    % 电流：内导线流出纸面，外圆筒流入纸面
+    \node[smlbl] at (-0.38,0.20) {$\odot$};
+    \node[smlbl] at (-1.10,0.74) {$\otimes$};
+    \node[smlbl,right] at (-0.18,0.20) {$I$};
+    \node[smlbl] at (-1.46,1.00) {$I$};
+  \end{figbox}
+
+  \workslot
+\end{timu}

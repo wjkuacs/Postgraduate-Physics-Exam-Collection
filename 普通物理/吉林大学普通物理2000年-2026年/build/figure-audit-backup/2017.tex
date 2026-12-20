@@ -1,0 +1,181 @@
+% =====================================================================
+%  2017 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2017_p1.png, 原始截图/phys2017_p2.png
+% =====================================================================
+\yearhead{2017}
+
+\begin{timu}
+
+\item (1) 倾角为 $\theta$ 的斜面上有一小物块，小物块沿斜面向下作匀速直线运动，求小物块
+  与斜面之间的摩擦因数。
+  (2) 将斜面固定在以角速度 $\omega$ 转动的转盘上，某时刻小物块距转轴的水平距离为 $R$、
+  速度沿斜面向下、大小为 $V$，求小物块所受惯性力大小和方向。
+  \par\smallskip
+  % 原图：原始截图/phys2017_p1.png
+  \begin{figbox}
+    % 斜面
+    \draw (0,2.0) -- (0,0) -- (2.3,0) -- cycle;
+    % 斜面上的物块
+    \fill (1.035,1.1) circle (0.07);
+    % 物块所在竖直线
+    \draw[dashl] (1.035,-0.5) -- (1.035,2.35);
+    % 转轴
+    \draw[dashl] (2.75,-0.5) -- (2.75,2.6);
+    % 转盘角速度
+    \draw[ax] (2.75,2.3) ++(-20:0.2) arc (-20:160:0.2);
+    \node[smlbl] at (2.98,2.3) {$\omega$};
+    % 倾角
+    \draw (2.3,0) ++(180:0.5) arc (180:139:0.5);
+    \node[smlbl] at ($(2.3,0)+(160:0.68)$) {$\theta$};
+    % 水平距离 R
+    \draw[dim] (1.035,-0.4) -- (2.75,-0.4) node[midway,below,smlbl] {$R$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 在一根长为 $3l$ 的轻杆上打个小孔，孔离一端距离为 $l$，再在杆两端各系一质量为
+  $m_0$ 的小球，然后通过此孔将杆悬挂在光滑水平轴 $O$ 上，开始时杆静止，一质量为 $m$
+  的铅粒以 $V_0$ 的水平速度射入下端小球并嵌在其中，若铅粒相对小球静止时杆的角位移可
+  忽略，求杆以后的最大摆角。
+  \par\smallskip
+  % 原图：原始截图/phys2017_p1.png
+  \begin{figbox}
+    % 杆的初始竖直位置
+    \draw[thinl] (0,0.95) -- (0,-1.8);
+    % 杆（碰后转过角位移时）
+    \draw[line width=0.9pt] (0.918,-1.31) -- (-0.459,0.655);
+    % 转轴 O
+    \fill (0,0) circle (0.045);
+    \node[smlbl,left] at (-0.07,0) {$O$};
+    % 两球（竖直位置与转过角位移后的位置）
+    \fill (0,0.8) circle (0.07);
+    \node[smlbl,left] at (-0.1,0.9) {$m_0$};
+    \fill (0,-1.6) circle (0.07);
+    \node[smlbl,below right] at (0.02,-1.62) {$m_0$};
+    \fill (-0.459,0.655) circle (0.07);
+    \node[smlbl,left] at (-0.56,0.74) {$m_0$};
+    \fill (0.918,-1.31) circle (0.07);
+    \node[smlbl,right] at (1.0,-1.38) {$m_0+m$};
+    % 角位移
+    \draw (0,0) ++(-90:0.4) arc (-90:-55:0.4);
+    \node[smlbl] at ($(0,0)+(-72:0.62)$) {$\theta$};
+    % 铅粒与初速度
+    \draw[ax] (-0.95,-1.6) -- (-0.15,-1.6) node[midway,below,smlbl] {$V_0$};
+    \node[smlbl,above left] at (-0.95,-1.6) {$m$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item (1) 质量为 $m_1$ 的小球与质量 $m_2$ 的小球发生非完全弹性碰撞（一维正碰），恢复
+  系数为 $e$，设碰前 $m_1$ 的速度为 $V_{10}$，$m_2$ 的速度为 $0$，求碰后 $m_1$、$m_2$
+  的速度 $V_1$、$V_2$。
+  (2) 若两小球发生完全弹性碰撞，求碰后 $m_1$、$m_2$ 的速度 $V_1$、$V_2$。
+
+  \workslot
+  \workkeep
+\item 如图所示理想气体可逆循环中，$T_1=500\,\mathrm{K}$，$T_2=800\,\mathrm{K}$，求：
+  该循环效率为多少？若一循环吸热 $8000\,\mathrm{J}$，可得多少功？
+  \par\smallskip
+  % 原图：原始截图/phys2017_p1.png
+  \begin{figbox}
+    % 坐标轴
+    \draw[ax] (0,0) -- (4.2,0) node[below] {$V$};
+    \draw[ax] (0,0) -- (0,3.3) node[left] {$P$};
+    % 两个等体过程
+    \draw (1.3,1.5) -- (1.3,2.9);
+    \draw (3.3,2.05) -- (3.3,0.75);
+    % 两个绝热过程
+    \draw (1.3,2.9) .. controls (1.85,2.75) and (2.65,2.35) .. (3.3,2.05);
+    \draw (3.3,0.75) .. controls (2.75,1.1) and (2.0,1.35) .. (1.3,1.5);
+    % 过程方向
+    \draw[ax] (1.3,1.85) -- (1.3,2.12);
+    \draw[ax] (2.3,2.62) -- (2.56,2.44);
+    \draw[ax] (3.3,1.6) -- (3.3,1.33);
+    \draw[ax] (2.5,1.24) -- (2.2,1.37);
+    % 状态温度
+    \node[smlbl,left] at (1.22,2.9) {$T_3$};
+    \node[smlbl,left] at (1.22,1.5) {$T_2$};
+    \node[smlbl,right] at (3.38,2.05) {$T_4$};
+    \node[smlbl,right] at (3.38,0.75) {$T_1$};
+    % 绝热过程标注
+    \node[smlbl] at (2.1,3.02) {绝热};
+    \node[smlbl] at (2.35,0.85) {绝热};
+    % 体积刻度
+    \draw[dashl] (1.3,1.5) -- (1.3,0);
+    \draw[dashl] (3.3,0.75) -- (3.3,0);
+    \node[smlbl,below] at (1.3,0) {$V_1$};
+    \node[smlbl,below] at (3.3,0) {$V_2$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 平行板电容器极板面积为 $S$，两极板间距 $d$（$\sqrt{S}\gg d$），极板间充满两层厚度
+  和介电常数分别为 $d_1$、$\varepsilon_1$ 和 $d_2$、$\varepsilon_2$ 的均匀电介质
+  （$d=d_1+d_2$），电容器上下极板分别带电 $\pm Q$。求：
+  (1) 极板间的电场强度；
+  (2) 介质交界面上极化电荷量；
+  (3) 平行板电容器电容。
+  \par\smallskip
+  % 原图：原始截图/phys2017_p1.png
+  \begin{figbox}
+    % 两极板
+    \draw[line width=1pt] (-1.3,1.1) -- (1.3,1.1);
+    \draw[line width=1pt] (-1.3,-1.1) -- (1.3,-1.1);
+    % 介质分界面
+    \draw[thinl] (-1.3,0.1) -- (1.3,0.1);
+    % 两层介质
+    \node[smlbl] at (0,0.6) {$\varepsilon_1$};
+    \node[smlbl] at (0,-0.5) {$\varepsilon_2$};
+    \draw[dim] (1.45,0.1) -- (1.45,1.1) node[midway,right,smlbl] {$d_1$};
+    \draw[dim] (1.45,-1.1) -- (1.45,0.1) node[midway,right,smlbl] {$d_2$};
+    % 极板电荷
+    \node[smlbl,above right] at (1.3,1.1) {$+Q$};
+    \node[smlbl,below right] at (1.3,-1.1) {$-Q$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 由均匀导线围成的平面正方形线框，线框边长 $2a$，求如图 (1) 和 (2) 两种通电情况下，
+  正方形线框中心 $O$ 点的磁感应强度，已知总电流强度为 $I$。
+  \par\smallskip
+  % 原图：原始截图/phys2017_p2.png
+  \begin{figbox}
+    % (1) 电流沿整个线框环流
+    \draw (-1,1) rectangle (1,-1);
+    \fill (0,0) circle (0.04);
+    \node[smlbl,right] at (0.06,0.02) {$O$};
+    \draw[dashl] (0,0) -- (-1,1);
+    \draw[dashl] (0,0) -- (1,1);
+    \draw[dashl] (0,0) -- (-1,-1);
+    \draw[dashl] (0,0) -- (1,-1);
+    \draw[dashl] (0,0) -- (-1,0);
+    \node[smlbl] at (-0.62,0.16) {$a$};
+    \draw[ax] (-0.25,1) -- (0.15,1);
+    \draw[ax] (1,0.25) -- (1,-0.15);
+    \draw[ax] (0.25,-1) -- (-0.15,-1);
+    \draw[ax] (-1,-0.25) -- (-1,0.15);
+    \node[smlbl,left] at (-1.12,0.4) {$I$};
+    \node[smlbl] at (0,-1.42) {(1)};
+    % (2) 电流从一条对角线的两端馈入
+    \draw (2.2,1) rectangle (4.2,-1);
+    \fill (3.2,0) circle (0.04);
+    \node[smlbl,right] at (3.46,0.0) {$O$};
+    \draw (2.2,-1) -- (4.2,1);
+    \draw[dashl] (2.2,1) -- (4.2,-1);
+    \draw[ax] (2.2,-0.25) -- (2.2,0.15);
+    \draw[ax] (2.9,1) -- (3.3,1);
+    \draw[ax] (3.4,-1) -- (3.8,-1);
+    \draw[ax] (4.2,-0.25) -- (4.2,0.15);
+    \draw[ax] (1.72,-1.48) -- (2.22,-0.98);
+    \node[smlbl,below] at (1.74,-1.56) {$I$};
+    \draw[ax] (4.2,1) -- (4.55,1.28);
+    % 四条边的编号
+    \node[smlbl,left] at (2.1,0.45) {$1$};
+    \node[smlbl] at (2.68,1.16) {$2$};
+    \node[smlbl,right] at (4.28,0.45) {$3$};
+    \node[smlbl] at (3.95,-1.14) {$4$};
+    \node[smlbl] at (3.2,-1.42) {(2)};
+  \end{figbox}
+
+  \workslot
+\end{timu}

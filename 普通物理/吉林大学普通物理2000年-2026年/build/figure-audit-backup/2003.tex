@@ -1,0 +1,187 @@
+% =====================================================================
+%  2003 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2003_p1.png, 原始截图/phys2003_p2.png,
+%            原始截图/phys2003_p3.png
+% =====================================================================
+\yearhead{2003}
+
+\begin{timu}
+
+\item 质量为 $M$、半径为 $R$ 的均质轮子以质心速度 $V_0$、角速度 $\omega_0$
+  沿水平面投射，开始沿表面滑动。设轮子与水平面间摩擦因数为 $\mu$。求：
+  (1) 多长时间滑动停止；(2) 滑动停止时质心速度。
+  \par\smallskip
+  % 原图：原始截图/phys2003_p1.png
+  \begin{figbox}
+    % 水平面（斜线阴影）
+    \draw[wall] (-1.85,-0.22) rectangle (1.55,0);
+    \draw[ground] (-1.85,0) -- (1.55,0);
+    % 均质轮子
+    \draw (0,0.62) circle (0.62);
+    \draw (0,0.62) -- (0.44,1.06);
+    \node[smlbl] at (-0.12,0.78) {$R$};
+    % 质心速度 V0（向右翻滚）
+    \draw[ax] (0,0.62) -- (1.4,0.62);
+    \node[smlbl,right] at (1.42,0.62) {$V_0$};
+    % 角速度 ω0（逆时针）
+    \draw[ax] (0.55,1.32) arc (30:150:0.9);
+    \node[smlbl] at (0.92,1.62) {$\omega_0$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 圆盘上有两正交坐标轴 $(x,y)$，圆盘在地球上以角速度 $\omega$ 绕铅垂轴
+  转动，（假设地球是惯性系 $O-x_0y_0z_0$），一个质量为 $m$ 的小虫以 $V_0$
+  沿着 $x$ 轴无滑地向圆盘边缘爬去，求圆盘施加在小虫上的作用力（在
+  $O-x_0y_0z_0$ 中给出所有分量）。
+  \par\smallskip
+  % 原图：原始截图/phys2003_p1.png
+  \begin{figbox}
+    % 水平圆盘（斜视画成椭圆）
+    \draw (0,0) ellipse (1.35 and 0.5);
+    \fill (0,0) circle (0.03);
+    \node[smlbl] at (-0.26,0.14) {$O$};
+    % 盘上坐标轴 x、y
+    \draw[ax] (0,0) -- (0.24,-1.22);
+    \node[smlbl,below] at (0.26,-1.28) {$x$};
+    \draw[ax] (0,0) -- (1.02,0.72);
+    \node[smlbl,right] at (1.06,0.74) {$y$};
+    % 地面（惯性系）坐标轴 x0、y0
+    \draw[ax] (0,0) -- (-1.05,-0.72);
+    \node[smlbl,below left] at (-1.08,-0.76) {$x_0$};
+    \draw[ax] (0,0) -- (1.35,0);
+    \node[smlbl,right] at (1.38,0.02) {$y_0$};
+    % 铅垂转轴 z0 与角速度 ω
+    \draw[ax] (0,0) -- (0,1.55);
+    \node[smlbl,above] at (0,1.6) {$z_0$};
+    \draw[ax,postaction={decorate},
+      decoration={markings,mark=at position 0.72 with {\arrow{Stealth}}}]
+      (0,1.0) ellipse (0.3 and 0.1);
+    \node[smlbl,right] at (0.36,1.12) {$\omega$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 从地球表面沿着与铅垂线成 $60^{\circ}$ 角的方向发射一物体，初速度
+  $V_0=\sqrt{\dfrac{GM_e}{R_e}}$，其中 $G$ 为万有引力常数，$M_e$ 和 $R_e$
+  是地球质量与半径，忽略阻力及地球自转影响，问物体能上升多高？
+  \par\smallskip
+  % 原图：原始截图/phys2003_p2.png
+  \begin{figbox}
+    % 地球
+    \draw (0,0) circle (1.0);
+    \fill (0,0) circle (0.03);
+    % 发射点处的铅垂线
+    \draw[dashl] (0,1.0) -- (0,2.16);
+    % 初速度 V0（与铅垂线成 60°）
+    \draw[ax] (0,1.0) -- (1.0,1.58);
+    \node[smlbl,right] at (1.03,1.6) {$V_0$};
+    \draw (0,1.7) arc (90:30:0.7);
+    \node[smlbl] at (0.34,1.83) {$60^{\circ}$};
+    % 抛体轨道（虚线，末端为运动方向）
+    \draw[dashl,->] (0,1.0) .. controls (0.62,1.358) and (1.45,1.79) .. (1.0,-0.25);
+    % 远地点矢径 r
+    \draw[thinl] (0,0) -- (0.9,1.3);
+    \node[smlbl] at (0.66,0.5) {$r$};
+    % 地球半径 Re
+    \draw[ax] (0,0) -- (-0.62,-0.78);
+    \node[smlbl,below left] at (-0.66,-0.8) {$R_e$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item (1) 一热机在温度 $T_0$、$T_2$（$T_0<T_2$）之间经历一循环，该循环在
+  $T$--$S$ 图上绘成一半圆，问热机效率多大？(2) 求 $1\,\mathrm{mol}$ 理想
+  气体熵的表达式（两个平衡态之间熵差表达式）。
+  \par\smallskip
+  % 原图：原始截图/phys2003_p2.png
+  \begin{figbox}
+    \draw[ax] (0,0) -- (0,2.45);
+    \draw[ax] (0,0) -- (3.0,0);
+    \node[smlbl,above] at (0,2.5) {$T$};
+    \node[smlbl,right] at (3.05,0) {$S$};
+    % 半圆循环（底边在 T0，顶点在 T2）
+    \draw (0.78,1.0) -- (2.22,1.0);
+    \draw (0.78,1.0) arc (180:0:0.72);
+    % 循环方向（顺时针）
+    \draw[ax] (1.34,1.72) -- (1.62,1.72);
+    \draw[ax] (1.86,1.0) -- (1.46,1.0);
+    % 温度刻度
+    \draw (0,1.0) -- (-0.09,1.0);
+    \node[smlbl,left] at (-0.1,1.0) {$T_0$};
+    \draw (0,1.72) -- (-0.09,1.72);
+    \node[smlbl,left] at (-0.1,1.72) {$T_2$};
+    \draw[dashl] (0,1.72) -- (1.5,1.72);
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 无限长均匀带正电的绝缘圆柱体，半径为 $R$，磁导率 $\mu$，电荷体密度为
+  $\rho$ 的圆柱体外套一同轴无限长金属圆筒，今使圆柱体绕中心轴匀加速转动，
+  角速度 $\omega=\beta t$，外筒静止，求：(1) 金属筒中的感应电动势；
+  (2) 涡旋电场强度；(3) 单位长度圆柱的阻尼力矩。
+  \par\smallskip
+  % 原图：原始截图/phys2003_p2.png
+  \begin{figbox}
+    % 中心轴
+    \draw[dashl] (-2.4,0) -- (2.4,0);
+    % 带电绝缘圆柱（纵向剖视，两端虚线表示无限长）
+    \draw (-1.7,-0.4) rectangle (1.7,0.4);
+    \draw[dashl] (1.7,0.4) -- (2.35,0.4);
+    \draw[dashl] (1.7,-0.4) -- (2.35,-0.4);
+    \draw[dashl] (-2.35,0.4) -- (-1.7,0.4);
+    \draw[dashl] (-2.35,-0.4) -- (-1.7,-0.4);
+    \node[smlbl] at (0.3,0.22) {$\rho$};
+    \node[smlbl] at (-1.4,0.16) {$+$};
+    \node[smlbl] at (-1.15,-0.18) {$+$};
+    \node[smlbl] at (0.95,0.18) {$+$};
+    \node[smlbl] at (1.25,-0.16) {$+$};
+    % 同轴金属圆筒（上下壁）
+    \draw (-1.7,0.82) rectangle (1.7,0.98);
+    \draw (-1.7,-0.98) rectangle (1.7,-0.82);
+    \draw[dashl] (1.7,0.9) -- (2.35,0.9);
+    \draw[dashl] (1.7,-0.9) -- (2.35,-0.9);
+    \draw[dashl] (-2.35,0.9) -- (-1.7,0.9);
+    \draw[dashl] (-2.35,-0.9) -- (-1.7,-0.9);
+    % 半径 R
+    \draw[dim] (-0.62,0) -- (-0.62,0.4);
+    \node[smlbl,right] at (-0.56,0.2) {$R$};
+    % 转动角速度 ω=βt
+    \draw[ax] (-1.61,0) arc (0:-250:0.09 and 0.4);
+    \node[smlbl] at (-1.7,0.58) {$\omega$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 圆柱形电容器由两个长为 $l$ 的同轴金属圆筒构成，内筒半径 $R_1$，
+  外筒半径 $R_3$。在 $R_1<r<R_2$ 区域充满介电常数为 $\varepsilon_1$ 的均匀
+  介质，在 $R_2<r<R_3$ 区域充满介电常数为 $\varepsilon_2$ 的均匀介质。
+  电容器与理想电源 $U$ 相连，$l\gg R_1,R_2,R_3$。求：(1) 两筒间电场强度；
+  (2) 内筒自由电荷量；(3) 介质交界处极化电荷量；(4) 电容 $C$；
+  (5) 将介电常数为 $\varepsilon_1$ 的介质缓慢无摩擦抽出，外力做功和电源做功。
+  \par\smallskip
+  % 原图：原始截图/phys2003_p3.png
+  \begin{figbox}
+    % 同轴圆柱形电容器横截面
+    \draw (0,0) circle (0.55);
+    \draw (0,0) circle (0.95);
+    \draw (0,0) circle (1.35);
+    \node[smlbl] at (0,0.75) {$\varepsilon_1$};
+    \node[smlbl] at (0,1.15) {$\varepsilon_2$};
+    % 半径 R1、R2、R3
+    \draw[ax] (0,0) -- (0.55,0);
+    \node[smlbl,right] at (0.58,0.06) {$R_1$};
+    \draw[ax] (0,0) -- (0,-0.95);
+    \node[smlbl,right] at (0.04,-0.76) {$R_2$};
+    \draw[ax] (0,0) -- (-0.95,-0.95);
+    \node[smlbl,below left] at (-0.92,-0.98) {$R_3$};
+    % 接理想电源 U
+    \draw[thinl] (0.45,0.315) -- (1.75,0.315);
+    \draw[thinl] (1.03,-0.87) -- (1.9,-0.87) -- (1.9,-0.35);
+    \draw (1.75,-0.35) -- (1.75,0.45);
+    \draw (1.9,-0.35) -- (1.9,0.45);
+    \node[smlbl,right] at (1.96,0.02) {$U$};
+  \end{figbox}
+
+  \workslot
+\end{timu}

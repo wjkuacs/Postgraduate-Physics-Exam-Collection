@@ -1,0 +1,219 @@
+% =====================================================================
+%  2014 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2014_p1.png, 原始截图/phys2014_p2.png
+% =====================================================================
+\yearhead{2014}
+
+\begin{timu}
+
+\item 质量为 $m$ 的空间站沿半径为 $R$ 的圆周绕月球运动，为使空间站能在月球上登陆，
+  当空间站运行至轨道 $P$ 点时向前发射一质量为 $m_1$ 的物体来改变空间站的运行速度，
+  从而沿新轨道运动并登陆月球。已知月球半径为 $R_{\text{月}}$，月球质量为 $M_{\text{月}}$。
+  试求 $m_1$ 的发射速度 $V_1$（相对月球参考系）。
+  \par\smallskip
+  % 原图：原始截图/phys2014_p1.png
+  \begin{figbox}
+    % 月球（半径 R_月）与空间站圆轨道（半径 R）
+    \draw (0,0) circle (1.60);
+    \draw (0,0) circle (0.44);
+    \fill (0,0) circle (0.03);
+    \node[smlbl] at (0,-0.20) {月};
+    \draw[ax] (0,0) -- (1.60,0);
+    \node[smlbl,above] at (1.05,0.03) {$R$};
+    \draw[ax] (0,0) -- (205:0.44);
+    \node[smlbl,below left] at (-0.24,-0.26) {$R_{\text{月}}$};
+    % 轨道上的 P 点与空间站 m
+    \fill (0,1.60) circle (0.075);
+    \node[smlbl,below right] at (0.10,1.52) {$P$};
+    \node[smlbl,above left] at (-0.14,1.68) {$m$};
+    % 沿切线向前发射的 m1（相对月球速度 V1）
+    \draw[thinl] (-1.25,1.60) -- (0.40,1.60);
+    \draw (-0.90,1.60) circle (0.10);
+    \node[smlbl,above] at (-0.90,1.84) {$m_1$};
+    \draw[ax] (-1.01,1.60) -- (-1.55,1.60);
+    \node[smlbl,below] at (-1.28,1.54) {$V_1$};
+    % 改变轨道后登陆月球的新轨道
+    \draw[thinl,postaction={decorate},
+          decoration={markings,mark=at position 0.38 with {\arrow{Stealth}}}]
+      (0,1.02) ellipse [x radius=0.15, y radius=0.58];
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 质量为 $m$ 的半径为 $r$ 的均质球在水平面上纯滚动，球心速度 $V_0$，与另一完全
+  相同的静止球对心碰撞，设碰撞时摩擦可忽略，碰撞为弹性。
+  (1) 碰后一段时间，两球纯滚动，求此时两球的球心速度。
+  (2) 此过程系统机械能损失。
+  \par\smallskip
+  % 原图：原始截图/phys2014_p1.png
+  \begin{figbox}
+    % 粗糙水平面
+    \draw[ground] (-2.00,0) -- (1.20,0);
+    \foreach \x in {-1.95,-1.78,...,1.15} {\draw[thinl] (\x,0) -- ++(-0.09,-0.10);}
+    % 两个相同的球（半径 r），左球以 V0 纯滚动，右球静止
+    \draw (-1.10,0.55) circle (0.55);
+    \draw (0.00,0.55) circle (0.55);
+    \fill (-1.10,0.55) circle (0.03);
+    \fill (0.00,0.55) circle (0.03);
+    % 半径 r
+    \draw[ax] (-1.10,0.55) -- ++(62:0.55);
+    \node[smlbl,right] at (-0.95,0.74) {$r$};
+    % 球心速度 V0
+    \draw[ax] (-1.10,0.55) -- (-0.64,0.55);
+    \node[smlbl,below] at (-0.87,0.44) {$V_0$};
+    % 角速度 ω0
+    \draw[ax] (-1.10,0.55) ++(152:0.66) arc (152:38:0.66);
+    \node[smlbl,above] at (-1.10,1.28) {$\omega_0$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 一摆长 $l$、摆锤质量为 $m$ 的单摆悬挂于火车顶上，当火车以加速度 $a_0$ 行驶时，
+  (1) 试求单摆平衡时，摆线与竖直线之间的夹角 $\theta_0$。
+  (2) 将摆锤偏离平衡位置少许后释放，求振动周期。
+  \par\smallskip
+  % 原图：原始截图/phys2014_p1.png
+  \begin{figbox}
+    % 火车顶（固定面）
+    \draw[wall] (-1.15,1.50) rectangle (1.15,1.36);
+    \draw[line width=0.8pt] (-1.15,1.36) -- (1.15,1.36);
+    % 悬点、摆线与竖直参考线
+    \fill (0.45,1.36) circle (0.04);
+    \draw[line width=0.8pt] (0.45,1.36) -- (-0.15,0.10);
+    \draw[dashl] (0.45,1.36) -- (0.45,-0.05);
+    % 平衡时摆角 θ0
+    \draw (0.45,1.01) arc (270:244:0.35);
+    \node[smlbl] at (0.10,1.06) {$\theta_0$};
+    % 摆锤
+    \fill (-0.15,0.10) circle (0.075);
+    \node[smlbl,below left] at (-0.26,0.00) {$m$};
+    % 受力：重力 mg、惯性力 -ma0、绳张力 T
+    \draw[ax] (-0.15,0.10) -- (-0.15,-0.50);
+    \node[smlbl,right] at (-0.08,-0.42) {$mg$};
+    \draw[ax] (-0.15,0.10) -- (-0.72,0.10);
+    \node[smlbl,above] at (-0.50,0.15) {$-ma_0$};
+    \draw[ax] (-0.15,0.10) -- (0.04,0.49);
+    \node[smlbl,right] at (0.12,0.40) {$T$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 质量 $3.2\,\mathrm{g}$ 的氧气（刚性双原子分子理想气体）从初态 $a$
+  （$P_1=1\,\mathrm{atm}$，$V_1=1\,\mathrm{L}$）出发，经等体过程到 $b$
+  （$P_2=2\,\mathrm{atm}$）再经等压过程到 $c$（$V_2=2\,\mathrm{L}$）又绝热过程到 $d$，
+  $d$ 的温度与 $a$ 相同，经等温过程回到 $a$，构成循环。取
+  $1\,\mathrm{atm}=10^{5}\,\mathrm{Pa}$，$R=8.31\,\mathrm{J/(mol\cdot K)}$，
+  $\ln 64=4.16$。求：
+  (1) 循环过程效率；
+  (2) 在温熵图中画出循环形状；
+  (3) $d\to a\to b\to c$ 过程的熵变 $\Delta S$。
+  \par\smallskip
+  % 原图：原始截图/phys2014_p1.png
+  \begin{figbox}
+    % 坐标轴
+    \draw[ax] (0,0) -- (3.75,0) node[below right] {$V$};
+    \draw[ax] (0,0) -- (0,3.05) node[left] {$P$};
+    % a->b 等体升压
+    \draw[ax] (1.15,1.30) -- (1.15,2.55);
+    % b->c 等压膨胀
+    \draw[ax] (1.15,2.55) -- (2.60,2.55);
+    % c->d 绝热膨胀
+    \draw[postaction={decorate},
+          decoration={markings,mark=at position 0.62 with {\arrow{Stealth}}}]
+      (2.60,2.55) .. controls (3.00,1.90) and (3.24,1.05) .. (3.42,0.44);
+    % d->a 等温压缩（PV = 常量）
+    \draw[postaction={decorate},
+          decoration={markings,mark=at position 0.45 with {\arrow{Stealth}}}]
+      (3.42,0.44) .. controls (2.60,0.62) and (1.70,0.96) .. (1.15,1.30);
+    % 状态点
+    \fill (1.15,1.30) circle (0.045);
+    \node[smlbl,below left] at (1.12,1.25) {$a$};
+    \fill (1.15,2.55) circle (0.045);
+    \node[smlbl,above left] at (1.12,2.61) {$b$};
+    \fill (2.60,2.55) circle (0.045);
+    \node[smlbl,above right] at (2.64,2.61) {$c$};
+    \fill (3.42,0.44) circle (0.045);
+    \node[smlbl,right] at (3.47,0.44) {$d$};
+    % 辅助虚线
+    \draw[dashl] (1.15,0) -- (1.15,2.55);
+    \draw[dashl] (0,2.55) -- (1.15,2.55);
+    \draw[dashl] (0,1.30) -- (1.15,1.30);
+    \draw[dashl] (2.60,0) -- (2.60,2.55);
+    % 坐标刻度
+    \node[smlbl,below] at (1.15,-0.10) {$V_1$};
+    \node[smlbl,below] at (2.60,-0.10) {$V_2$};
+    \node[smlbl,left] at (-0.08,1.30) {$P_1$};
+    \node[smlbl,left] at (-0.08,2.55) {$P_2$};
+  \end{figbox}
+
+\newpage
+  \workslot
+  \workkeep
+\item 半径为 $R$ 的导体球带电 $Q$（$Q>0$），被半径为 $R_1$ 和 $R_2$ 的两层介质球包围，
+  两介质的介电常数分别为 $\varepsilon_1$ 和 $\varepsilon_2$，求：
+  (1) 空间各处的电场强度；
+  (2) 导体球表面（$r=R$）的总电荷量；
+  (3) 导体球电势；
+  (4) 若导体球接地，导体球的电量是多少？（忽略导线影响，大地距导体球很远）
+  \par\smallskip
+  % 原图：原始截图/phys2014_p2.png
+  \begin{figbox}
+    % 导体球（半径 R）与两层介质（R1、R2）
+    \draw (0,0) circle (1.30);
+    \draw (0,0) circle (0.92);
+    \draw[line width=0.9pt] (0,0) circle (0.54);
+    \fill (0,0) circle (0.03);
+    \node[smlbl,above left] at (0.08,0.13) {$O$};
+    \node[smlbl] at (-0.28,-0.24) {$Q$};
+    % 半径标注
+    \draw[ax] (0,0) -- (28:0.54);
+    \node[smlbl,right] at (0.50,0.22) {$R$};
+    \draw[ax] (0,0) -- (-72:0.92);
+    \node[smlbl,below right] at (0.30,-0.90) {$R_1$};
+    \draw[ax] (0,0) -- (146:1.30);
+    \node[smlbl,above left] at (-1.12,0.80) {$R_2$};
+    % 两层介质
+    \node[smlbl] at (-0.74,-0.30) {$\varepsilon_1$};
+    \node[smlbl] at (0.62,0.98) {$\varepsilon_2$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 半径为 $R$ 的无限长直圆筒均匀带电，沿轴线单位长度带电为 $\lambda$，一个外力矩使
+  圆筒以恒定角加速度 $\beta$ 绕轴线逆时针转动，求：
+  (1) 涡旋电场的分布；
+  (2) 沿圆筒轴线单位长度圆筒的磁矩；
+  (3) 若将长 $2R$、表面绝缘的金属棒在垂直于圆筒轴线的平面内与圆筒面相切放置，
+  则棒上的感应电动势为多少？
+  (4) 若将内阻为 $r_0$ 的安培计接在棒两端，安培计读数为多少？
+  \par\smallskip
+  % 原图：原始截图/phys2014_p2.png
+  \begin{figbox}
+    % 圆筒侧视图
+    \draw (-2.48,0.12) -- (-2.48,0.92);
+    \draw (-2.06,0.12) -- (-2.06,0.92);
+    \draw (-2.48,0.92) .. controls (-2.48,1.06) and (-2.06,1.06) .. (-2.06,0.92);
+    \draw (-2.48,0.12) .. controls (-2.48,-0.02) and (-2.06,-0.02) .. (-2.06,0.12);
+    \fill[pattern=north east lines,pattern color=black!40]
+      (-2.48,0.10) rectangle (-2.06,0.94);
+    % 横截面：圆筒（半径 R）与相切的金属棒（长 2R）
+    \draw (0.30,0.30) circle (0.80);
+    \fill (0.30,0.30) circle (0.035);
+    \node[smlbl,above left] at (0.26,0.34) {$O$};
+    \draw[ax] (0.30,0.30) -- ++(35:0.80);
+    \node[smlbl,right] at (0.66,0.42) {$R$};
+    \draw[line width=1.4pt] (-0.50,-0.50) -- (1.10,-0.50);
+    \draw[dashl] (0.30,0.30) -- (-0.50,-0.50);
+    \draw[dashl] (0.30,0.30) -- (1.10,-0.50);
+    \draw[dashl] (0.30,0.30) -- (0.30,-0.50);
+    \draw[dashl] (-0.50,-0.50) -- (-0.50,-0.86);
+    \draw[dashl] (1.10,-0.50) -- (1.10,-0.86);
+    \draw[dim] (-0.50,-0.80) -- (1.10,-0.80);
+    \node[smlbl,below] at (0.30,-0.84) {$2R$};
+    % 绕轴线逆时针转动的角加速度 β
+    \draw[ax] (0.30,0.30) ++(95:1.02) arc (95:143:1.02);
+    \node[smlbl] at (-0.42,1.20) {$\beta$};
+  \end{figbox}
+
+  \workslot
+\end{timu}

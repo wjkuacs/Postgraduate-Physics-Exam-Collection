@@ -1,0 +1,203 @@
+% =====================================================================
+%  2010 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2010_p1.png, 原始截图/phys2010_p2.png,
+%            原始截图/phys2010_p3.png
+% =====================================================================
+\yearhead{2010}
+
+\begin{timu}
+
+\item 边长比为 $3:4:5$ 的斜面固定在转盘上，一小木块（质点）静止在斜面上，斜面与
+  木块间摩擦因数为 $\mu$。求此木块能保持在离转盘中心的水平距离为 $r$ 处、相对
+  转盘不动时的最小转动角速度 $\omega$。
+  \par\smallskip
+  % 原图：原始截图/phys2010_p1.png
+  \begin{figbox}
+    % 3:4:5 斜面：直角在左下，倾角 \theta 在右下
+    \draw (0,0) -- (0,2.4) -- (3.2,0) -- cycle;
+    \node[lbl,left] at (-0.06,1.2) {$3$};
+    \node[lbl,below] at (1.6,-0.04) {$4$};
+    \draw (2.65,0) arc (180:143.13:0.55);
+    \node[smlbl] at (2.46,0.25) {$\theta$};
+    % 木块（质点）
+    \fill (1.6,1.2) circle (0.055);
+    % 重力
+    \draw[ax] (1.6,1.13) -- (1.6,0.34);
+    \node[lbl,left] at (1.56,0.54) {$mg$};
+    % 惯性离心力（水平向左，其沿斜面分量向上）
+    \draw[ax] (1.53,1.2) -- (0.45,1.2);
+    \node[lbl,below] at (0.95,1.15) {$F_{\text{惯}}$};
+    % 摩擦力（沿斜面向上）
+    \draw[ax] (1.67,1.30) -- (0.91,1.87);
+    \node[lbl] at (1.36,1.80) {$f$};
+    % 支持力（垂直斜面向外）
+    \draw[ax] (1.66,1.28) -- (2.20,2.00);
+    \node[lbl,right] at (2.20,2.01) {$F_N$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 在光滑水平面上，两质量分别为 $m_1$ 和 $m_2$ 的小球（质点）用长为 $l$ 的
+  轻线相连，开始时线正好拉直，$m_1$ 和 $m_2$ 相对光滑水平面速度为 $v_1$ 和
+  $v_2$（$v_1>v_2$），方向相同且垂直于连线。求：
+  (1) 系统相对质心的角动量多大？
+  (2) 线中张力多大？
+  \par\smallskip
+  % 原图：原始截图/phys2010_p1.png
+  \begin{figbox}
+    % 轻线（沿 x 方向）；x 轴由 $m_2$ 处指向 $m_1$
+    \draw (0,0) -- (0,2.4);
+    \draw[ax] (0,2.4) -- (0,2.95);
+    \node[lbl,anchor=south west] at (0.05,3.0) {$x$};
+    % 两球与质心
+    \fill (0,0) circle (0.06);
+    \fill (0,1.2) circle (0.045);
+    \fill (0,2.4) circle (0.06);
+    \node[lbl,left] at (-0.1,0) {$m_2$};
+    \node[smlbl,left] at (-0.1,1.2) {$C$};
+    \node[lbl,left] at (-0.1,2.4) {$m_1$};
+    \node[smlbl,below] at (0,-0.06) {$O$};
+    % 速度（垂直于连线，同向）
+    \draw[ax] (0.06,2.4) -- (1.05,2.4) node[lbl,right] {$v_1$};
+    \draw[ax] (0.06,0) -- (1.05,0) node[lbl,right] {$v_2$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 在粗糙的水平面上，半径为 $R$、质量为 $m$ 的均匀圆盘绕过其中心且与盘面
+  垂直的竖直轴转动。已知圆盘初始角速度 $\omega_0$，圆盘与水平面摩擦因数为
+  $\mu$，忽略转轴处摩擦，问多长时间圆盘静止。
+  \par\smallskip
+  % 原图：原始截图/phys2010_p1.png
+  \begin{figbox}
+    \draw (0,0) circle (1.05);
+    \fill (0,0) circle (0.045);
+    \node[smlbl,below left] at (-0.08,-0.08) {$O$};
+    \draw[ax] (0,0) -- (0.74,0.74);
+    \node[smlbl,above left] at (0.42,0.40) {$R$};
+    \node[smlbl] at (0,0.36) {$m$};
+    \draw[ax] (0.45,0.86) arc (25:155:0.55);
+    \node[smlbl,above] at (0,1.55) {$\omega_0$};
+    \draw[thinl] (-1.4,-1.25) -- (1.4,-1.25);
+    \foreach \x in {-1.2,-0.8,...,1.2}
+      \draw[thinl] (\x,-1.25) -- ++(-0.15,-0.15);
+    \node[smlbl,below] at (0,-1.45) {粗糙水平面};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 证明两条绝热线不相交。
+
+  \workslot
+  \workkeep
+\item $1\,\mathrm{mol}$ 刚性双原子分子理想气体进行如图的可逆循环，其中 $a$ 是
+  等压过程，$b$ 是等体过程，$c$ 是绝热过程。状态 $\mathrm{I}$ 为
+  $(V_0,\,400\,\mathrm{K})$，状态 $\mathrm{III}$ 为 $(2V_0,\,300\,\mathrm{K})$，
+  求：
+  (1) 循环效率 $\eta$；
+  (2) 由 $\mathrm{I}\to\mathrm{II}\to\mathrm{III}$ 的内能变化
+      $\Delta U_{\mathrm{I}\to\mathrm{II}\to\mathrm{III}}$
+      （$R=8.31\,\mathrm{J\cdot mol^{-1}\cdot K^{-1}}$）；
+  (3) 由 $\mathrm{I}\to\mathrm{II}\to\mathrm{III}$ 的熵变
+      $\Delta S_{\mathrm{I}\to\mathrm{II}\to\mathrm{III}}$。
+  \par\smallskip
+  % 原图：原始截图/phys2010_p2.png
+  \begin{figbox}
+    % 坐标轴
+    \draw[ax] (0,0) -- (4.5,0) node[lbl,right] {$V$};
+    \draw[ax] (0,0) -- (0,3.2) node[lbl,above] {$p$};
+    % a 等压 I->II
+    \draw[postaction={decorate},
+      decoration={markings,mark=at position 0.55 with {\arrow{>}}}]
+      (1.2,2.2) -- (2.4,2.2);
+    % b 等体 II->III
+    \draw[postaction={decorate},
+      decoration={markings,mark=at position 0.5 with {\arrow{>}}}]
+      (2.4,2.2) -- (2.4,0.825);
+    % c 绝热 III->I
+    \draw[postaction={decorate},
+      decoration={markings,mark=at position 0.45 with {\arrow{>}}}]
+      (2.4,0.825) .. controls (1.95,1.0) and (1.45,1.62) .. (1.2,2.2);
+    % 状态点
+    \fill (1.2,2.2) circle (0.05);
+    \fill (2.4,2.2) circle (0.05);
+    \fill (2.4,0.825) circle (0.05);
+    \node[lbl,above left=-1pt] at (1.18,2.22) {$\mathrm{I}$};
+    \node[lbl,above right=-1pt] at (2.42,2.22) {$\mathrm{II}$};
+    \node[lbl,right] at (2.46,0.825) {$\mathrm{III}$};
+    % 过程标注
+    \node[smlbl,above] at (1.8,2.24) {$a$};
+    \node[smlbl,right] at (2.46,1.5) {$b$};
+    \node[smlbl,left] at (1.55,1.2) {$c$};
+    % 体积刻度
+    \draw[dashl] (1.2,2.2) -- (1.2,0);
+    \draw (1.2,0) -- (1.2,-0.06);
+    \draw (2.4,0) -- (2.4,-0.06);
+    \node[smlbl,below] at (1.2,-0.08) {$V_0$};
+    \node[smlbl,below] at (2.4,-0.08) {$2V_0$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 平行板电容器由面积为 $S$、间距为 $d$ 的两正方形平板构成，电容器与理想
+  电源 $U$ 相连。将一面积与极板面积相同、厚度为 $\dfrac{d}{2}$ 的、介电常数为
+  $\varepsilon$ 的均匀电介质板\textsf{【不清】}的插入电容器，求：
+  (1) 插入电介质后，极板间电场强度分布；
+  (2) 插入电介质后，介质表面极化电荷面密度；
+  (3) 插入电介质前后，电容器能量变化；
+  (4) 插入电介质过程中，电源做的功；
+  (5) 插入电介质过程中，作用在介质上外力大小。
+  \par\smallskip
+  % 原图：原始截图/phys2010_p2.png
+  \begin{figbox}
+    % 平行板与半厚度介质板的插入方向
+    \draw[line width=1.1pt] (-1.65,0.65) -- (1.65,0.65);
+    \draw[line width=1.1pt] (-1.65,-0.65) -- (1.65,-0.65);
+    \draw[pattern=north east lines] (-1.35,-0.30) rectangle (0.05,0.30);
+    \node[smlbl] at (-0.65,0) {$\varepsilon$};
+    \draw[dim] (1.38,-0.65) -- (1.38,0.65);
+    \node[smlbl,right] at (1.43,0) {$d$};
+    \draw[dim] (-1.50,-0.65) -- (-1.50,-0.30);
+    \node[smlbl,left] at (-1.56,-0.48) {$d/2$};
+    \draw[ax] (-2.05,0) -- (-1.42,0);
+    \node[smlbl,above] at (-1.78,0.03) {插入};
+    % 电容器连接电源
+    \draw (1.65,0.65) -- (2.25,0.65) -- (2.25,0.13);
+    \draw (1.65,-0.65) -- (2.25,-0.65) -- (2.25,-0.08);
+    \draw[line width=1pt] (2.08,0.13) -- (2.42,0.13);
+    \draw[line width=1.6pt] (2.14,-0.08) -- (2.36,-0.08);
+    \node[smlbl,right] at (2.44,0.03) {$U$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 长直导线中有电流 $I$，在其一旁有长为 $L$ 的金属棒，金属棒绕其一端 $O$
+  在平面内以角速度 $\omega$ 顺时针匀速转动，$O$ 点与导线距离为 $a$。设长直
+  导线在金属棒旋转平面内，求：
+  (1) 当金属棒旋转至与导线平行时（$OA$ 处），棒内感应电动势；
+  (2) 当金属棒旋转至与导线垂直时（$OB$ 处），棒内感应电动势。
+  \par\smallskip
+  % 原图：原始截图/phys2010_p3.png
+  \begin{figbox}
+    % 长直导线及其磁场所在平面
+    \draw[ax] (-1.45,-1.25) -- (-1.45,1.35);
+    \node[smlbl,left] at (-1.55,0.95) {$I$};
+    \fill (0,0) circle (0.04);
+    \node[smlbl,below] at (0,-0.08) {$O$};
+    \draw[dim] (-1.45,-0.36) -- (0,-0.36);
+    \node[smlbl,below] at (-0.72,-0.39) {$a$};
+    % 杆的转动范围和两个特定位置
+    \draw[dashl] (0,0) -- (0,1.55);
+    \draw[dashl] (0,0) -- (1.6,0);
+    \draw[line width=1pt] (0,0) -- (0,1.35);
+    \node[smlbl,left] at (-0.08,1.26) {$A$};
+    \draw[thinl] (0,0) -- (1.35,0);
+    \node[smlbl,below] at (1.20,-0.06) {$B$};
+    \draw[dim] (0.12,0.12) -- (1.30,0.12);
+    \node[smlbl,above] at (0.72,0.14) {$L$};
+    \draw[ax] (0.45,0.18) arc (22:88:0.48);
+    \node[smlbl] at (0.72,0.62) {$\omega$};
+  \end{figbox}
+
+  \workslot
+\end{timu}

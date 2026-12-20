@@ -1,0 +1,141 @@
+% =====================================================================
+%  2023 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2023_p1.png, 原始截图/phys2023_p2.png
+% =====================================================================
+\yearhead{2023}
+
+\begin{timu}
+
+\item 圆盘绕其竖直的对称轴以恒定角速度 $\omega$ 旋转，圆盘沿径向有一个光滑槽，
+  槽内有质量为 $m$ 的质点以初速度 $v_0$ 从盘心 $O$ 开始沿径向向外运动，求：
+  (1) 质点到达图示位置（即 $y=y_1$）时相对圆盘的速度 $v_r$；
+  (2) 质点到达该处所用的时间 $t$；
+  (3) 质点在该点所受槽壁对它的侧向作用力 $F_N$。
+  \par\smallskip
+  % 原图：原始截图/phys2023_p1.png
+  \begin{figbox}
+    % 水平圆盘（斜视）
+    \draw[line width=0.8pt] (0,0) ellipse (1.15 and 0.55);
+    \fill (0,0) circle (0.03);
+    \node[smlbl,below left] at (-0.06,-0.04) {$O$};
+    % 竖直转轴与角速度 omega
+    \draw[ax] (0,-0.7) -- (0,1.05);
+    \draw[ax] (0.18,0.98) arc (20:160:0.24);
+    \node[smlbl] at (0.44,1.06) {$\omega$};
+    \node[smlbl,above] at (0,1.15) {$z$};
+    \draw[thinl] (0.08,-0.045) -- (1.10,-0.045);
+    \draw[thinl] (0.08,0.045) -- (1.10,0.045);
+    % 沿径向的光滑槽，质点 m 距圆心 y
+    \draw[ax] (0,0) -- (1.75,0);
+    \node[smlbl,right] at (1.78,0) {$y$};
+    \fill (0.62,0) circle (0.045);
+    \node[smlbl,below] at (0.62,-0.12) {$m$};
+    \node[smlbl,above] at (0.62,0.08) {$y_1$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 质量为 $M$ 的物体静止于劲度系数为 $k$ 的弹簧上，另一质量为 $m$ 的物体从距
+  $M$ 高度为 $h$ 的位置自由落体，与 $M$ 发生完全非弹性碰撞，求：
+  (1) 碰撞刚结束时两物体的共同速度 $v$；
+  (2) 碰撞后振动过程中弹簧基座对地面的最大压力 $F_{N\max}$。
+  \par\smallskip
+  % 原图：对照原卷：../普物/2023（647）.pdf，第1页
+  \begin{figbox}
+    \draw[ground] (-1.5,0) -- (1.5,0);
+    \draw[thinl] (-1.1,0.12) -- (1.1,0.12);
+    \draw[thinl,decorate,decoration={zigzag,amplitude=1mm,segment length=2mm}]
+      (0,0.12) -- (0,1.0);
+    \draw[line width=0.8pt] (-0.45,1.0) rectangle (0.45,1.35);
+    \node[smlbl] at (0,1.18) {$M$};
+    \draw[dim] (1.05,1.35) -- (1.05,2.05) node[midway,right,smlbl] {$h$};
+    \fill (0,2.05) circle (0.06);
+    \node[smlbl,right] at (0.1,2.08) {$m$};
+    \draw[ax] (0.24,1.96) -- (0.24,1.53);
+    \node[smlbl,right] at (0.28,1.75) {$v$};
+    \node[smlbl,right] at (0.12,0.53) {$k$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 一由长为 $L$（$L=4R$）的轻质细刚性杆与两端固连的半径为 $R$ 的均质刚性球体
+  组成的系统，水平放置在光滑水平桌面上。已知两球体质量分别为 $m_1$ 与 $m_2$，现给
+  系统施加一沿水平方向垂直于杆的瞬时冲量 $I$。试求：
+  (1) 冲量作用在何处时，刚性体在平面内仅发生平动而不发生转动；
+  (2) 若冲量作用在杆的端点处，求碰撞后系统的质心速度 $v_C$ 及绕质心转动的角速度 $\omega$。
+  \par\smallskip
+  % 原图：对照原卷：../普物/2023（647）.pdf，第1页
+  \begin{figbox}
+    \draw[line width=0.9pt] (-1.2,0) -- (1.2,0);
+    \draw (-1.2,0) circle (0.42);
+    \draw (1.2,0) circle (0.42);
+    \node[smlbl] at (-1.2,0) {$m_1$};
+    \node[smlbl] at (1.2,0) {$m_2$};
+    \draw[ax] (-1.4,0.55) -- (-1.0,0.55) node[right,smlbl] {$I$};
+    \draw[dim] (-1.2,-0.62) -- (1.2,-0.62) node[midway,below,smlbl] {$L=4R$};
+    \draw[thinl] (-1.2,0) -- (-1.56,0.22);
+    \node[smlbl,left] at (-1.49,0.28) {$R$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 氢分子有仲氢与正氢之分。正氢的两个质子自旋相互平行，对应自旋三重态；仲氢
+  的两个质子自旋反平行，对应自旋单态。已知液氢温度 $T_1=20\,\mathrm{K}$ 时氢气处于
+  基态，完全由仲氢组成；室温 $T_2=300\,\mathrm{K}$ 时，氢气分子中正氢与仲氢达到平衡
+  配比。现将处于液氢温度下的 $1\,\mathrm{mol}$ 仲氢气体缓慢、无摩擦、等压地加热到
+  室温，使氢气分子完全转换为平衡态的正常氢气混合物。试求：
+  (1) 氢气由单一仲氢自旋态转化为室温平衡态自旋混合物在等压过程中的熵变 $\Delta S$；
+  (2) 在此加热转化过程中，气体从外界吸收的总热量 $Q$ 改变了多少。
+
+  \workslot
+  \workkeep
+\item 一平行板电容器两极板面积均为 $S$，极板间距为 $d$，其间充满两部分均匀电介质：
+  相对介电常数为 $\varepsilon_{r1}$ 的介质与极板接触面积为 $S_1$；相对介电常数为
+  $\varepsilon_{r2}$ 的介质与极板接触面积为 $S_2$（$S_1+S_2=S$）。若电容器与电压为 $U$
+  的理想电源相连，试求：
+  (1) 电容器的总电容 $C$；
+  (2) 极板间各介质区域中电场强度 $E$ 与电位移矢量 $D$ 的分布；
+  (3) 两介质表面极化电荷面密度的分布。
+  \par\smallskip
+  % 原图：原始截图/phys2023_p2.png
+  \begin{figbox}
+    % 平行板电容器：两极板间并排充以两种介质
+    \draw[line width=0.9pt] (-1.7,1.25) -- (1.3,1.25);
+    \draw[line width=0.9pt] (-1.7,0) -- (1.3,0);
+    \draw[thinl] (-0.2,0) -- (-0.2,1.25);
+    \node[smlbl] at (-0.95,0.62) {$\varepsilon_{r1}$};
+    \node[smlbl] at (0.55,0.62) {$\varepsilon_{r2}$};
+    \node[smlbl,below] at (-0.95,-0.05) {$S_1$};
+    \node[smlbl,below] at (0.55,-0.05) {$S_2$};
+    \node[smlbl,left] at (-1.7,0.62) {$d$};
+    % 外接理想电源 U
+    \draw[thinl] (1.3,1.25) -- (2.0,1.25) -- (2.0,0.85);
+    \draw[thinl] (1.3,0) -- (2.0,0) -- (2.0,0.45);
+    \draw[line width=0.9pt] (1.72,0.85) -- (2.28,0.85);
+    \draw[line width=0.9pt] (1.84,0.45) -- (2.16,0.45);
+    \node[smlbl,right] at (2.32,0.65) {$U$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 根据原子结构的经典模型，原子里的电子绕原子核作匀速圆周运动。试求：
+  (1) 若电子质量为 $m$、电荷量为 $e$，求电子绕原子核作圆周运动所产生的磁偶极矩
+      $\vec{\mu}$ 与轨道角动量 $\vec{L}$ 的比值；
+  (2) 若加上磁感应强度为 $B$ 的均匀外磁场，磁场方向与电子轨道角动量 $\vec{L}$ 的
+      夹角为 $\theta$，求电子绕原子核作圆周运动的轨道平面绕磁场发生进动的角速度
+      $\omega_p$。
+  \par\smallskip
+  % 原图：对照原卷：../普物/2023（647）.pdf，第2页
+  \begin{figbox}
+    \draw[ax] (0,0) -- (0,2.1) node[above,smlbl] {$z\,(B)$};
+    \draw[ax] (0,0) -- (2.0,0) node[right,smlbl] {$x$};
+    \draw[ax] (0,0) -- (-1.0,-0.8) node[below left,smlbl] {$y$};
+    \draw[ax] (0,0) -- (0.85,1.45) node[above right,smlbl] {$L$};
+    \draw[thinl] (0,0.7) arc (90:60:0.7);
+    \node[smlbl] at (0.28,0.95) {$\theta$};
+    \draw[ax] (0.7,1.28) arc (60:20:0.75 and 0.3);
+    \node[smlbl,right] at (1.25,1.0) {$\omega_p$};
+  \end{figbox}
+
+  \workslot
+\end{timu}

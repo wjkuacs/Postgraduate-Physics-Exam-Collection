@@ -1,0 +1,143 @@
+% =====================================================================
+%  2017 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2017_p1.png, 原始截图/phys2017_p2.png
+% =====================================================================
+\yearhead{2017}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+  \begin{enumerate}[topsep=0pt]
+    \item 倾角为 $\theta$ 的斜面上有一小物块，小物块沿斜面向下作匀速直线运动，求小物块
+    与斜面之间的摩擦因数。
+    \item 将斜面固定在以角速度 $\omega$ 转动的转盘上，某时刻小物块距转轴的水平距离为 $R$、
+    速度沿斜面向下、大小为 $V$，求小物块所受惯性力大小和方向。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+在一根长为 $3l$ 的轻杆上打个小孔，孔离一端距离为 $l$，再在杆两端各系一质量为
+  $m_0$ 的小球，然后通过此孔将杆悬挂在光滑水平轴 $O$ 上，开始时杆静止，一质量为 $m$
+  的铅粒以 $V_0$ 的水平速度射入下端小球并嵌在其中，若铅粒相对小球静止时杆的角位移可
+  忽略，求杆以后的最大摆角。
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+  \begin{enumerate}[topsep=0pt]
+    \item 质量为 $m_1$ 的小球与质量 $m_2$ 的小球发生非完全弹性碰撞（一维正碰），恢复
+    系数为 $e$，设碰前 $m_1$ 的速度为 $V_{10}$，$m_2$ 的速度为 $0$，求碰后 $m_1$、$m_2$
+    的速度 $V_1$、$V_2$。
+    \item 若两小球发生完全弹性碰撞，求碰后 $m_1$、$m_2$ 的速度 $V_1$、$V_2$。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+如图所示理想气体可逆循环中，$T_1=500\,\mathrm{K}$，$T_2=800\,\mathrm{K}$，求：
+  该循环效率为多少？若一循环吸热 $8000\,\mathrm{J}$，可得多少功？
+  \par\smallskip
+  % 原图：原始截图/phys2017_p1.png
+  \begin{figbox}
+    % 坐标轴
+    \draw[ax] (0,0) -- (3.55,0) node[right,smlbl] {$V$};
+    \draw[ax] (0,0) -- (0,3.05) node[above,smlbl] {$p$};
+    \node[smlbl,below left] at (0,0) {$O$};
+    % 奥托循环（两等体 + 两严格下凸绝热线 gamma=1.4）
+    \coordinate (P2) at (1.20,1.55);
+    \coordinate (P3) at (1.20,2.70);
+    \coordinate (P4) at (2.40,1.023);
+    \coordinate (P1) at (2.40,0.587);
+    % 2->3 等体吸热
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.52 with {\arrow{Stealth}}}]
+      (P2) -- (P3);
+    % 3->4 绝热膨胀（严格下凸）
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.52 with {\arrow{Stealth}}}]
+      plot[domain=1.20:2.40,samples=40] (\x,{2.70*pow(1.20/\x,1.4)});
+    % 4->1 等体放热
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+      (P4) -- (P1);
+    % 1->2 绝热压缩（严格下凸）
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.52 with {\arrow{Stealth}}}]
+      plot[domain=2.40:1.20,samples=40] (\x,{1.55*pow(1.20/\x,1.4)});
+    % 体积投影与刻度
+    \draw[dashl] (P2) -- (1.20,0);
+    \draw[dashl] (P1) -- (2.40,0);
+    \node[smlbl,below] at (1.20,-0.06) {$V_1$};
+    \node[smlbl,below] at (2.40,-0.06) {$V_2$};
+    % 状态点与温度标注
+    \foreach \pt in {P1,P2,P3,P4} \fill (\pt) circle (0.04);
+    \node[smlbl,left] at (1.14,2.70) {$T_3$};
+    \node[smlbl,left] at (1.14,1.55) {$T_2$};
+    \node[smlbl,right] at (2.46,1.05) {$T_4$};
+    \node[smlbl,right] at (2.46,0.56) {$T_1$};
+    % 绝热过程标注
+    \node[smlbl,above right] at (1.82,1.65) {绝热};
+    \node[smlbl,below] at (1.82,0.76) {绝热};
+  \end{figbox}
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+平行板电容器极板面积为 $S$，两极板间距 $d$（$\sqrt{S}\gg d$），极板间充满两层厚度
+  和介电常数分别为 $d_1$、$\varepsilon_1$ 和 $d_2$、$\varepsilon_2$ 的均匀电介质
+  （$d=d_1+d_2$），电容器上下极板分别带电 $\pm Q$。求：
+  \begin{enumerate}
+    \item 极板间的电场强度；
+    \item 介质交界面上极化电荷量；
+    \item 平行板电容器电容。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+由均匀导线围成的平面正方形线框，线框边长 $2a$，求如图 (1) 和 (2) 两种通电情况下，
+  正方形线框中心 $O$ 点的磁感应强度，已知总电流强度为 $I$。
+  \par\smallskip
+  % 原图：原始截图/phys2017_p2.png
+  \begin{figbox}
+    % (1) 电流沿整个线框顺时针环流
+    \begin{scope}
+      \draw[line width=0.8pt,postaction={decorate},
+        decoration={markings,
+          mark=at position 0.125 with {\arrow{Stealth}},
+          mark=at position 0.375 with {\arrow{Stealth}},
+          mark=at position 0.625 with {\arrow{Stealth}},
+          mark=at position 0.875 with {\arrow{Stealth}}}]
+        (-0.95,0.95) -- (0.95,0.95) -- (0.95,-0.95) -- (-0.95,-0.95) -- cycle;
+      \fill (0,0) circle (0.04);
+      \node[smlbl,below right] at (0.04,-0.04) {$O$};
+      \draw[dashl] (0,0) -- (-0.95,0);
+      \node[smlbl,above] at (-0.48,0.03) {$a$};
+      \node[smlbl,left] at (-1.02,0.35) {$I$};
+      \node[smlbl] at (0,-1.35) {(1)};
+    \end{scope}
+    % (2) 电流从对角两顶点馈入并由对角顶点馈出（线框无对角导线）
+    \begin{scope}[shift={(3.55,0)}]
+      % 左、上两支路（顺时针分支）
+      \draw[line width=0.8pt,postaction={decorate},
+        decoration={markings,
+          mark=at position 0.25 with {\arrow{Stealth}},
+          mark=at position 0.75 with {\arrow{Stealth}}}]
+        (-0.95,-0.95) -- (-0.95,0.95) -- (0.95,0.95);
+      % 下、右两支路（逆时针分支）
+      \draw[line width=0.8pt,postaction={decorate},
+        decoration={markings,
+          mark=at position 0.25 with {\arrow{Stealth}},
+          mark=at position 0.75 with {\arrow{Stealth}}}]
+        (-0.95,-0.95) -- (0.95,-0.95) -- (0.95,0.95);
+      % 馈入与馈出引线
+      \draw[line width=0.8pt,postaction={decorate},
+        decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+        (-1.45,-1.45) -- (-0.95,-0.95);
+      \draw[line width=0.8pt,postaction={decorate},
+        decoration={markings,mark=at position 0.60 with {\arrow{Stealth}}}]
+        (0.95,0.95) -- (1.45,1.45);
+      \node[smlbl,left] at (-1.28,-1.20) {$I$};
+      \node[smlbl,right] at (1.28,1.20) {$I$};
+      \fill (0,0) circle (0.04);
+      \node[smlbl,below right] at (0.04,-0.04) {$O$};
+      \node[smlbl] at (0,-1.35) {(2)};
+    \end{scope}
+  \end{figbox}
+\end{minipage}
+\vfill
+\end{timu}

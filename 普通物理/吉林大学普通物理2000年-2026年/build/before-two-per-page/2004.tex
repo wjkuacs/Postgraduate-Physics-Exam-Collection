@@ -1,0 +1,136 @@
+% =====================================================================
+%  2004 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2004_p1.png, 原始截图/phys2004_p2.png,
+%            原始截图/phys2004_p3.png
+% =====================================================================
+\yearhead{2004}
+
+\begin{timu}
+
+\item 质量为 $M$，顶端高 $h$，倾角为 $\theta$ 的光滑斜劈放置在光滑水平面，
+  质量为 $m$ 的小物块位于斜面顶端，整个体系处于静止，释放小物块使其沿斜面
+  滑下，求当小物块到斜面底端时，(1) 斜劈的位移；(2) 斜劈的速度。
+
+  \workslot
+  \workkeep
+\item 三个质量均为 $m$ 的小球，$A$、$B$ 球固连在长为 $L$ 的刚性轻杆两端，
+  并置于光滑平面。$C$ 球以速率 $V_0$ 沿与 $AB$ 连线成 $45^{\circ}$ 角射向
+  $B$ 球，并发生弹性碰撞，碰后 $C$ 球沿垂直于原方向运动，求：(1) 碰后 $C$
+  球速度 $V_f$；(2) 轻杆绕质心的转动角速度 $\omega$。
+
+  \workslot
+  \workkeep
+\item 一个匀质圆环，从和水平面成 $\theta$ 角的固定斜面滚下，滚下过程环面
+  始终位于同一铅直面内，求使圆环不发生滑动的最小摩擦因数。
+
+  \workslot
+  \workkeep
+\item 一内外半径分别为 $R$ 和 $R_2$（$R_2=3R$）的球形电容器，其间充满两层
+  非理想介质，两层介质分界处半径为 $R_1$（$R_1=2R$），介质的电导率和介电
+  常数分别是 $\sigma_1$、$\varepsilon_1$ 和 $\sigma_2$、$\varepsilon_2$。
+  将电容器两极与恒压电源 $U$ 相接（内球高电势），求稳态时：
+  (1) 由内球流向外球壳的电流强度；(2) 介质中任一点电场强度；
+  (3) 介质交界面上自由电荷面密度；(4) 介质交界面上极化电荷分布。
+
+  \workslot
+  \workkeep
+\item 一根长直导线通有电流 $I_1$，它旁边有一边长为 $a$ 和 $b$ 的矩形线圈，
+  通有电流 $I_2$，方向如图。线圈中心距长直导线 $\dfrac{3a}{2}$，保持 $I_1$
+  和 $I_2$ 不变，将线圈沿平面由 $\dfrac{3a}{2}$ 移动到 $\dfrac{5a}{2}$，
+  求过程中：(1) 外力做功；(2) 长直导线与线圈组成的系统磁能变化；
+  (3) 维持 $I_2$ 不变，电源做功。
+  \par\smallskip
+  % 原图：原始截图/phys2004_p2.png
+  \begin{figbox}
+    % 长直导线 I1
+    \draw (0,-1.05) -- (0,0.9);
+    \draw[ax] (0,0.9) -- (0,1.25);
+    \node[smlbl,left] at (-0.1,0.72) {$I_1$};
+    % 边长 a、b 的矩形线圈
+    \draw (1.1,-0.55) rectangle (2.55,0.55);
+    \node[smlbl] at (1.82,0.72) {$a$};
+    \node[smlbl] at (0.94,0.4) {$b$};
+    % 线圈电流 I2（逆时针）
+    \draw[ax] (1.32,-0.55) -- (1.72,-0.55);
+    \draw[ax] (2.55,-0.25) -- (2.55,0.15);
+    \draw[ax] (2.32,0.55) -- (1.92,0.55);
+    \draw[ax] (1.1,0.15) -- (1.1,-0.22);
+    \node[smlbl,right] at (2.65,0.2) {$I_2$};
+    % 线圈中心距直导线 3a/2
+    \draw[dashl] (1.82,-0.55) -- (1.82,-0.95);
+    \draw[dim] (0,-0.82) -- (1.82,-0.82);
+    \node[smlbl,above] at (0.5,-0.78) {$\dfrac{3a}{2}$};
+    % 线圈外移方向
+    \draw[ax] (2.68,-0.55) -- (3.2,-0.55);
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item (1) $1\,\mathrm{mol}$ 理想气体分别进行如下 3 个可逆过程，到达 3 个
+  状态（$AB$ 等压，$AC$ 等温，$AD$ 绝热），求：\textcircled{1} 各过程系统
+  对外做功；\textcircled{2} 各过程系统热量变化；\textcircled{3} 各过程系统
+  熵变。(2) 求如图可逆循环效率。
+  \par\smallskip
+  % 原图：原始截图/phys2004_p3.png
+  \begin{figbox}
+    % ---------- (1) p--V 过程图 ----------
+    \draw[ax] (0,0) -- (0,2.85);
+    \draw[ax] (0,0) -- (3.1,0);
+    \node[smlbl,above] at (0,2.9) {$p$};
+    \node[smlbl,right] at (3.15,0) {$V$};
+    \coordinate (A)  at (1.2,2.5);
+    \coordinate (B)  at (2.4,2.5);
+    \coordinate (C)  at (2.4,1.25);
+    \coordinate (D)  at (2.4,0.95);
+    % AB 等压
+    \draw[thinl] (A) -- (B);
+    \draw[ax] (1.62,2.5) -- (1.92,2.5);
+    % AC 等温
+    \draw[thinl,postaction={decorate},
+      decoration={markings,mark=at position 0.5 with {\arrow{Stealth}}}]
+      plot[domain=1.2:2.4,samples=40] (\x,{3.0/\x});
+    % AD 绝热
+    \draw[thinl,postaction={decorate},
+      decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+      plot[domain=1.2:2.4,samples=40] (\x,{2.5*pow(1.2/\x,1.4)});
+    % 辅助虚线
+    \draw[dashl] (1.2,0) -- (1.2,2.5);
+    \draw[dashl] (2.4,0) -- (2.4,2.5);
+    \node[smlbl,below] at (1.2,-0.08) {$V_1$};
+    \node[smlbl,below] at (2.45,-0.08) {$2V_1$};
+    % 状态点
+    \fill (A) circle (0.045); \fill (B) circle (0.045);
+    \fill (C) circle (0.045); \fill (D) circle (0.045);
+    \node[smlbl] at (1.02,2.7) {$A$};
+    \node[smlbl] at (2.5,2.7) {$B$};
+    \node[smlbl,right] at (2.48,1.3) {$C$};
+    \node[smlbl,right] at (2.48,0.86) {$D$};
+
+    % ---------- (2) T--S 循环图 ----------
+    \begin{scope}[xshift=4.3cm]
+      \draw[ax] (0,0) -- (0,2.6);
+      \draw[ax] (0,0) -- (2.7,0);
+      \node[smlbl,above] at (0,2.65) {$T$};
+      \node[smlbl,right] at (2.75,0) {$S$};
+      % 坐标刻度
+      \draw (0,2) -- (-0.09,2) node[smlbl,left] {$2T$};
+      \draw (0,1) -- (-0.09,1) node[smlbl,left] {$T$};
+      \draw (1,0) -- (1,-0.09) node[smlbl,below] {$S$};
+      \draw (2,0) -- (2,-0.09) node[smlbl,below] {$2S$};
+      % 循环 B→C→A→B
+      \coordinate (b) at (1,2);
+      \coordinate (c) at (2,2);
+      \coordinate (a) at (2,1);
+      \draw[thinl] (b) -- (c);
+      \draw[ax] (1.35,2) -- (1.65,2);
+      \draw[thinl] (c) -- (a);
+      \draw[ax] (2,1.55) -- (2,1.25);
+      \draw[ax] (a) -- (b);
+      \node[smlbl,left] at (0.88,2.14) {$B$};
+      \node[smlbl,right] at (2.1,2.14) {$C$};
+      \node[smlbl,right] at (2.1,0.9) {$A$};
+    \end{scope}
+  \end{figbox}
+
+  \workslot
+\end{timu}

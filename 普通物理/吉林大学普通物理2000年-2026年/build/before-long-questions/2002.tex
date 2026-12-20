@@ -1,0 +1,95 @@
+% =====================================================================
+%  2002 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2002_p1.png, 原始截图/phys2002_p2.png,
+%            原始截图/phys2002_p3.png
+% =====================================================================
+\yearhead{2002}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+抛出一物体初速度 $V_0$，抛射角为 $\theta$，空气阻力与速度大小成正比，
+  方向与速度相反，表示为 $\vec{f}=-mk\vec{V}$，$m$ 为物体质量，$k$ 为常数。
+  求：以抛出点为原点、水平方向为 $X$ 轴的抛体运动方程。
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $M$、半径为 $R$ 的均质球在水平面纯滚动，球心速度 $V_0$ 与另一
+  完全相同的静止球对心碰撞，碰撞时摩擦可忽略，碰撞是弹性的，求：
+  (1) 碰后一段时间，两球纯滚动时的球心速度；(2) 过程中损失的机械能。
+\end{minipage}
+\vfill
+
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量 $m$、长为 $L$ 的均质细杆和质量为 $M$、半径 $R$ 的均质圆盘组成复摆，
+  求此摆在下列两种情况的周期、等值摆长及对转轴的转动惯量、以转轴为原点的
+  质心位置：(1) 圆盘与杆固连；(2) 盘与杆之间有一个光滑轴，盘可绕此轴自由
+  转动。
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+如图循环中，已知 $T_1=300\,\mathrm{K}$，$T_2=400\,\mathrm{K}$，若吸收
+  热量 $Q_1=16.2\,\mathrm{kJ}$，可做多少功？若 $T_3=800\,\mathrm{K}$，
+  $2\,\mathrm{mol}$ 的单原子分子气体，吸热过程的熵变和整个过程的总熵变。
+  （已知 $R=8.31\,\mathrm{J\cdot mol^{-1}\cdot K^{-1}}$，$\ln 2=0.7$）
+  \par\smallskip
+  % 原图：原始截图/phys2002_p2.png
+  \begin{figbox}
+    % 坐标轴
+    \draw[ax] (0,0) -- (3.90,0) node[below] {$V$};
+    \draw[ax] (0,0) -- (0,2.70) node[left] {$p$};
+    % 2--3 等压吸热
+    \draw[postaction={decorate},
+          decoration={markings,mark=at position 0.32 with {\arrow{Stealth}}}]
+      (1.05,2.05) -- (2.55,2.05);
+    % 4--1 等压放热
+    \draw[postaction={decorate},
+          decoration={markings,mark=at position 0.5 with {\arrow{Stealth}}}]
+      (2.95,1.05) -- (1.40,1.05);
+    % 1--2 绝热压缩
+    \draw[postaction={decorate},
+          decoration={markings,mark=at position 0.5 with {\arrow{Stealth}}}]
+      (1.40,1.05) .. controls (1.20,1.45) and (1.02,1.70) .. (1.05,2.05);
+    % 3--4 绝热膨胀
+    \draw[postaction={decorate},
+          decoration={markings,mark=at position 0.5 with {\arrow{Stealth}}}]
+      (2.55,2.05) .. controls (2.63,1.65) and (2.80,1.28) .. (2.95,1.05);
+    % 吸热 Q1、放热 Q2
+    \draw[ax] (2.15,2.58) -- (2.15,2.10);
+    \node[smlbl,above] at (2.15,2.58) {$Q_1$};
+    \draw[ax] (1.75,1.02) -- (1.75,0.72);
+    \node[smlbl,right] at (1.90,0.84) {$Q_2$};
+    % 过程说明
+    \node[smlbl,left] at (1.00,1.58) {绝热};
+    \node[smlbl,right] at (2.92,1.62) {绝热};
+    % 状态点
+    \fill (1.05,2.05) circle (0.045);
+    \fill (2.55,2.05) circle (0.045);
+    \fill (2.95,1.05) circle (0.045);
+    \fill (1.40,1.05) circle (0.045);
+    \node[smlbl,above left] at (1.02,2.12) {$T_2$};
+    \node[smlbl,above right] at (2.58,2.12) {$T_3$};
+    \node[smlbl,below right] at (2.98,0.98) {$T_4$};
+    \node[smlbl,below] at (1.36,0.97) {$T_1$};
+  \end{figbox}
+\end{minipage}
+\vfill
+
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+平行板电容器（极板间距为 $d$、极板面积 $S$）中充满两层厚度均为
+  $\dfrac{d}{2}$、介电常数为 $\varepsilon_1$ 和 $\varepsilon_2$ 的均匀电介质，
+  电容器与电源相连，板间电势差为 $U$。求：(1) 板间电场强度；(2) 介质交界处
+  极化电荷面密度；(3) 电容；(4) 将 $\varepsilon_1$ 的介质从其中缓慢无摩擦
+  抽出，外力做的功。
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+半径为 $R$ 的圆形区域有均匀磁场，磁感应强度 $B$ 随时间线性变化
+  $B=kt$，方向垂直纸面向上，边长为 $l$ 的正方形回路 $abcd$ 置于其中，
+  $a$ 点为圆心，求：(1) $b$、$c$、$d$ 点的涡旋电场强度；(2) $ab$、$bc$、
+  $cd$、$da$ 段的感应电动势；(3) 回路 $abcd$ 的感应电动势。
+\end{minipage}
+\vfill
+\end{timu}

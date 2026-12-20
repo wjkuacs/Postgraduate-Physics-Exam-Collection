@@ -1,0 +1,83 @@
+% =====================================================================
+%  2013 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2013_p1.png, 原始截图/phys2013_p2.png
+% =====================================================================
+\yearhead{2013}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一根光滑钢丝弯成如图形状，其上套一小环（质点），当钢丝以恒定角速度
+  $\omega$ 绕其竖直轴旋转时，小环在其任何位置均能静止，求钢丝的形状
+  （写出 $y$ 与 $x$ 的关系）。
+  \par\smallskip
+  % 原图：原始截图/phys2013_p1.png
+  \begin{figbox}
+    % 坐标轴（y 轴为竖直旋转轴）
+    \draw[ax] (0,-0.25) -- (0,2.85) node[above,smlbl] {$y$};
+    \draw[ax] (-0.30,0) -- (3.00,0) node[right,smlbl] {$x$};
+    \node[smlbl,below left] at (-0.04,-0.04) {$O$};
+    % 光滑弯曲钢丝（抛物线）
+    \draw[line width=0.9pt,domain=0:2.35,samples=60] plot (\x,{0.45*\x*\x});
+    % 套在钢丝上的小环及坐标示意
+    \coordinate (P) at (1.50,1.0125);
+    \draw[fill=white,line width=0.8pt] (P) circle (0.11);
+    \node[smlbl,above left] at (1.42,1.10) {$m$};
+    \draw[dashl] (P) -- (1.50,0) node[below,smlbl] {$x$};
+    \draw[dashl] (P) -- (0,1.0125) node[left,smlbl] {$y$};
+    % 绕竖直 y 轴旋转角速度 omega
+    \draw[ax] (-0.42,2.28) arc[start angle=160, end angle=390,
+      x radius=0.44, y radius=0.14];
+    \node[smlbl,right] at (0.46,2.32) {$\omega$};
+  \end{figbox}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $m_1$ 和 $m_2$ 的两物体用细绳相连，绳子套在质量 $m_0$、半径为 $r$
+  的滑轮上，$m_2$ 放在光滑桌面上，$m_1$ 悬挂，设滑轮为均质圆盘，绳子不可伸长，
+  绳子质量及轴承处摩擦忽略，绳子与滑轮间无滑动。求 $m_1$ 的加速度 $a$ 以及绳中
+  张力 $F_{T1}$ 和 $F_{T2}$。
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $m$ 的板受恒力 $F$ 作用沿水平面运动，板与水平面之间摩擦系数为
+  $\mu$。板上放着质量为 $m_0$、半径为 $R$ 的圆柱体，
+  \begin{enumerate}
+    \item 若圆柱在板上作纯滚动，求板的加速度；
+    \item 为使圆柱作纯滚动，求 $F$ 最大值，设圆柱与板间摩擦系数也是 $\mu$。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+$3.2$ 克氧气（看作刚性双原子分子理想气体）从初态 $a$（$p_1=1$ 大气压，
+  $V_1=1$ 升）出发，经等压过程到 $b$（$V_2=2$ 升），再经等体过程到 $c$
+  （$p_3=2$ 大气压），又绝热过程到 $d$，$d$ 的温度与 $a$ 相同，最后等温回到
+  $a$ 构成循环。已知 $1$ 大气压 $=10^{5}\,\mathrm{Pa}$，
+  $R=8.31\,\mathrm{J\cdot mol^{-1}\cdot K^{-1}}$，$\ln 64=4.16$，求循环效率
+  并在 $T$-$S$ 图上画出该循环形状。
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+平行板电容器极板面积 $S$、板间距为 $d$，其间充满两部分均匀介质，介电常数为
+  $\varepsilon_1$ 的介质与极板接触面积为 $S_1$，介电常数为 $\varepsilon_2$ 的
+  介质与极板接触面积为 $S_2$（$S_1+S_2=S$），电容器与理想电源 $U$ 相连，求：
+  \begin{enumerate}
+    \item 电容器电容；
+    \item 电场强度与电位移矢量分布；
+    \item 两个介质界面极化电荷分布。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+半径为 $R_1$ 的金属圆环放置在与其垂直的匀强磁场中，磁感应强度为 $B$，方向
+  垂直纸面向里，圆环总电阻为 $R$。在金属圆环圆心处水平放置一半径为 $R_2$
+  （$R_2\ll R_1$）的小圆环，小圆环电阻为 $r$，小圆环表面绝缘，与金属圆环共面
+  且同心。有一直导线在金属环上以 $V$ 向右水平滑动，运动过程中长直导线始终与
+  金属圆环保持接触，求直导线从 $ab$ 滑到 $cd$ 时，通过小圆环横截面的电量。
+  已知直导线在 $ab$ 时，与金属圆环接触点长度为 $\sqrt{2}R_1$，电阻为
+  $\dfrac{13}{16}R$，$ab$、$cd$ 距圆心 $\dfrac{1}{\sqrt{2}}R_1$。
+\end{minipage}
+\vfill
+\end{timu}

@@ -1,0 +1,123 @@
+% =====================================================================
+%  2025 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2025_p1.png, 原始截图/phys2025_p2.png,
+%            原始截图/phys2025_p3.png, 原始截图/phys2025_p4.png
+% =====================================================================
+\yearhead{2025}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+用细绳将质量为 $m$、全长为 $L$ 的匀质柔软链条系于顶棚，链条下端离地面高度为
+  $h$。假设 $t=0$ 时刻将细绳剪断，链条由静止开始自由下落。试求：链条落到地面的长度
+  达到 $\frac{1}{3}L$ 时，链条对地面的总作用力大小。
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+两物块质量分别为 $m$ 与 $\frac{m}{2}$，由跨过均质圆盘滑轮的不可伸长轻细绳连接，
+  绳与滑轮间无相对滑动。滑轮质量为 $M=2m$、半径为 $R$，可绕过中心的光滑水平轴转动，
+  不计绳子的质量与变形。滑轮上方通过一根质量可忽略、劲度系数为 $k$ 的轻质弹簧悬挂于
+  顶棚。试求：将滑轮的运动视为竖直方向的简谐运动时，该系统的动力学微分方程（选取
+  系统静平衡位置为坐标原点）。
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+倾角为 $\theta$ 的固定光滑斜面上放置一半径为 $R$、质量为 $m$ 的均匀小球。初始时
+  小球质心速度为零，绕过球心且平行于斜面的水平轴以初始角速度 $\omega_0$ 旋转。小球在
+  摩擦力作用下沿斜面发生运动。试求：
+  \begin{enumerate}
+    \item 为使小球在摩擦停止前能沿斜面向下运动，球与斜面间滑动摩擦因数 $\mu$ 的最小值；
+    \item 小球沿斜面下滑的最大位移（路程）。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+$1\,\mathrm{mol}$ 理想气体（绝热指数为 $\gamma$）经历如图所示的准静态循环过程：
+  $1\to2$ 为等压过程，$2\to3$ 为等容过程，$3\to1$ 为绝热过程。已知状态 1 的状态参量为
+  $p_1,V_1,T_1$，状态 3 的体积为 $V_3$。试求：
+  \begin{enumerate}
+    \item 各分过程 $1\to2$、$2\to3$、$3\to1$ 中气体吸热量 $Q$ 及对外所做的功 $A$；
+    \item 该循环过程的热机效率 $\eta$；
+    \item 各分过程的熵变 $\Delta S_{12}$、$\Delta S_{23}$ 及 $\Delta S_{31}$。
+  \end{enumerate}
+  \par\smallskip
+  % 原图：对照原卷：../普物/2025（647）.pdf，第1页
+  \begin{figbox}
+    % 坐标轴
+    \draw[ax] (0,0) -- (3.85,0) node[right,smlbl] {$V$};
+    \draw[ax] (0,0) -- (0,2.75) node[above,smlbl] {$p$};
+    \node[smlbl,below left] at (0,0) {$O$};
+    % 状态点：1(1.00,2.20), 2(2.60,2.20), 3(2.60,0.578)（gamma=1.4，2.20*(1/2.6)^1.4=0.578）
+    \coordinate (P1) at (1.00,2.20);
+    \coordinate (P2) at (2.60,2.20);
+    \coordinate (P3) at (2.60,0.578);
+    % 1->2 等压，2->3 等容，3->1 绝热
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.52 with {\arrow{Stealth}}}]
+      (P1) -- (P2);
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.52 with {\arrow{Stealth}}}]
+      (P2) -- (P3);
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.52 with {\arrow{Stealth}}}]
+      plot[domain=2.60:1.00,samples=40] (\x,{2.20*pow(1.00/\x,1.4)});
+    % 投影虚线与刻度
+    \draw[dashl] (P1) -- (1.00,0);
+    \draw[dashl] (P1) -- (0,2.20);
+    \draw[dashl] (P3) -- (2.60,0);
+    \node[smlbl,left] at (-0.06,2.20) {$p_1$};
+    \node[smlbl,below] at (1.00,-0.06) {$V_1$};
+    \node[smlbl,below] at (2.60,-0.06) {$V_3$};
+    % 状态点与标注
+    \foreach \pt in {P1,P2,P3} \fill (\pt) circle (0.04);
+    \node[smlbl,above left] at (P1) {$1$};
+    \node[smlbl,above right] at (P2) {$2$};
+    \node[smlbl,right] at (2.66,0.58) {$3$};
+  \end{figbox}
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+如图所示，三块面积很大、边长均为 $L$ 的平行均匀带电厚金属导体平板，板间间距
+  均为 $d$ 且满足 $d\ll L$。三块板初始所带总电荷量自左至右分别为 $q$、$2q$ 与 $3q$。
+  试求：
+  \begin{enumerate}
+    \item 体系达到静电平衡时，各导体平板左、右表面上的电荷面密度分布；
+    \item 若使用导线将第 1 板与第 3 板同时接地，求此时各板表面的电荷分布情况。
+  \end{enumerate}
+  \par\smallskip
+  % 原图：对照原卷：../普物/2025（647）.pdf，第2页
+  \begin{figbox}
+    % 三块平行厚金属导体平板
+    \draw[wall,line width=0.8pt] (-1.50,-0.80) rectangle (-1.32,0.80);
+    \draw[wall,line width=0.8pt] (-0.09,-0.80) rectangle (0.09,0.80);
+    \draw[wall,line width=0.8pt] (1.32,-0.80) rectangle (1.50,0.80);
+    % 顶部编号与初始带电量
+    \node[smlbl,above] at (-1.41,0.86) {$1\;(q)$};
+    \node[smlbl,above] at (0,0.86) {$2\;(2q)$};
+    \node[smlbl,above] at (1.41,0.86) {$3\;(3q)$};
+    % 板间距 d
+    \draw[dashl] (-1.32,-0.80) -- (-1.32,-1.12);
+    \draw[dashl] (-0.09,-0.80) -- (-0.09,-1.12);
+    \draw[dashl] (0.09,-0.80) -- (0.09,-1.12);
+    \draw[dashl] (1.32,-0.80) -- (1.32,-1.12);
+    \draw[dim] (-1.32,-1.04) -- (-0.09,-1.04) node[midway,below,smlbl] {$d$};
+    \draw[dim] (0.09,-1.04) -- (1.32,-1.04) node[midway,below,smlbl] {$d$};
+    % 板边长 L
+    \draw[dashl] (-1.50,0.80) -- (-2.05,0.80);
+    \draw[dashl] (-1.50,-0.80) -- (-2.05,-0.80);
+    \draw[dim] (-1.96,-0.80) -- (-1.96,0.80) node[midway,left,smlbl] {$L$};
+  \end{figbox}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一截面半径为 $R$ 的无限长密绕直螺线管，内部同轴填充两层均匀各向同性磁介质：
+  内层 $0\le r\le R_1$ 区域相对磁导率为 $\mu_1$，外层 $R_1<r\le R$ 区域相对磁导率为
+  $\mu_2$。螺线管沿轴线方向单位长度密绕 $n$ 匝线圈，通有恒定励磁电流 $I$。试求：
+  \begin{enumerate}
+    \item 管内各区域的磁场强度 $H(r)$ 与磁感应强度 $B(r)$；
+    \item 两层磁介质内部的磁化强度 $M(r)$；
+    \item 两种磁介质交界面（$r=R_1$）处的束缚磁化面电流密度 $\alpha'$；
+    \item 该螺线管单位长度内所储存的自感磁场能量 $w_m$。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\end{timu}

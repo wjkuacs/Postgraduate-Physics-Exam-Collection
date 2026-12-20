@@ -1,0 +1,173 @@
+% =====================================================================
+%  2007 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2007_p1.png, 原始截图/phys2007_p2.png,
+%            原始截图/phys2007_p3.png
+% =====================================================================
+\yearhead{2007}
+
+\begin{timu}
+
+\item 长为 $l$ 的光滑刚性细杆，绕过其一端的竖直轴在水平面上相对地面作匀角速度
+  转动，角速度为 $\omega$，如题一图所示。杆上有一质量为 $m$ 的小环（质点），小环
+  以相对杆初速度 $v_0$ 从轴沿杆向外运动，试求：
+  (1) 小环脱离杆后相对地面速度；
+  (2) 脱离杆前，距离转轴 $r_0$ 处受到杆对其作用力；
+  (3) 小环开始运动至刚好脱离时所用时间。
+
+  （积分公式：$\displaystyle\int\frac{dx}{\sqrt{a+cx^{2}}}
+  =\frac{1}{\sqrt{c}}\ln\!\left(2cx+2\sqrt{c}\sqrt{a+cx^{2}}\right)+C$）
+  \par\smallskip
+  % 原图：原始截图/phys2007_p1.png
+  \begin{figbox}
+    % 竖直转轴
+    \draw[thinl] (0,-1.15) -- (0,1.05);
+    % 绕轴转向
+    \draw[ax] (-0.48,0.8) arc[start angle=180, end angle=360,
+      x radius=0.48, y radius=0.15];
+    \node[smlbl,above] at (0.04,1.08) {$\omega$};
+    % 光滑刚性细杆
+    \draw[line width=1.1pt] (0.03,0) -- (2.4,0);
+    % 杆上的小环 m
+    \draw[line width=0.8pt] (1.1,0) circle (0.13);
+    \node[smlbl,above] at (1.1,0.17) {$m$};
+    % 杆长 l
+    \draw[dim] (0,-0.38) -- (2.4,-0.38);
+    \node[smlbl,below] at (1.2,-0.47) {$l$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 质量为 $m$ 的小球用长为 $l$ 的轻绳悬挂于支架上的 $O$ 点，支架固定在矩形木板上，
+  板与支架质量为 $M$，整个装置放在光滑水平桌面上。今将小球拉至 $A$ 点，即绳处于
+  水平位置，在小球与木板均静止的情况下释放小球。
+  (1) 当小球运动到 $B$ 点，即绳与铅垂线夹角为 $\theta$ 时，木板速度 $V$；
+  (2) 试问小球从 $A$ 点到最低点 $C$ 的过程中，绳子是否对小球做功？若做功，则求出
+  此功？
+
+  \workslot
+  \workkeep
+\item 质量 $M$、半径为 $R$ 的弹性球在水平面上作纯滚动，球心速度 $v_0$，与粗糙墙面
+  碰撞后反弹，设恢复系数为 $e$，球与地面和墙面间摩擦因数均为 $\mu$，碰撞时球与
+  地面摩擦忽略。碰后一段时间，球开始作纯滚动，求此时球心速度。
+
+  \workslot
+  \workkeep
+\item 1. 一摩尔理想气体进行如图循环，其中 $AB$ 等温、$BC$ 绝热、$CD$ 等温、
+  $DA$ 绝热，求：(1) 循环效率；(2) 一个循环后气体和外界总熵变。
+  \par\smallskip
+  % 原图：原始截图/phys2007_p2.png（图 1：卡诺循环）
+  \begin{figbox}
+    % 坐标轴
+    \draw[ax] (0,0) -- (0,2.75) node[above,smlbl] {$p$};
+    \draw[ax] (0,0) -- (3.9,0) node[right,smlbl] {$V$};
+    % 示意卡诺循环：两条等温线及更陡的绝热线，方向 A-B-C-D-A
+    \coordinate (A) at (1,2.4);
+    \coordinate (B) at (1.6,1.5);
+    \coordinate (C) at (3.2,0.5684);
+    \coordinate (D) at (2,0.9094);
+    \draw[thinl,postaction={decorate},decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+      plot[domain=1:1.6,samples=35] (\x,{2.4/\x});
+    \draw[thinl,postaction={decorate},decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+      plot[domain=1.6:3.2,samples=35] (\x,{1.5*(1.6/\x)^1.4});
+    \draw[thinl,postaction={decorate},decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+      plot[domain=3.2:2,samples=35] (\x,{1.81886/\x});
+    \draw[thinl,postaction={decorate},decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+      plot[domain=2:1,samples=35] (\x,{2.4/\x^1.4});
+    \node[smlbl,above left] at (A) {$A(T_1)$};
+    \node[smlbl,above right] at (B) {$B(T_1)$};
+    \node[smlbl,below right] at (C) {$C(T_2)$};
+    \node[smlbl,below left] at (D) {$D(T_2)$};
+  \end{figbox}
+
+  2. 一容器被分隔成体积相同的两部分，充入同种气体，压强和分子数密度分别是
+  $p_1$、$n_{01}$ 和 $p_2$、$n_{02}$，两边温度相同。今在隔板上开一个面积为 $S$
+  的小孔，证明每秒通过小孔的气体质量为
+  $M=\sqrt{\dfrac{m}{2\pi kT}}\,S(p_1-p_2)$，其中 $m$ 是分子质量，$k$ 为
+  玻尔兹曼常量。
+  \par\smallskip
+  % 原图：原始截图/phys2007_p2.png（图 2：两室隔板开小孔）
+  \begin{figbox}
+    % 容器
+    \draw[thinl] (0,0) rectangle (2.4,1.1);
+    % 隔板（中部开面积为 S 的小孔）
+    \draw[thinl] (1.2,0) -- (1.2,0.34);
+    \draw[thinl] (1.2,0.56) -- (1.2,1.1);
+    \node[smlbl,right] at (1.27,0.45) {$S$};
+    % 两侧气体状态
+    \node[smlbl] at (0.5,0.84) {$p_1,n_{01}$};
+    \node[smlbl] at (1.78,0.84) {$p_2,n_{02}$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 如图，一大导体平板接地，若在距导体板为 $d$ 处放一点电荷 $-q$，求：
+  (1) 导体板表面感应电荷面密度；
+  (2) 点电荷受力；
+  (3) 将点电荷 $-q$ 移至无穷远，电场力的功。
+  \par\smallskip
+  % 原图：原始截图/phys2007_p3.png
+  \begin{figbox}
+    % 接地的无限大导体平板
+    \draw[thinl] (-0.06,-1.0) rectangle (0.06,1.2);
+    \draw[thinl] (0,-1.0) -- (0,-1.15);
+    \draw[thinl] (-0.24,-1.15) -- (0.24,-1.15);
+    \draw[thinl] (-0.15,-1.26) -- (0.15,-1.26);
+    \draw[thinl] (-0.07,-1.37) -- (0.07,-1.37);
+    % 点电荷 -q
+    \fill (1.5,0.1) circle (0.045);
+    \node[smlbl,right] at (1.58,0.1) {$-q$};
+    % 距离 d
+    \draw[dashl] (0.06,0.1) -- (1.5,0.1);
+    \draw[dim] (0.06,-0.16) -- (1.5,-0.16);
+    \node[smlbl,below] at (0.78,-0.18) {$d$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 无限长直导线将其中部的一段折成如 (a)、(b)、(c) 所示，导线中通有电流 $I$，
+  求上述三种情况 $O$ 点磁感应强度。
+  \par\smallskip
+  % 原图：原始截图/phys2007_p3.png
+  \begin{figbox}
+    % ============ (a) 四分之一圆弧 ============
+    \begin{scope}
+      \node[smlbl] at (-1.25,0.3) {(a)};
+      \draw[ax] (-1.35,0) -- (-0.7,0);
+      \draw[ax] (-0.7,0) arc[start angle=180, end angle=90, radius=0.7];
+      \draw[ax] (0,0.7) -- (0,1.45);
+      \draw[dashl] (0,0) -- (-0.7,0);
+      \draw[dashl] (0,0) -- (0,0.7);
+      \fill (0,0) circle (0.03);
+      \node[smlbl,below right] at (0.05,-0.05) {$O$};
+      \node[smlbl] at (-0.38,0.28) {$R$};
+    \end{scope}
+    % ============ (b) 半圆弧 ============
+    \begin{scope}[shift={(2.35,0)}]
+      \node[smlbl] at (-1.02,0.3) {(b)};
+      \draw[ax] (-0.7,-1.25) -- (-0.7,0);
+      \draw[ax] (-0.7,0) arc[start angle=180, end angle=0, radius=0.7];
+      \draw[ax] (0.7,0) -- (0.7,-1.25);
+      \draw[dashl] (-0.8,0) -- (0.8,0);
+      \fill (0,0) circle (0.03);
+      \node[smlbl,below] at (0,-0.12) {$O$};
+      \draw[dashl] (0,0) -- (0,0.7);
+      \node[smlbl,right] at (0.04,0.42) {$R$};
+    \end{scope}
+    % ============ (c) 完整圆环 ============
+    \begin{scope}[shift={(4.9,0.65)}]
+      \node[smlbl] at (-0.85,-0.3) {(c)};
+      \draw[ax] (-0.55,0) arc[start angle=180, end angle=0, radius=0.55];
+      \draw (0.55,0) arc[start angle=0, end angle=-180, radius=0.55];
+      \fill (0,0) circle (0.03);
+      \node[smlbl,above left] at (-0.04,0.05) {$O$};
+      \draw[dashl] (0,0) -- (0,-0.55);
+      \node[smlbl,right] at (0.04,-0.3) {$R$};
+      % 直线部分（与圆相切于最低点）
+      \draw[ax] (-1.0,-0.55) -- (-0.5,-0.55);
+      \draw[thinl] (-0.5,-0.55) -- (0.5,-0.55);
+      \draw[ax] (0.5,-0.55) -- (1.0,-0.55);
+    \end{scope}
+  \end{figbox}
+
+  \workslot
+\end{timu}

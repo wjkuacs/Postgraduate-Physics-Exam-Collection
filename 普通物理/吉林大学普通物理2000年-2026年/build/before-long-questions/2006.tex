@@ -1,0 +1,114 @@
+% =====================================================================
+%  2006 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2006_p1.png, 原始截图/phys2006_p2.png,
+%            原始截图/phys2006_p3.png
+% =====================================================================
+\yearhead{2006}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+长为 $L$ 的密闭水平圆管道绕其一端的竖直轴以恒定角速度 $\omega$ 旋转，内有
+  密度 $\rho_0$ 的液体，液体中有一体密度为 $\rho$、半径为 $R$ 的小球（小球直径
+  略小于管道直径，忽略粘滞阻力）。开始时小球靠在轴端并相对管道静止。试就
+  $\rho<\rho_0$ 和 $\rho>\rho_0$ 两种情况，分析小球运动情况，并求小球刚好到达末端时，
+  小球质心相对固定转轴的速度大小，以及该处管道受到小球的作用力 $F$。
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一质量为 $m$、半径为 $r$ 的小球以 $v_0$ 的速率、$\theta_0$ 的入射角与一竖直
+  固定墙面发生非完全弹性碰撞，恢复系数为 $e$，球与墙面摩擦因数为 $\mu$。试写出
+  碰后小球出射速度大小 $V$、出射角 $\theta$，与质心能达到的最大高度 $H$ 之间
+  联立的方程组。
+\end{minipage}
+\vfill
+
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+长为 $L$、质量为 $m$ 的均匀细杆静止于光滑平面上，一质量也为 $m$ 的小球
+  （质点）以速度 $v_0$ 垂直打在杆另一端并发生完全非弹性碰撞，试求碰后：
+  (1) 当细杆与小球构成的系统绕质心转动 $360^{\circ}$ 后，质心运行多远？
+  (2) 碰撞后，系统能量损失多少？
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+$1\,\mathrm{mol}$ 刚性双原子分子理想气体进行如图可逆循环，其中 $ab$ 为等压
+  过程，$bc$ 为等体过程，$ca$ 为等温过程，$a$ 点状态为 $(V_0,300\,\mathrm{K})$，
+  求循环效率和 $ab$ 过程中的熵变？( $\ln 2=0.7$ )
+  \par\smallskip
+  % 原图：原始截图/phys2006_p2.png
+  \begin{figbox}
+    % 坐标轴
+    \draw[ax] (0,0) -- (0,3.1) node[above,smlbl] {$p$};
+    \draw[ax] (0,0) -- (3.3,0) node[right,smlbl] {$V$};
+    % a(V0,p0) -- b(2V0,p0) -- c(2V0,p0/2) -- a
+    \coordinate (a) at (1.1,2.7);
+    \coordinate (b) at (2.3,2.7);
+    \coordinate (c) at (2.3,1.35);
+    \draw[ax] (a) -- (b);                 % ab 等压
+    \draw[ax] (b) -- (c);                 % bc 等体
+    \draw[ax] plot[domain=2.3:1.1,samples=36] ({\x},{3.24/(\x+0.1)}); % ca 等温
+    % 状态点标注
+    \node[smlbl,above left] at (1.1,2.74) {$a$};
+    \node[smlbl,above left] at (2.28,2.74) {$b$};
+    \node[smlbl,right] at (2.37,1.28) {$c$};
+    % V 轴刻度
+    \draw[thinl] (1.1,0) -- (1.1,-0.1);
+    \node[smlbl,below] at (1.1,-0.12) {$V_0$};
+    \draw[thinl] (2.3,0) -- (2.3,-0.1);
+    \node[smlbl,below] at (2.3,-0.12) {$2V_0$};
+  \end{figbox}
+\end{minipage}
+\vfill
+
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+半径为 $R$ 的导体球带电为 $Q$，被两层介质包围，内层介质内外半径为 $R$ 和
+  $R_1$，外层介质内外半径为 $R_1$ 和 $R_2$，两层介质介电常数分别为 $\varepsilon_1$
+  和 $\varepsilon_2$，求：
+  (1) 空间各处场强；
+  (2) 介质交界面（$r=R_1$）的极化电荷量；
+  (3) 导体球的电势。
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+直径为 $d$ 的细长空心螺线管，单位长度匝数为 $n$，自感系数为 $L$。当电流
+  通过时，其内部磁场可看作均匀的。将其与电动势为 $\mathcal{E}$ 的电源相连，整个
+  电路的电阻为 $R$。在管内垂直于轴向的平面内放置一根长为 $h$ 的金属棒，位置如图。
+  试求：
+  (1) 接通电源时，电流随时间变化的规律；
+  (2) 金属棒中感应电动势的大小；
+  (3) 从接通到 $t=L/R$，电流做功；其中多少转化成热能，多少转化成磁场能。
+  \par\smallskip
+  % 原图：原始截图/phys2006_p3.png
+  \begin{figbox}
+    % 螺线管（侧视：管体 + 绕组）
+    \draw[thinl] (0.3,0.32) rectangle (2.0,0.88);
+    \foreach \x in {0.42,0.62,...,1.82} {
+      \draw (\x,0.6) ellipse [x radius=0.07, y radius=0.28];
+    }
+    % 电源与回路
+    \draw[thinl] (0.3,0.32) -- (0.3,-0.5) -- (0.75,-0.5);
+    \draw[line width=1.2pt] (0.75,-0.62) -- (0.75,-0.38);
+    \draw[line width=0.5pt] (0.9,-0.68) -- (0.9,-0.32);
+    \draw[thinl] (0.9,-0.5) -- (1.95,-0.5) -- (1.95,0.32);
+    \node[smlbl,below] at (0.82,-0.7) {$\mathcal{E}$};
+    % 管内磁场方向
+    \draw[ax] (2.12,0.6) -- (2.72,0.6);
+    \node[smlbl,above] at (2.42,0.63) {$B$};
+    % 垂直于轴的截面
+    \draw (3.5,0.6) circle (0.8);
+    \fill (3.5,0.6) circle (0.03);
+    \node[smlbl,below left] at (3.45,0.55) {$O$};
+    % 半径 d/2
+    \draw[dashl] (3.5,0.6) -- (3.5,1.4);
+    \node[smlbl,left] at (3.44,1.15) {$\frac{d}{2}$};
+    % 管内金属棒（截面内的弦，长 h）
+    \draw[line width=1.5pt] (4.05,0.02) -- (4.05,1.18);
+    \draw[thinl] (3.5,0.6) -- (4.05,0.02);
+    \draw[thinl] (3.5,0.6) -- (4.05,1.18);
+    \node[smlbl,right] at (4.11,0.6) {$h$};
+  \end{figbox}
+\end{minipage}
+\vfill
+\end{timu}

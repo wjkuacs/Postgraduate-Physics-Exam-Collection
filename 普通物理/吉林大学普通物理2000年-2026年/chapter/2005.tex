@@ -1,0 +1,149 @@
+% =====================================================================
+%  2005 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2005_p1.png, 原始截图/phys2005_p2.png,
+%            原始截图/phys2005_p3.png
+% =====================================================================
+\yearhead{2005}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+用台球棒水平打击质量为 $M$、半径为 $R$ 的静止台球（将台球看成均匀实心球体）。
+  问：球棒要击在球的何处（距球心的竖直高度 $h$ 为多少）才能保证击球后瞬时球即作纯滚动？
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+半径为 $R$ 的圆盘，绕过中心的竖直固定轴在水平面上以角速度 $\omega$ 匀速转动，
+  一质量 $m$ 的小虫从盘心出发（相对圆盘初速度为 $0$），沿某半径相对圆盘作匀加速
+  直线运动（相对加速度为 $a$）。求：为使小虫能爬到边缘，小虫与盘的摩擦系数的取值
+  在什么范围？
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+长为 $l$ 的轻杆两端分别与质量 $2m$ 和 $m$ 的小球（质点）固连，构成系统 $A$。
+  该系统在光滑水平面上作匀速无转动的平动，质心速度 $v$；另一质量 $m$ 的小球 $B$
+  （质点）静止在水平面上，与 $A$ 中轻杆中心发生弹性碰撞，试求碰后：
+  \begin{enumerate}
+    \item 系统 $A$ 质心速度 $v_A$ 及绕质心转动的角速度 $\omega$；
+    \item 小球 $B$ 的速度 $v_B$。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+  \begin{enumerate}[topsep=0pt]
+    \item $1\,\mathrm{mol}$ 理想气体进行如图可逆循环，$AB$ 为等压过程，$BC$ 为
+    绝热过程，$CD$ 为等压过程，$DA$ 为绝热过程，求循环效率。
+    \item $1\,\mathrm{mol}$ 理想气体从初态 $A(V_1,T_1)$ 进行如图可逆过程（$AB$ 为
+    等压过程，$BC$ 为等体过程）到终态 $C(2V_1,T_1)$，求系统熵变。
+  \end{enumerate}
+  \par\smallskip
+  % 原图：原始截图/phys2005_p2.png
+  \begin{figbox}
+    % ---------- (1) 布雷顿循环 p--V 图（AB、CD 等压；BC、DA 绝热） ----------
+    \draw[ax] (0,0) -- (2.95,0) node[right,smlbl] {$V$};
+    \draw[ax] (0,0) -- (0,2.35) node[above,smlbl] {$p$};
+    \node[smlbl,below left] at (0,0) {$O$};
+    \coordinate (A) at (0.70,1.95);
+    \coordinate (B) at (1.45,1.95);
+    \coordinate (C) at (2.423,0.95);
+    \coordinate (D) at (1.170,0.95);
+    % AB 等压
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+      (A) -- (B);
+    % BC 绝热膨胀
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.50 with {\arrow{Stealth}}}]
+      plot[domain=1.45:2.423,samples=36] (\x,{1.95*pow(1.45/\x,1.4)});
+    % CD 等压（严格水平）
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+      (C) -- (D);
+    % DA 绝热压缩
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.50 with {\arrow{Stealth}}}]
+      plot[domain=1.170:0.70,samples=36] (\x,{1.95*pow(0.70/\x,1.4)});
+    \foreach \pt in {A,B,C,D} \fill (\pt) circle (0.038);
+    \node[smlbl,above] at (0.72,2.00) {$A(T_1)$};
+    \node[smlbl,above right] at (B) {$B(T_2)$};
+    \node[smlbl,below right] at (C) {$C(T_3)$};
+    \node[smlbl,below left] at (D) {$D(T_4)$};
+    \node[smlbl] at (1.45,-0.52) {(1)};
+
+    % ---------- (2) 过程 p--V 图（AB 等压，BC 等体，T_A=T_C） ----------
+    \begin{scope}[xshift=4.35cm]
+      \draw[ax] (0,0) -- (2.65,0) node[right,smlbl] {$V$};
+      \draw[ax] (0,0) -- (0,2.35) node[above,smlbl] {$p$};
+      \node[smlbl,below left] at (0,0) {$O$};
+      \coordinate (a) at (0.85,1.90);
+      \coordinate (b) at (1.70,1.90);
+      \coordinate (c) at (1.70,0.95);
+      \draw[postaction={decorate},decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+        (a) -- (b);
+      \draw[postaction={decorate},decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+        (b) -- (c);
+      \draw[dashl] (a) -- (0.85,0);
+      \draw[dashl] (c) -- (1.70,0);
+      \node[smlbl,below] at (0.85,-0.06) {$V_1$};
+      \node[smlbl,below] at (1.70,-0.06) {$2V_1$};
+      \foreach \pt in {a,b,c} \fill (\pt) circle (0.038);
+      \node[smlbl,above left] at (a) {$A$};
+      \node[smlbl,above right] at (b) {$B$};
+      \node[smlbl,right] at (1.76,0.95) {$C$};
+      \node[smlbl] at (1.30,-0.52) {(2)};
+    \end{scope}
+  \end{figbox}
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+半径为 $R$ 的导体圆环 $adbc$，在环内有一半径为 $R/2$ 的磁场区域，其边界与
+  环内切于 $c$ 点，此区域中的磁感应强度方向垂直纸面向里，变化率为 $\Delta B/\Delta t=k$。
+  导线 $ab$ 是圆环的一条直径，与磁场边界相切。设导线 $ab$ 及被其所分的两个半圆
+  $adb$ 和 $acb$ 的电阻均为 $r$，用一内阻为 $r$ 的电流计 $G$ 接在 $a$、$b$ 两点，
+  电流计位于纸面内，忽略电流计导线内阻。试求：
+  \begin{enumerate}
+    \item 通过电流计的电流；
+    \item 将半圆 $adb$ 绕直径转过 $90^{\circ}$ 折成与纸面垂直，通过电流计的电流；
+    \item 在 (1) 的情况下，改变电流计的位置，将其转到虚线位置，通过电流计的电流。
+  \end{enumerate}
+  \par\smallskip
+  % 原图：原始截图/phys2005_p2.png
+  \begin{figbox}
+    % 导体圆环（半径 R=1.25）与直径 ab
+    \draw[line width=0.8pt] (0,0) circle (1.25);
+    \draw[line width=0.8pt] (0,1.25) -- (0,-1.25);
+    \fill (0,1.25) circle (0.035) (0,-1.25) circle (0.035);
+    \node[smlbl,above] at (0,1.30) {$a$};
+    \node[smlbl,below] at (0,-1.30) {$b$};
+    \node[smlbl,right] at (1.28,0) {$d$};
+    \node[smlbl,left] at (-1.28,-0.16) {$c$};
+    % 半径 R 标注
+    \draw[ax] (0,0) -- (38:1.25);
+    \node[smlbl,above left] at (0.58,0.46) {$R$};
+    % 磁场区域（半径 R/2=0.625，与圆环内切于 c，与 ab 相切于圆心）
+    \draw[dashl] (-0.625,0) circle (0.625);
+    \foreach \x/\y in {-0.92/0.24,-0.625/0.38,-0.33/0.24,
+                       -0.92/-0.24,-0.625/-0.38,-0.33/-0.24,-0.625/0}
+      \node[smlbl] at (\x,\y) {$\times$};
+    \node[smlbl,below] at (-0.625,-0.68) {$B$};
+    % 电流计 G（实线位置，接在 a、b 之间）
+    \draw[thinl] (0,1.25) .. controls (-1.05,1.45) and (-1.85,0.88) .. (-1.85,0.22);
+    \draw[thinl] (0,-1.25) .. controls (-1.05,-1.45) and (-1.85,-0.88) .. (-1.85,-0.22);
+    \draw[line width=0.7pt] (-1.85,0) circle (0.22);
+    \node[smlbl] at (-1.85,0) {$G$};
+    % 电流计的虚线位置（转到右侧）
+    \draw[dashl] (0,1.25) .. controls (1.05,1.45) and (1.85,0.88) .. (1.85,0.22);
+    \draw[dashl] (0,-1.25) .. controls (1.05,-1.45) and (1.85,-0.88) .. (1.85,-0.22);
+    \draw[dashl] (1.85,0) circle (0.22);
+    \node[smlbl] at (1.85,0) {$G$};
+  \end{figbox}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+有 $3$ 块平行放置的正方形大导体板 $1$、$2$、$3$，边长为 $L$，板间距为 $d$
+  （$d\ll L$）。将导体板 $1$、$2$、$3$ 分别带电 $q$、$2q$ 和 $3q$（$q>0$），求：
+  \begin{enumerate}
+    \item 各板的电荷分布；
+    \item 将导体板 $1$ 和 $3$ 接地，达平衡后，各板电荷分布。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\end{timu}

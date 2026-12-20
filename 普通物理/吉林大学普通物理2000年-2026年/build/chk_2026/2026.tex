@@ -1,0 +1,191 @@
+% =====================================================================
+%  2026 年  吉林大学  普通物理（仅题干，据原卷整理）
+%  原始扫描：原始截图/phys2026_p1.png, 原始截图/phys2026_p2.png
+% =====================================================================
+\yearhead{2026}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+如图所示，一个表面光滑、质量为 $2m$ 的三棱柱放置在光滑水平面上，形成两个倾角分别为 $\alpha$ 和 $\beta$ 的斜面，已知 $\alpha=30^{\circ}$，$\beta=60^{\circ}$。一轻绳跨过顶角处的光滑轻滑轮与质量均为 $m$ 的两物体相连，细绳与棱柱斜面平行。试求三棱柱加速度的大小。
+  \par\smallskip
+  % 原图：原始截图/phys2026_p1.png
+  \begin{figbox}
+    % 光滑水平面上的三棱柱（左倾角 alpha=30°，右倾角 beta=60°，顶角 90°）
+    \draw[ground] (-2.95,0) -- (1.45,0);
+    \fill[black!5] (-2.40,0) -- (0,1.386) -- (0.80,0) -- cycle;
+    \draw[line width=0.8pt] (-2.40,0) -- (0,1.386) -- (0.80,0) -- cycle;
+    \node[lbl] at (-0.48,0.44) {$2m$};
+    % 顶角光滑轻滑轮（圆心 P=(0.015,1.440), r=0.10，切线距两斜面均为 0.14）
+    \draw[fill=white,line width=0.65pt] (0.015,1.440) circle (0.10);
+    \fill (0.015,1.440) circle (0.025);
+    % 严格平行于两斜面的轻绳
+    \draw[thinl] (-1.128,0.896) -- (-0.035,1.527);
+    \draw[thinl] (0.102,1.490) -- (0.446,0.893);
+    % 左斜面物块（紧贴 30° 斜面，半高 0.14）
+    \begin{scope}[shift={(-1.370,0.756)},rotate=30]
+      \draw[fill=white,line width=0.7pt] (-0.28,-0.14) rectangle (0.28,0.14);
+      \node[smlbl] at (0,0) {$m$};
+    \end{scope}
+    % 右斜面物块（紧贴 60° 斜面，半高 0.14）
+    \begin{scope}[shift={(0.571,0.676)},rotate=-60]
+      \draw[fill=white,line width=0.7pt] (-0.25,-0.14) rectangle (0.25,0.14);
+      \node[smlbl] at (0,0) {$m$};
+    \end{scope}
+    % 底角 alpha 与 beta
+    \draw[thinl] (-1.92,0) arc (0:30:0.48);
+    \node[smlbl] at (-1.72,0.16) {$\alpha$};
+    \draw[thinl] (0.42,0) arc (180:120:0.38);
+    \node[smlbl] at (0.26,0.20) {$\beta$};
+  \end{figbox}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+如图所示，质量为 $m$ 的小环套在固定的水平光滑杆上，通过长为 $l$ 的不可伸长轻绳与质量同为 $m$ 的小球连接。现将轻绳水平拉直，使小球由静止释放。试问：当轻绳摆至与水平杆夹角为 $\theta$ 时，绳中张力 $T$ 为多大？
+  \par\smallskip
+  % 原图：原始截图/phys2026_p1.png
+  \begin{figbox}
+    % 固定的水平光滑杆（两端固定端示意）
+    \draw[wall] (-1.68,0.82) rectangle (-1.52,1.18);
+    \draw[wall] (1.62,0.82) rectangle (1.78,1.18);
+    \draw[line width=0.9pt] (-1.52,1.00) -- (1.62,1.00);
+    \node[smlbl,above] at (1.12,1.05) {光滑杆};
+    % 套在杆上的小环 m
+    \coordinate (A) at (-0.80,1.00);
+    \coordinate (B) at (0.642,0.099);
+    \draw[fill=white,line width=0.75pt] (-0.93,0.88) rectangle (-0.67,1.12);
+    \node[smlbl,above] at (-0.80,1.16) {$m$};
+    % 轻绳（长 l，与水平杆夹角 theta=32°）及小球 m
+    \draw[line width=0.7pt] (A) -- (B);
+    \draw[fill=white,line width=0.75pt] (B) circle (0.11);
+    \node[smlbl,right] at (0.78,0.09) {$m$};
+    \node[smlbl,below left] at (-0.12,0.52) {$l$};
+    % 夹角 theta（严格以小环中心 A 为圆心）
+    \draw[thinl] (-0.12,1.00) arc (0:-32:0.68);
+    \node[smlbl] at (0.04,0.78) {$\theta$};
+  \end{figbox}
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+如图所示，一质量为 $2m$、半径为 $R$ 的均质圆盘静置于光滑水平面上，圆盘中心不固定。一质量为 $m$ 的人（视为质点）初始时停在圆盘边缘上。当人以恒定的相对速率 $v_r$ 沿圆盘边缘顺时针走动后，试求：
+  \begin{enumerate}
+    \item 圆盘质心的速度 $v_C$ 和绕自身质心旋转的角速度 $\omega$ 的大小；
+    \item 人和圆盘之间相互作用力的大小。
+  \end{enumerate}
+  \par\smallskip
+  % 原图：原始截图/phys2026_p1.png
+  \begin{figbox}
+    % 光滑水平面上的自由均质圆盘（质量 2m，半径 R）
+    \draw[line width=0.8pt,fill=black!4] (0,0) circle (1.05);
+    \fill (0,0) circle (0.038);
+    \node[smlbl,below] at (0,-0.06) {$C$};
+    \node[smlbl] at (0,-0.46) {$2m$};
+    \draw[ax] (0,0) -- (140:1.05);
+    \node[smlbl,above right] at (140:0.55) {$R$};
+    % 边缘上的人（质点 m）及顺时针相对速度 v_r
+    \fill (0,1.05) circle (0.06);
+    \node[smlbl,above left] at (-0.04,1.10) {人 $(m)$};
+    \draw[ax] (0.06,1.05) -- (0.92,1.05);
+    \node[smlbl,above] at (0.52,1.09) {$v_r$};
+  \end{figbox}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+如图所示，$1\,\mathrm{mol}$ 理想气体（$\gamma=1.4$）在状态 1 的参量为 $V_1=2.0\times10^{-2}\,\mathrm{m^3}$、$T_1=300\,\mathrm{K}$；在状态 2 的参量为 $V_2=4.0\times10^{-2}\,\mathrm{m^3}$、$T_2=300\,\mathrm{K}$。图中曲线 $1\to2$ 为等温线，$1\to3$ 为绝热线，$3\to2$ 为等压线。试求：
+  \begin{enumerate}
+    \item 在同一 $p$-$V$ 图上，一条等温线和一条绝热线能否有两个交点？并说明原因；
+    \item 计算从状态 1 到状态 2 以及从状态 3 到状态 2 的熵变 $\Delta S_{1\to2}$ 与 $\Delta S_{3\to2}$。
+  \end{enumerate}
+  \par\smallskip
+  % 原图：原始截图/phys2026_p1.png
+  \begin{figbox}
+    % p-V 图：1->2 等温，1->3 绝热，3->2 等压
+    \draw[ax] (0,0) -- (4.15,0) node[right,smlbl] {$V/(10^{-2}\,\mathrm{m^3})$};
+    \draw[ax] (0,0) -- (0,2.70) node[above,smlbl] {$p/\mathrm{Pa}$};
+    \node[smlbl,below left] at (0,0) {$O$};
+    \coordinate (A) at (1.50,2.10);
+    \coordinate (B) at (3.00,1.05);
+    \coordinate (C) at (2.461,1.05);
+    \draw[dashl] (A) -- (1.50,0);
+    \draw[dashl] (B) -- (3.00,0);
+    % 1->2 等温线 (pV=3.15)，1->3 绝热线 (pV^{1.4}=const)，3->2 等压线
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.52 with {\arrow{Stealth}}}]
+      plot[domain=1.50:3.00,samples=45] (\x,{3.15/\x});
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.52 with {\arrow{Stealth}}}]
+      plot[domain=1.50:2.461,samples=45] (\x,{2.10*pow(1.50/\x,1.4)});
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.58 with {\arrow{Stealth}}}]
+      (C) -- (B);
+    \foreach \pt/\lab/\pos in {A/1/above left,B/2/right,C/3/below left}
+      \fill (\pt) circle (0.04) node[\pos,smlbl] {$\lab$};
+    \node[smlbl,below] at (1.50,-0.06) {$2.0$};
+    \node[smlbl,below] at (3.00,-0.06) {$4.0$};
+  \end{figbox}
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+如图所示，半径分别为 $R_1$ 和 $R_2$ 的两个薄同心导体球面，内导体球面带电荷量为 $q_1$，外导体球面带电荷量为 $q_2$。试求：
+  \begin{enumerate}
+    \item 空间各区域电场强度 $E(r)$ 的分布；
+    \item 两同心导体球面之间的电势差 $U_{12}$；
+    \item 设外球面离地面很远（地面处于无穷远处），如果用细导线将外导体球面与地面相连（接地），此时两同心导体球面各自的带电荷量为多少？
+  \end{enumerate}
+  \par\smallskip
+  % 原图：原始截图/phys2026_p2.png
+  \begin{figbox}
+    % 两个薄同心导体球面截面（空心薄球壳）
+    \draw[line width=0.8pt] (0,0) circle (0.65);
+    \draw[line width=0.8pt] (0,0) circle (1.28);
+    \fill (0,0) circle (0.035);
+    \node[smlbl,below left] at (-0.03,-0.03) {$O$};
+    % 内外半径 R1、R2
+    \draw[ax] (0,0) -- (35:0.65);
+    \node[smlbl,above left] at (35:0.38) {$R_1$};
+    \draw[ax] (0,0) -- (-45:1.28);
+    \node[smlbl,above right] at (-45:0.86) {$R_2$};
+    % 电荷量标注
+    \node[smlbl] at (-0.34,-0.32) {$q_1$};
+    \node[smlbl] at (-0.78,0.78) {$q_2$};
+  \end{figbox}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+如图所示，一条载流导线弯成内、外半径分别为 $R_1$ 和 $R_2$ 的闭合半圆形平面回路。回路中通有恒定电流，电流强度大小为 $I$，电流方向如图中箭头所示。试求：
+  \begin{enumerate}
+    \item 半圆形回路在同心圆心 $O$ 点处产生的磁感应强度 $B_O$；
+    \item 如图所示，若沿水平向右的方向加一磁感应强度大小为 $B$ 的均匀磁场，该半圆形平面载流回路在此磁场中所受的磁力矩 $M$ 和具有的磁势能 $E_p$。
+  \end{enumerate}
+  \par\smallskip
+  % 原图：原始截图/phys2026_p2.png
+  \begin{figbox}
+    % 水平向右的均匀磁场 B（稀疏背景磁感线，避开文字标签）
+    \foreach \y in {0.45,1.05,1.65}
+      \draw[ax,thinl] (-2.05,\y) -- (2.05,\y);
+    \node[smlbl,above] at (1.78,1.68) {$B$};
+    % 闭合半圆形载流平面回路（顺时针：外弧向右，右段向左，内弧向左，左段向左）
+    \draw[line width=0.95pt,postaction={decorate},
+      decoration={markings,mark=at position 0.50 with {\arrow{Stealth}}}]
+      (-1.40,0) arc[start angle=180,end angle=0,radius=1.40];
+    \draw[line width=0.95pt,postaction={decorate},
+      decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+      (1.40,0) -- (0.80,0);
+    \draw[line width=0.95pt,postaction={decorate},
+      decoration={markings,mark=at position 0.50 with {\arrow{Stealth}}}]
+      (0.80,0) arc[start angle=0,end angle=180,radius=0.80];
+    \draw[line width=0.95pt,postaction={decorate},
+      decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+      (-0.80,0) -- (-1.40,0);
+    \node[smlbl,above left] at (125:1.45) {$I$};
+    % 同心圆心 O 与半径 R1、R2
+    \fill (0,0) circle (0.038);
+    \node[smlbl,below] at (0,-0.06) {$O$};
+    \draw[dashl] (0,0) -- (0,-0.78);
+    \draw[dashl] (0.80,0) -- (0.80,-0.42);
+    \draw[dashl] (1.40,0) -- (1.40,-0.78);
+    \draw[dim] (0,-0.34) -- (0.80,-0.34) node[midway,below,smlbl] {$R_1$};
+    \draw[dim] (0,-0.72) -- (1.40,-0.72) node[midway,below,smlbl] {$R_2$};
+  \end{figbox}
+\end{minipage}
+\vfill
+\end{timu}

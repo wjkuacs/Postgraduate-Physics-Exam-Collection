@@ -1,0 +1,173 @@
+% =====================================================================
+%  2011 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2011_p1.png, 原始截图/phys2011_p2.png
+% =====================================================================
+\yearhead{2011}
+
+\begin{timu}
+
+\item 质量为 $m$、半径为 $r$ 的均质乒乓球（均质薄球壳模型，对质心的转动惯量
+  $I=\frac{2}{3}mr^2$）置于粗糙水平面上，乒乓球与水平面间的摩擦因数为 $\mu$。
+  开始时，乒乓球绕水平轴的转动角速度为 $\omega_0$，而质心静止，求：
+  (1) 经多长时间乒乓球开始作纯滚动；
+  (2) 乒乓球作纯滚动时质心速度多大。
+  \par\smallskip
+  % 原图：原始截图/phys2011_p1.png
+  \begin{figbox}
+    \draw[ground] (-1.9,0) -- (1.9,0);
+    \draw (0,0.58) circle (0.58);
+    \fill (0,0.58) circle (0.035);
+    \draw[ax] (0.30,1.18) arc (30:150:0.62);
+    \node[smlbl,above] at (0,1.78) {$\omega_0$};
+    \draw[ax] (0.55,0.05) -- (1.18,0.05);
+    \node[smlbl,above] at (0.9,0.08) {$f$};
+    \node[smlbl,below] at (0,-0.02) {粗糙水平面};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 质量为 $m_0$（无水时）的水桶处于静止，桶中装有质量为 $m$ 的水，通过一根
+  绳子施以恒力 $F$ 将水桶提上来，桶中水以恒定的质量速率从桶中漏出来，经时间
+  $T$ 桶变成空的，求变成空桶瞬间，空桶的速率。
+  \par\smallskip
+  % 原图：原始截图/phys2011_p1.png
+  \begin{figbox}
+    \draw (0,0.3) -- (0.18,-0.8) -- (1.22,-0.8) -- (1.4,0.3);
+    \draw (0,0.3) -- (1.4,0.3);
+    \draw (0.2,-0.52) -- (1.2,-0.52);
+    \node[smlbl] at (0.7,-0.20) {$m$};
+    \node[smlbl,below] at (0.7,-0.84) {$m_0$};
+    \draw[ax] (0.7,0.34) -- (0.7,1.05);
+    \node[smlbl,right] at (0.76,0.94) {$F$};
+    \draw[ax] (1.55,-0.35) -- (1.55,-0.72);
+    \node[smlbl,right] at (1.60,-0.52) {漏水};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 一根长为 $3l$ 的轻杆，在杆的两端及距杆一端 $l$ 处各嵌入质量为 $m_0$ 的
+  小球（质点），在距另一端 $l$ 处打孔将杆悬挂于光滑水平轴 $O$ 上。开始时系统
+  静止，一质量为 $m$ 的小铅粒以 $v_0$ 的水平速度射入中间小球并嵌在其中。试求
+  杆在以后摆动中的最大摆角（忽略铅粒与杆相互作用时杆的角位移）。
+  \par\smallskip
+  % 原图：原始截图/phys2011_p1.png
+  \begin{figbox}
+    \draw[line width=1pt] (0,0) -- (3.6,0);
+    \foreach \x in {0,1.2,3.6} {
+      \fill (\x,0) circle (0.07);
+      \node[smlbl,above] at (\x,0.1) {$m_0$};
+    }
+    \fill (2.4,0) circle (0.04);
+    \node[smlbl,above] at (2.4,0.1) {$O$};
+    \draw[dim] (0,-0.28) -- (1.2,-0.28);
+    \node[smlbl,below] at (0.6,-0.30) {$l$};
+    \draw[dim] (0,-0.62) -- (3.6,-0.62);
+    \node[smlbl,below] at (1.8,-0.64) {$3l$};
+    \fill (1.2,0.65) circle (0.06);
+    \node[smlbl,left] at (1.12,0.65) {$m$};
+    \draw[ax] (1.13,0.65) -- (0.48,0.65);
+    \node[smlbl,above] at (0.80,0.68) {$v_0$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 一摩尔理想气体经历如图（$T$-$S$ 图）所示矩形可逆循环，其中 1 状态的体积
+  $V_1=22\times10^{-4}\,\mathrm{m^{3}}$，温度 $T_1=503\,\mathrm{K}$，2 状态的体积
+  $V_2=44\times10^{-4}\,\mathrm{m^{3}}$，3 状态的温度 $T_2=303\,\mathrm{K}$，取
+  $R=8.3\,\mathrm{J\cdot mol^{-1}\cdot K^{-1}}$，$\ln 2=0.7$，求：
+  (1) 此循环的效率；
+  (2) 将循环在 $p$-$V$ 图中画出；
+  (3) 求 $1\to2\to3$ 过程中的熵变。
+  \par\smallskip
+  % 原图：原始截图/phys2011_p2.png
+  \begin{figbox}
+    % 坐标轴
+    \draw[ax] (0,0) -- (0,3.3) node[lbl,above] {$T$};
+    \draw[ax] (0,0) -- (4.7,0) node[lbl,right] {$S$};
+    % 矩形可逆循环（顺时针：1->2->3->4->1）
+    \draw[postaction={decorate},
+      decoration={markings,mark=at position 0.55 with {\arrow{>}}}]
+      (1.2,2.6) -- (3.2,2.6);
+    \draw[postaction={decorate},
+      decoration={markings,mark=at position 0.5 with {\arrow{>}}}]
+      (3.2,2.6) -- (3.2,1.1);
+    \draw[postaction={decorate},
+      decoration={markings,mark=at position 0.45 with {\arrow{>}}}]
+      (3.2,1.1) -- (1.2,1.1);
+    \draw[postaction={decorate},
+      decoration={markings,mark=at position 0.5 with {\arrow{>}}}]
+      (1.2,1.1) -- (1.2,2.6);
+    % 轴刻度
+    \draw (0,2.6) -- (-0.07,2.6);
+    \draw (0,1.1) -- (-0.07,1.1);
+    \draw (1.2,0) -- (1.2,-0.07);
+    \draw (3.2,0) -- (3.2,-0.07);
+    \node[smlbl,left] at (-0.09,2.6) {$T_1$};
+    \node[smlbl,left] at (-0.09,1.1) {$T_2$};
+    \node[smlbl,below] at (1.2,-0.09) {$S_1$};
+    \node[smlbl,below] at (3.2,-0.09) {$S_2$};
+    % 四个状态
+    \node[smlbl,above] at (1.2,2.68) {$1(T_1,S_1)$};
+    \node[smlbl,above] at (3.2,2.68) {$2(T_1,S_2)$};
+    \node[smlbl,right] at (3.25,1.1) {$3(T_2,S_2)$};
+    \node[smlbl,below] at (1.2,1.02) {$4(T_2,S_1)$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 证明一条等温线和一条绝热线不能有两个交点。
+
+  \workslot
+  \workkeep
+\item 半径为 $R$ 的圆环均匀带电，电荷线密度为 $\lambda$（$\lambda>0$），$P$ 为
+  圆环轴线上一点，$P$ 到圆心的距离为 $x$。
+  (1) 求 $P$ 点电场强度与电位；
+  (2) 当 $P$ 点距 $O$ 点很近（$R\gg x$），若在 $P$ 点放一质量为 $m$ 的点电荷
+      $q$（$q<0$），求 $q$ 的振动周期。
+  \par\smallskip
+  % 原图：原始截图/phys2011_p2.png
+  \begin{figbox}
+    \draw (0,0) ellipse (0.55 and 1.0);
+    \draw[dashl] (-2.2,0) -- (2.5,0);
+    \fill (0,0) circle (0.035);
+    \node[smlbl,above] at (0,1.08) {$O$};
+    \node[smlbl,left] at (-0.48,0.1) {$R,\lambda$};
+    \fill (1.65,0) circle (0.055);
+    \node[smlbl,above right] at (1.68,0.04) {$q<0$};
+    \node[smlbl,below right] at (1.66,-0.05) {$m$};
+    \draw[dim] (0,-0.45) -- (1.65,-0.45);
+    \node[smlbl,below] at (0.82,-0.48) {$x$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 半径为 $R$ 的长圆柱形区域内存在轴对称的均匀磁场 $B$，$B$ 随时间变化规律为
+  $B=Kt$（$K>0$ 为常数），
+  方向垂直纸面向里。一边长为 $l$ 的正方形导体回路 $abcd$ 置于其中，$ab$ 边在
+  直径上，且圆心 $O$ 为 $ab$ 边的几何中点，若正方形导体回路单位长度电阻为 $\rho$，求：
+  (1) $ab$、$bc$、$cd$、$da$ 各边的感应电动势；
+(2) 正方形回路中的总感应电动势；
+(3) $ab$、$bc$、$cd$、$da$ 各边两端的电势差（路端电压）
+    $U_{ab}$、$U_{bc}$、$U_{cd}$、$U_{da}$。
+  \par\smallskip
+  % 原图：原始截图/phys2011_p2.png
+  \begin{figbox}
+    \draw (0,0) circle (1.15);
+    \foreach \x/\y in {-0.7/0.5,-0.1/0.7,0.55/0.5,0.75/-0.35,0/-0.65,-0.72/-0.42}
+      \node[smlbl] at (\x,\y) {$\times$};
+    % 正方形 abcd，ab 沿直径，O 为 ab 中点
+    \draw (-0.25,0.62) -- (-0.25,-0.62) -- (0.95,-0.62) -- (0.95,0.62) -- cycle;
+    \fill (0,0) circle (0.035);
+    \node[smlbl,left] at (-0.06,0.05) {$O$};
+    \node[smlbl,left] at (-0.30,0.64) {$a$};
+    \node[smlbl,left] at (-0.30,-0.64) {$b$};
+    \node[smlbl,below] at (0.95,-0.66) {$c$};
+    \node[smlbl,above] at (0.95,0.66) {$d$};
+    \draw[dim] (-0.25,-0.88) -- (0.95,-0.88);
+    \node[smlbl,below] at (0.35,-0.90) {$l$};
+    \draw[ax] (0,0) -- (-0.95,0.64);
+    \node[smlbl,above left] at (-0.62,0.42) {$R$};
+  \end{figbox}
+
+  \workslot
+\end{timu}

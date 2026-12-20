@@ -1,0 +1,110 @@
+% =====================================================================
+%  2011 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2011_p1.png, 原始截图/phys2011_p2.png
+% =====================================================================
+\yearhead{2011}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $m$、半径为 $r$ 的均质乒乓球（均质薄球壳模型，对质心的转动惯量
+  $I=\frac{2}{3}mr^2$）置于粗糙水平面上，乒乓球与水平面间的摩擦因数为 $\mu$。
+  开始时，乒乓球绕水平轴的转动角速度为 $\omega_0$，而质心静止，求：
+  \begin{enumerate}
+    \item 经多长时间乒乓球开始作纯滚动；
+    \item 乒乓球作纯滚动时质心速度多大。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $m_0$（无水时）的水桶处于静止，桶中装有质量为 $m$ 的水，通过一根
+  绳子施以恒力 $F$ 将水桶提上来，桶中水以恒定的质量速率从桶中漏出来，经时间
+  $T$ 桶变成空的，求变成空桶瞬间，空桶的速率。
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一根长为 $3l$ 的轻杆，在杆的两端及距杆一端 $l$ 处各嵌入质量为 $m_0$ 的
+  小球（质点），在距另一端 $l$ 处打孔将杆悬挂于光滑水平轴 $O$ 上。开始时系统
+  静止，一质量为 $m$ 的小铅粒以 $v_0$ 的水平速度射入中间小球并嵌在其中。试求
+  杆在以后摆动中的最大摆角（忽略铅粒与杆相互作用时杆的角位移）。
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一摩尔理想气体经历如图（$T$-$S$ 图）所示矩形可逆循环，其中 1 状态的体积
+  $V_1=22\times10^{-4}\,\mathrm{m^{3}}$，温度 $T_1=503\,\mathrm{K}$，2 状态的体积
+  $V_2=44\times10^{-4}\,\mathrm{m^{3}}$，3 状态的温度 $T_2=303\,\mathrm{K}$，取
+  $R=8.3\,\mathrm{J\cdot mol^{-1}\cdot K^{-1}}$，$\ln 2=0.7$，求：
+  \begin{enumerate}
+    \item 此循环的效率；
+    \item 将循环在 $p$-$V$ 图中画出；
+    \item 求 $1\to2\to3$ 过程中的熵变。
+  \end{enumerate}
+  \par\smallskip
+  % 原图：原始截图/phys2011_p2.png
+  \begin{figbox}
+    % 坐标轴
+    \draw[ax] (0,0) -- (0,3.00) node[above,smlbl] {$T$};
+    \draw[ax] (0,0) -- (4.35,0) node[right,smlbl] {$S$};
+    \node[smlbl,below left] at (0,0) {$O$};
+    \coordinate (P1) at (1.20,2.45);
+    \coordinate (P2) at (3.20,2.45);
+    \coordinate (P3) at (3.20,1.05);
+    \coordinate (P4) at (1.20,1.05);
+    % 矩形可逆循环（顺时针：1->2->3->4->1）
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.52 with {\arrow{Stealth}}}]
+      (P1) -- (P2);
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.52 with {\arrow{Stealth}}}]
+      (P2) -- (P3);
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.52 with {\arrow{Stealth}}}]
+      (P3) -- (P4);
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.52 with {\arrow{Stealth}}}]
+      (P4) -- (P1);
+    % 投影虚线与刻度
+    \draw[dashl] (0,2.45) -- (P1);
+    \draw[dashl] (0,1.05) -- (P4);
+    \draw[dashl] (1.20,0) -- (P4);
+    \draw[dashl] (3.20,0) -- (P3);
+    \node[smlbl,left] at (-0.06,2.45) {$T_1$};
+    \node[smlbl,left] at (-0.06,1.05) {$T_2$};
+    \node[smlbl,below] at (1.20,-0.06) {$S_1$};
+    \node[smlbl,below] at (3.20,-0.06) {$S_2$};
+    % 状态点与标注
+    \foreach \pt in {P1,P2,P3,P4} \fill (\pt) circle (0.04);
+    \node[smlbl,above] at (1.20,2.52) {$1(T_1,S_1)$};
+    \node[smlbl,above] at (3.20,2.52) {$2(T_1,S_2)$};
+    \node[smlbl,right] at (3.26,1.05) {$3(T_2,S_2)$};
+    \node[smlbl,below right] at (1.24,1.00) {$4(T_2,S_1)$};
+  \end{figbox}
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+证明一条等温线和一条绝热线不能有两个交点。
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+半径为 $R$ 的圆环均匀带电，电荷线密度为 $\lambda$（$\lambda>0$），$P$ 为
+  圆环轴线上一点，$P$ 到圆心的距离为 $x$。
+  \begin{enumerate}
+    \item 求 $P$ 点电场强度与电位；
+    \item 当 $P$ 点距 $O$ 点很近（$R\gg x$），若在 $P$ 点放一质量为 $m$ 的点电荷
+    $q$（$q<0$），求 $q$ 的振动周期。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+半径为 $R$ 的长圆柱形区域内存在轴对称的均匀磁场 $B$，$B$ 随时间变化规律为
+  $B=Kt$（$K>0$ 为常数），
+  方向垂直纸面向里。一边长为 $l$ 的正方形导体回路 $abcd$ 置于其中，$ab$ 边在
+  直径上，且圆心 $O$ 为 $ab$ 边的几何中点，若正方形导体回路单位长度电阻为 $\rho$，求：
+  \begin{enumerate}
+    \item $ab$、$bc$、$cd$、$da$ 各边的感应电动势；
+    \item 正方形回路中的总感应电动势；
+    \item $ab$、$bc$、$cd$、$da$ 各边两端的电势差（路端电压）
+    $U_{ab}$、$U_{bc}$、$U_{cd}$、$U_{da}$。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\end{timu}

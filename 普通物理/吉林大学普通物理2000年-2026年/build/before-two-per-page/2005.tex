@@ -1,0 +1,208 @@
+% =====================================================================
+%  2005 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2005_p1.png, 原始截图/phys2005_p2.png,
+%            原始截图/phys2005_p3.png
+% =====================================================================
+\yearhead{2005}
+
+\begin{timu}
+
+\item 用台球棒水平打击质量为 $M$、半径为 $R$ 的静止台球（将台球看成均匀实心球体）。
+  问：球棒要击在球的何处（距球心的竖直高度 $h$ 为多少）才能保证击球后瞬时球即作纯滚动？
+  \par\smallskip
+  % 原图：对照原卷：../普物/2005（647）.pdf，第1页
+  \begin{figbox}
+    \draw[ground] (-1.2,-0.62) -- (1.2,-0.62);
+    \draw (0,0) circle (0.62);
+    \fill (0,0) circle (0.035);
+    \draw[ax] (0,0) -- (0,-0.62) node[midway,left,smlbl] {$R$};
+    \draw[line width=1.1pt] (-1.4,0.28) -- (-0.58,0.28);
+    \draw[ax] (-1.05,0.28) -- (-0.60,0.28);
+    \node[smlbl,above] at (-0.92,0.34) {$F$};
+    \draw[ax] (0,0) -- (0,-0.62) node[midway,left,smlbl] {$R$};
+    \draw[dim] (-0.34,0) -- (-0.34,0.28);
+    \node[smlbl,left] at (-0.39,0.14) {$h$};
+    \draw[ax] (0,0) ++(50:0.82) arc (50:-50:0.82);
+    \node[smlbl,right] at (0.82,0.38) {$\omega$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 半径为 $R$ 的圆盘，绕过中心的竖直固定轴在水平面上以角速度 $\omega$ 匀速转动，
+  一质量 $m$ 的小虫从盘心出发（相对圆盘初速度为 $0$），沿某半径相对圆盘作匀加速
+  直线运动（相对加速度为 $a$）。求：为使小虫能爬到边缘，小虫与盘的摩擦系数的取值
+  在什么范围？
+  \par\smallskip
+  % 原图：原始截图/phys2005_p1.png
+  \begin{figbox}
+    \draw (0,0) circle (1.25);
+    \fill (0,0) circle (0.035);
+    \node[smlbl,below left] at (-0.05,-0.05) {$O$};
+    \draw[ax] (0,0) -- (1.25,0);
+    \node[smlbl,below] at (0.78,-0.06) {$R$};
+    \fill (0.68,0) circle (0.07);
+    \node[smlbl,above left] at (0.62,0.08) {$m$};
+    \draw[ax] (0.76,0) -- (1.10,0);
+    \node[smlbl,above] at (1.03,0.18) {$a$};
+    \draw[ax] (0.35,0.95) arc (155:25:0.52);
+    \node[smlbl,above] at (0,1.52) {$\omega$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 长为 $l$ 的轻杆两端分别与质量 $2m$ 和 $m$ 的小球（质点）固连，构成系统 $A$。
+  该系统在光滑水平面上作匀速无转动的平动，质心速度 $v$；另一质量 $m$ 的小球 $B$
+  （质点）静止在水平面上，与 $A$ 中轻杆中心发生弹性碰撞，试求碰后：
+  (1) 系统 $A$ 质心速度 $v_A$ 及绕质心转动的角速度 $\omega$；
+  (2) 小球 $B$ 的速度 $v_B$。
+  \par\smallskip
+  % 原图：原始截图/phys2005_p2.png
+  \begin{figbox}
+    % 轻杆（两端固连两球）
+    \draw[line width=1.0pt] (-1.45,0.95) -- (1.45,0.95);
+    \fill (-1.45,0.95) circle (0.11);
+    \node[smlbl,above left] at (-1.5,1.08) {$2m$};
+    \fill (1.45,0.95) circle (0.11);
+    \node[smlbl,above right] at (1.5,1.08) {$m$};
+    % 系统 A 的质心与平动速度方向
+    \fill (0,0.95) circle (0.03);
+    \draw[ax] (0,0.9) -- (0,0.2);
+    \node[smlbl,right] at (0.07,0.55) {$v$};
+    % 静止小球 B（位于杆中心前方的碰点）
+    \fill (0.42,-0.32) circle (0.11);
+    \node[smlbl,right] at (0.56,-0.32) {$B$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item (1) $1\,\mathrm{mol}$ 理想气体进行如图可逆循环，$AB$ 为等压过程，$BC$ 为
+  绝热过程，$CD$ 为等压过程，$DA$ 为绝热过程，求循环效率。
+
+  (2) $1\,\mathrm{mol}$ 理想气体从初态 $A(V_1,T_1)$ 进行如图可逆过程（$AB$ 为
+  等压过程，$BC$ 为等体过程）到终态 $C(2V_1,T_1)$，求系统熵变。
+  \par\smallskip
+  % 原图：原始截图/phys2005_p2.png
+  \begin{figbox}
+    % ---------- (1) 循环 p--V 图 ----------
+    \draw[ax] (0,0) -- (2.55,0);
+    \draw[ax] (0,0) -- (0,2.2);
+    \node[smlbl,right] at (2.6,0) {$V$};
+    \node[smlbl,above] at (0,2.26) {$p$};
+    \coordinate (A) at (0.72,1.85);
+    \coordinate (B) at (1.72,1.85);
+    \coordinate (C) at (2.05,0.85);
+    \coordinate (D) at (0.78,0.5);
+    % AB 等压
+    \draw (A) -- (B);
+    \draw[ax] (1.08,1.85) -- (1.36,1.85);
+    % BC 绝热膨胀
+    \draw[postaction={decorate},
+      decoration={markings,mark=at position 0.5 with {\arrow{Stealth}}}]
+      (B) .. controls (1.96,1.5) and (2.08,1.15) .. (C);
+    % CD 等压
+    \draw (C) -- (D);
+    \draw[ax] (1.7,0.72) -- (1.42,0.64);
+    % DA 绝热压缩
+    \draw[postaction={decorate},
+      decoration={markings,mark=at position 0.5 with {\arrow{Stealth}}}]
+      (D) .. controls (0.64,0.95) and (0.6,1.45) .. (A);
+    % 状态点与标注
+    \fill (A) circle (0.035); \fill (B) circle (0.035);
+    \fill (C) circle (0.035); \fill (D) circle (0.035);
+    \node[smlbl,above] at (0.56,1.9) {$A(T_1)$};
+    \node[smlbl,above] at (1.92,1.9) {$B(T_2)$};
+    \node[smlbl,right] at (2.1,0.85) {$C(T_3)$};
+    \node[smlbl,below] at (0.86,0.4) {$D(T_4)$};
+    \node[smlbl] at (1.2,-0.5) {(1)};
+
+    % ---------- (2) 过程 p--V 图 ----------
+    \begin{scope}[xshift=4.35cm]
+      \draw[ax] (0,0) -- (2.55,0);
+      \draw[ax] (0,0) -- (0,2.2);
+      \node[smlbl,right] at (2.6,0) {$V$};
+      \node[smlbl,above] at (0,2.26) {$p$};
+      \coordinate (a) at (0.7,1.85);
+      \coordinate (b) at (1.85,1.85);
+      \coordinate (c) at (1.85,0.9);
+      % AB 等压
+      \draw (a) -- (b);
+      \draw[ax] (1.05,1.85) -- (1.35,1.85);
+      % BC 等体
+      \draw (b) -- (c);
+      \draw[ax] (1.85,1.5) -- (1.85,1.16);
+      % 辅助虚线
+      \draw[dashl] (0.7,1.85) -- (0.7,0);
+      \draw[dashl] (1.85,1.85) -- (1.85,0);
+      \node[smlbl,below] at (0.7,-0.12) {$V_1$};
+      \node[smlbl,below] at (1.85,-0.12) {$2V_1$};
+      \fill (a) circle (0.035); \fill (b) circle (0.035);
+      \fill (c) circle (0.035);
+      \node[smlbl,above] at (0.62,1.92) {$A$};
+      \node[smlbl,above] at (1.96,1.92) {$B$};
+      \node[smlbl,right] at (1.92,0.9) {$C$};
+      \node[smlbl] at (1.2,-0.55) {(2)};
+    \end{scope}
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 半径为 $R$ 的导体圆环 $adbc$，在环内有一半径为 $R/2$ 的磁场区域，其边界与
+  环内切于 $c$ 点，此区域中的磁感应强度方向垂直纸面向里，变化率为 $\Delta B/\Delta t=k$。
+  导线 $ab$ 是圆环的一条直径，与磁场边界相切。设导线 $ab$ 及被其所分的两个半圆
+  $adb$ 和 $acb$ 的电阻均为 $r$，用一内阻为 $r$ 的电流计 $G$ 接在 $a$、$b$ 两点，
+  电流计位于纸面内，忽略电流计导线内阻。试求：
+  (1) 通过电流计的电流；
+  (2) 将半圆 $adb$ 绕直径转过 $90^{\circ}$ 折成与纸面垂直，通过电流计的电流；
+  (3) 在 (1) 的情况下，改变电流计的位置，将其转到虚线位置，通过电流计的电流。
+  \par\smallskip
+  % 原图：原始截图/phys2005_p2.png
+  \begin{figbox}
+    % 导体圆环与直径 ab
+    \draw (0,0) circle (1.3);
+    \draw (0,1.3) -- (0,-1.3);
+    \node[smlbl,above] at (0,1.38) {$a$};
+    \node[smlbl,below] at (0,-1.38) {$b$};
+    \node[smlbl,right] at (1.36,0.08) {$d$};
+    % 磁场区域（半径 R/2，与圆环内切于 c，与 ab 相切于圆心）
+    \draw (-0.65,0) circle (0.65);
+    \node[smlbl] at (-1.44,-0.2) {$c$};
+    \foreach \x/\y in {-0.95/0.28,-0.65/0.42,-0.35/0.28,-0.95/-0.28,
+      -0.65/-0.42,-0.35/-0.28,-0.65/0.02} {\node[smlbl] at (\x,\y) {$\times$};}
+    % 电流计 G（实线位置，接在 a、b 之间）
+    \draw[thinl] (0,1.3) .. controls (-0.9,1.52) and (-1.9,0.86) .. (-1.85,0.173);
+    \draw[thinl] (0,-1.3) .. controls (-0.9,-1.52) and (-1.9,-0.86) .. (-1.85,-0.173);
+    \draw (-1.95,0) circle (0.2);
+    \node[smlbl] at (-1.95,0) {$G$};
+    % 电流计的虚线位置（转到右侧）
+    \draw[dashl] (0,1.3) .. controls (0.9,1.52) and (1.95,0.86) .. (1.9,0.173);
+    \draw[dashl] (0,-1.3) .. controls (0.9,-1.52) and (1.95,-0.86) .. (1.9,-0.173);
+    \draw[dashl] (2.0,0) circle (0.2);
+    \node[smlbl] at (2.0,0) {$G$};
+  \end{figbox}
+
+\newpage
+  \workslot
+  \workkeep
+\item 有 $3$ 块平行放置的正方形大导体板 $1$、$2$、$3$，边长为 $L$，板间距为 $d$
+  （$d\ll L$）。将导体板 $1$、$2$、$3$ 分别带电 $q$、$2q$ 和 $3q$（$q>0$），求：
+  (1) 各板的电荷分布；
+  (2) 将导体板 $1$ 和 $3$ 接地，达平衡后，各板电荷分布。
+  \par\smallskip
+  % 原图：原始截图/phys2005_p3.png
+  \begin{figbox}
+    % 三块平行导体板
+    \draw (-1.2,-0.55) rectangle (-1.08,1.65);
+    \draw (0,-0.55) rectangle (0.12,1.65);
+    \draw (1.2,-0.55) rectangle (1.32,1.65);
+    \node[smlbl,above] at (-1.14,1.68) {$1$};
+    \node[smlbl,above] at (0.06,1.68) {$2$};
+    \node[smlbl,above] at (1.26,1.68) {$3$};
+    % 板间距 d
+    \draw[dim] (-1.06,-0.78) -- (-0.02,-0.78);
+    \node[smlbl,below] at (-0.54,-0.84) {$d$};
+    \draw[dim] (0.14,-0.78) -- (1.18,-0.78);
+    \node[smlbl,below] at (0.66,-0.84) {$d$};
+  \end{figbox}
+
+  \workslot
+\end{timu}

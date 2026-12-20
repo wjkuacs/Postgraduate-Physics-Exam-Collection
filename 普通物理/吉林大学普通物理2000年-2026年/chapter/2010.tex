@@ -1,0 +1,139 @@
+% =====================================================================
+%  2010 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2010_p1.png, 原始截图/phys2010_p2.png,
+%            原始截图/phys2010_p3.png
+% =====================================================================
+\yearhead{2010}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+边长比为 $3:4:5$ 的斜面固定在转盘上，一小木块（质点）静止在斜面上，斜面与
+  木块间摩擦因数为 $\mu$。求此木块能保持在离转盘中心的水平距离为 $r$ 处、相对
+  转盘不动时的最小转动角速度 $\omega$。
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+在光滑水平面上，两质量分别为 $m_1$ 和 $m_2$ 的小球（质点）用长为 $l$ 的
+  轻线相连，开始时线正好拉直，$m_1$ 和 $m_2$ 相对光滑水平面速度为 $v_1$ 和
+  $v_2$（$v_1>v_2$），方向相同且垂直于连线。求：
+  \begin{enumerate}
+    \item 系统相对质心的角动量多大？
+    \item 线中张力多大？
+  \end{enumerate}
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+在粗糙的水平面上，半径为 $R$、质量为 $m$ 的均匀圆盘绕过其中心且与盘面
+  垂直的竖直轴转动。已知圆盘初始角速度 $\omega_0$，圆盘与水平面摩擦因数为
+  $\mu$，忽略转轴处摩擦，问多长时间圆盘静止。
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+证明两条绝热线不相交。
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+$1\,\mathrm{mol}$ 刚性双原子分子理想气体进行如图的可逆循环，其中 $a$ 是
+  等压过程，$b$ 是等体过程，$c$ 是绝热过程。状态 $\mathrm{I}$ 为
+  $(V_0,\,400\,\mathrm{K})$，状态 $\mathrm{III}$ 为 $(2V_0,\,300\,\mathrm{K})$，
+  求：
+  \begin{enumerate}
+    \item 循环效率 $\eta$；
+    \item 由 $\mathrm{I}\to\mathrm{II}\to\mathrm{III}$ 的内能变化
+    $\Delta U_{\mathrm{I}\to\mathrm{II}\to\mathrm{III}}$
+    （$R=8.31\,\mathrm{J\cdot mol^{-1}\cdot K^{-1}}$）；
+    \item 由 $\mathrm{I}\to\mathrm{II}\to\mathrm{III}$ 的熵变
+    $\Delta S_{\mathrm{I}\to\mathrm{II}\to\mathrm{III}}$。
+  \end{enumerate}
+  \par\smallskip
+  % 原图：原始截图/phys2010_p2.png
+  \begin{figbox}
+    % 坐标轴
+    \draw[ax] (0,0) -- (3.65,0) node[right,smlbl] {$V$};
+    \draw[ax] (0,0) -- (0,2.85) node[above,smlbl] {$p$};
+    \node[smlbl,below left] at (0,0) {$O$};
+    % 状态点：I(1.2,2.4), II(2.4,2.4), III(2.4,0.909)（gamma=1.4）
+    \coordinate (P1) at (1.20,2.40);
+    \coordinate (P2) at (2.40,2.40);
+    \coordinate (P3) at (2.40,0.909);
+    % a 等压 I->II
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+      (P1) -- (P2);
+    % b 等体 II->III
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.52 with {\arrow{Stealth}}}]
+      (P2) -- (P3);
+    % c 绝热 III->I（严格 pV^{1.4}=const）
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.52 with {\arrow{Stealth}}}]
+      plot[domain=2.40:1.20,samples=40] (\x,{2.40*pow(1.20/\x,1.4)});
+    % 状态点与标注
+    \foreach \pt in {P1,P2,P3} \fill (\pt) circle (0.04);
+    \node[smlbl,above left] at (P1) {$\mathrm{I}$};
+    \node[smlbl,above right] at (P2) {$\mathrm{II}$};
+    \node[smlbl,right] at (2.46,0.91) {$\mathrm{III}$};
+    \node[smlbl,above] at (1.80,2.45) {$a$};
+    \node[smlbl,right] at (2.46,1.65) {$b$};
+    \node[smlbl,below left] at (1.68,1.42) {$c$};
+    % 体积投影与刻度
+    \draw[dashl] (P1) -- (1.20,0);
+    \draw[dashl] (P3) -- (2.40,0);
+    \node[smlbl,below] at (1.20,-0.06) {$V_0$};
+    \node[smlbl,below] at (2.40,-0.06) {$2V_0$};
+  \end{figbox}
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.87\textheight][t]{\linewidth}
+平行板电容器由面积为 $S$、间距为 $d$ 的两正方形平板构成，电容器与理想
+  电源 $U$ 相连。将一面积与极板面积相同、厚度为 $\dfrac{d}{2}$ 的、介电常数为
+  $\varepsilon$ 的均匀电介质板准静地插入电容器，求：
+  \begin{enumerate}
+    \item 插入电介质后，极板间电场强度分布；
+    \item 插入电介质后，介质表面极化电荷面密度；
+    \item 插入电介质前后，电容器能量变化；
+    \item 插入电介质过程中，电源做的功；
+    \item 插入电介质过程中，作用在介质上外力大小。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+长直导线中有电流 $I$，在其一旁有长为 $L$ 的金属棒，金属棒绕其一端 $O$
+  在平面内以角速度 $\omega$ 顺时针匀速转动，$O$ 点与导线距离为 $a$。设长直
+  导线在金属棒旋转平面内，求：
+  \begin{enumerate}
+    \item 当金属棒旋转至与导线平行时（$OA$ 处），棒内感应电动势；
+    \item 当金属棒旋转至与导线垂直时（$OB$ 处），棒内感应电动势。
+  \end{enumerate}
+  \par\smallskip
+  % 原图：原始截图/phys2010_p3.png
+  \begin{figbox}
+    % 长直导线（通恒定电流 I，向上）
+    \draw[line width=0.8pt,postaction={decorate},
+      decoration={markings,mark=at position 0.72 with {\arrow{Stealth}}}]
+      (-1.55,-1.25) -- (-1.55,1.25);
+    \node[smlbl,left] at (-1.62,0.55) {$I$};
+    % 金属棒旋转轨迹圆（圆心 O，半径 L）
+    \draw[dashl] (0,0) circle (0.95);
+    % 转轴 O 及距导线距离 a
+    \fill (0,0) circle (0.045);
+    \node[smlbl,above right] at (0.04,0.04) {$O$};
+    \draw[dashl] (-1.55,0) -- (0,0);
+    \node[smlbl,above] at (-0.78,0.04) {$a$};
+    % 金属棒位置 OA（平行导线，O 端向上，A 在下方，实线）与 OB（垂直导线，B 靠近导线）
+    \draw[line width=1.1pt] (0,0) -- (0,-0.95);
+    \fill (0,-0.95) circle (0.035);
+    \node[smlbl,below] at (0,-1.00) {$A$};
+    \node[smlbl,right] at (0.05,-0.48) {$L$};
+    \draw[line width=1.0pt] (0,0) -- (-0.95,0);
+    \fill (-0.95,0) circle (0.035);
+    \node[smlbl,above left] at (-0.98,0.02) {$B$};
+    % 顺时针旋转角速度 omega
+    \draw[ax] (30:1.12) arc[start angle=30, end angle=-35, radius=1.12];
+    \node[smlbl,right] at (-15:1.16) {$\omega$};
+  \end{figbox}
+\end{minipage}
+\vfill
+\end{timu}

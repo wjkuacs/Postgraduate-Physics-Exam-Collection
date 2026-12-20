@@ -1,0 +1,136 @@
+% =====================================================================
+%  2019 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2019_p1.png, 原始截图/phys2019_p2.png
+% =====================================================================
+\yearhead{2019}
+
+\begin{timu}
+
+\item 物体以 $v_0$ 的初速度竖直上抛，受阻力 $f$ 与速度平方成正比，大小表示为 $f=mgk^2v^2$，其中 $m$ 为物体质量，$k$ 为常量，证明此物体回到抛出点时速度 $v_1=\sqrt{\dfrac{v_0^2}{1+(kv_0)^2}}$。
+
+  \workslot
+  \workkeep
+\item 一根长 $2l$、质量为 $2m_0$ 的均匀细杆，可绕过中点的固定轴在水平面自由转动，过其中点 $l/3$ 处各有两个质量为 $m$ 的小珠子，开始时杆的转动角速度为 $\omega_0$，两小球相对静止。当释放小珠子后，小珠子无摩擦向两端移动：
+
+(1) 当小球滑至杆端时，杆的角速度多大？
+
+(2) 当小球滑至杆端时，小球相对杆的速度多大？
+
+(3) 当小球脱离杆瞬间，小球的速度多大？
+
+  \workslot
+  \workkeep
+\item 足球质量为 $m$，从 $H=4h_0$ 的高度下落，落地后经历时间 $\tau$，之后能上升的最大高度为 $h_0$。求：
+
+(1) 足球对地面作用力；
+
+(2) 在上升 $h_0/2$ 处与一质量为 $m_0$ 的静止物体相碰并粘连，二者上升最大高度。
+
+  \workslot
+  \workkeep
+\item 如图所示理想气体的可逆循环，$ab$ 绝热，$bc$ 等压，$ca$ 等体。
+
+(1) 证明 $\eta=1-\gamma\dfrac{\dfrac{T_b}{T_c}-1}{\dfrac{T_a}{T_c}-1}$；
+
+(2) 求 $a\to b$ 的熵变。
+
+\par\smallskip
+% 原图：原始截图/phys2019_p1.png
+\begin{figbox}
+  % 坐标轴
+  \draw[ax] (0,0) -- (3.9,0) node[below] {$V$};
+  \draw[ax] (0,0) -- (0,2.85) node[left] {$p$};
+  % 循环 a(绝热)→b(等压)→c(等体)→a
+  \draw[postaction={decorate},
+        decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+    (1.00,2.35) .. controls (1.55,1.55) and (2.20,1.05) .. (2.90,0.75);
+  \draw[ax] (2.90,0.75) -- (1.00,0.75);
+  \draw[ax] (1.00,0.75) -- (1.00,2.35);
+  % 状态点
+  \fill (1.00,2.35) circle (0.04);
+  \fill (2.90,0.75) circle (0.04);
+  \fill (1.00,0.75) circle (0.04);
+  \node[smlbl,above left] at (0.98,2.38) {$a$};
+  \node[smlbl,right] at (2.96,0.75) {$b$};
+  \node[smlbl,below left] at (0.96,0.70) {$c$};
+  % 坐标刻度与虚线
+  \draw[dashl] (1.00,2.35) -- (0,2.35);
+  \draw[dashl] (1.00,0.75) -- (0,0.75);
+  \draw[dashl] (1.00,0.75) -- (1.00,0);
+  \draw[dashl] (2.90,0.75) -- (2.90,0);
+  \draw[thinl] (-0.07,2.35) -- (0.07,2.35);
+  \node[smlbl,left] at (-0.09,2.35) {$p_2$};
+  \draw[thinl] (-0.07,0.75) -- (0.07,0.75);
+  \node[smlbl,left] at (-0.09,0.75) {$p_1$};
+  \draw[thinl] (1.00,0.07) -- (1.00,-0.07);
+  \node[smlbl,below] at (1.00,-0.10) {$V_1$};
+  \draw[thinl] (2.90,0.07) -- (2.90,-0.07);
+  \node[smlbl,below] at (2.90,-0.10) {$V_2$};
+\end{figbox}
+
+  \workslot
+  \workkeep
+\item 半径为 $R$ 的圆环均匀带电 $q$，$P$ 为圆环轴线上一点与圆心相距 $x$，求：
+
+(1) $O$ 点、$P$ 点电场强度；
+
+(2) 把带电量为 $q_0$ 的电荷从 $O$ 点移动到 $P$ 点做的功。
+
+\par\smallskip
+% 原图：原始截图/phys2019_p2.png
+\begin{figbox}
+  % 圆环（侧视为椭圆）
+  \draw (-1.10,0) ellipse (0.30 and 1.00);
+  \fill (-1.10,0) circle (0.03);
+  \node[smlbl,below] at (-1.10,-0.05) {$O$};
+  \draw[thinl] (-1.10,0) -- (-1.10,1.00);
+  \node[smlbl,left] at (-1.13,0.45) {$R$};
+  % 轴线与 P 点
+  \draw[dashl] (-1.10,0) -- (1.55,0);
+  \fill (0.70,0) circle (0.035);
+  \node[smlbl,below] at (0.70,-0.13) {$P$};
+  % 环上边缘到 P 的连线与轴夹角 θ
+  \draw[thinl] (-1.10,1.00) -- (0.70,0);
+  \node[smlbl,above] at (-0.30,0.64) {$r$};
+  \draw (0.15,0) arc (180:151:0.55);
+  \node[smlbl] at (0.02,0.15) {$\theta$};
+  % O 到 P 的距离 x
+  \draw[dim] (-1.10,-1.15) -- (0.70,-1.15);
+  \draw[dashl] (-1.10,-1.02) -- (-1.10,-1.20);
+  \draw[dashl] (0.70,-0.28) -- (0.70,-1.20);
+  \node[smlbl,below] at (-0.20,-1.18) {$x$};
+  % 轴线上 P 点的电场方向
+  \draw[ax] (1.05,0) -- (1.75,0) node[right,smlbl] {$E$};
+\end{figbox}
+
+  \workslot
+  \workkeep
+\item 通有电流 $I$ 的长直导线，右侧有一边长 $2a$ 的正方形线框，其中心与长直导线相距为 $b$。求：
+
+(1) 二者的互感系数；
+
+(2) 正方形线框以速度 $v$ 向右运动，当 $b=x$ 时，正方形线框的感应电动势。
+
+\par\smallskip
+% 原图：原始截图/phys2019_p2.png
+\begin{figbox}
+  % 长直导线与电流方向
+  \draw[line width=0.7pt] (0,-1.15) -- (0,1.05);
+  \draw[ax] (0,0.78) -- (0,1.34);
+  \node[smlbl,left] at (-0.10,1.02) {$I$};
+  % 正方形线框（边长 2a），中心距导线 b
+  \draw (1.30,-0.60) rectangle (2.70,0.60);
+  \node[smlbl,above] at (2.00,0.63) {$2a$};
+  \fill (2.00,0) circle (0.03);
+  % 面积元（宽 dr 的窄条）
+  \draw[wall] (1.48,-0.60) rectangle (1.63,0.60);
+  \node[smlbl,below] at (1.555,-0.66) {$dr$};
+  % b：导线到线框中心的距离
+  \draw[dashl] (0,0) -- (2.00,0);
+  \draw[dim] (0,-0.95) -- (2.00,-0.95);
+  \draw[dashl] (2.00,0) -- (2.00,-1.01);
+  \node[smlbl,below] at (1.00,-0.98) {$b$};
+\end{figbox}
+
+  \workslot
+\end{timu}

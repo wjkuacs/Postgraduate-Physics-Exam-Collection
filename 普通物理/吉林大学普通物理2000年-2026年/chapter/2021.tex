@@ -1,0 +1,84 @@
+% =====================================================================
+%  2021 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2021_p1.png, 原始截图/phys2021_p2.png
+% =====================================================================
+\yearhead{2021}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $m=50\,\mathrm{kg}$ 的人站在电梯的秤上，电梯开始运动时，秤读数为 $75\,\mathrm{kg}$，求：
+  \begin{enumerate}
+    \item 电梯的加速度大小和方向；
+    \item 若读数为 $25\,\mathrm{kg}$，此时电梯的加速度大小和方向；
+    \item 电梯加速度多大时，秤读数为 0？
+  \end{enumerate}
+  （重力加速度取 $g=9.8\,\mathrm{m/s^2}$。）
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $m$ 的物体从光滑轨道顶端 $A$ 点，由静止开始沿轨道滑下，沿半径为 $R$ 的圆环部分最低点 $B$ 与另一质量为 $m_0$ 的静止物体发生弹性碰撞，碰撞后 $m_0$ 沿圆环上升，并在高度为 $h_0$ 处脱离圆环，而 $m$ 则沿轨道上升后又滑下，并在 $m_0$ 脱离点脱离圆环，试求：
+  \begin{enumerate}
+    \item $m$ 与 $m_0$ 之比；
+    \item $A$ 点高度 $h$。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $m$ 的子弹以速度 $v_0$ 射入质量为 $m_0$、半径为 $R$ 的均质圆盘的边缘，并留在其中，$v_0$ 的方向与入射处圆盘半径垂直，求以下两种情况下子弹射入圆盘后系统动能：
+  \begin{enumerate}
+    \item 盘心处有一垂直盘面的光滑固定轴；
+    \item 圆盘是自由的。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+  \begin{enumerate}[topsep=0pt]
+    \item 试以温度 $T$ 为纵坐标、熵 $S$ 为横坐标画出卡诺循环图线；
+    \item 证明在 $T$-$S$ 图中任何曲线下的面积在数值上表示这一过程系统与外界交换热量；
+    \item 由 $T$-$S$ 图推出卡诺循环效率。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+两个无限大的均匀带电平板平行放置，两板之间距离为 $d$，两平板所带电荷面密度均为 $\sigma$（$\sigma>0$），求：
+  \begin{enumerate}
+    \item 各区域电场强度；
+    \item 两板间电势差。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+在半径为 $R$ 的长圆柱形区域内存在轴对称的均匀磁场 $B$，大小随时间变化为 $B=kt$（$k>0$ 为常数），方向垂直纸面向里。一边长为 $l$ 的正方形平面导体回路 $abcd$ 置于均匀磁场中，图中导体回路的 $ab$ 边在圆柱形区域的直径上，且圆柱形区域的圆心 $O$ 为 $ab$ 边的中点，求：
+  \begin{enumerate}
+    \item 空间各处的感生（涡旋）电场强度分布；
+    \item 导体回路各边 $ab$、$bc$、$cd$、$da$ 上的感应电动势以及回路的总感应电动势。
+  \end{enumerate}
+\par\smallskip
+% 原图：原始截图/phys2021_p2.png
+\begin{figbox}
+  % 圆柱形均匀磁场区域（半径 R，垂直纸面向里）
+  \draw[dashl,line width=0.65pt] (0,0) circle (1.30);
+  \draw[dashl] (0,-1.30) -- (0,1.30);
+  \foreach \x/\y in {-0.95/0.30, -0.55/0.92, 0.35/1.02, 0.92/0.55,
+                     0.92/-0.55, 0.35/-1.02, -0.55/-0.92, -0.95/-0.30}
+    \node[smlbl] at (\x,\y) {$\times$};
+  \node[smlbl] at (-0.65,0) {$B$};
+  % 磁场半径 R
+  \draw[ax] (0,0) -- (215:1.30);
+  \node[smlbl,above left] at (215:0.72) {$R$};
+  % 正方形导体回路 abcd：ab 边在竖直直径上，圆心 O 为 ab 中点
+  \draw[line width=0.9pt] (0,0.48) -- (0.96,0.48) -- (0.96,-0.48) -- (0,-0.48) -- cycle;
+  \fill (0,0) circle (0.038);
+  \node[smlbl,left] at (-0.06,0) {$O$};
+  \node[smlbl,above left] at (0,0.48) {$a$};
+  \node[smlbl,below left] at (0,-0.48) {$b$};
+  \node[smlbl,below] at (0.96,-0.52) {$c$};
+  \node[smlbl,above] at (0.96,0.52) {$d$};
+  \node[smlbl,below] at (0.48,-0.50) {$l$};
+\end{figbox}
+\end{minipage}
+\vfill
+\end{timu}

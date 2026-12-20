@@ -1,0 +1,174 @@
+% =====================================================================
+%  2013 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2013_p1.png, 原始截图/phys2013_p2.png
+% =====================================================================
+\yearhead{2013}
+
+\begin{timu}
+
+\item 一根光滑钢丝弯成如图形状，其上套一小环（质点），当钢丝以恒定角速度
+  $\omega$ 绕其竖直轴旋转时，小环在其任何位置均能静止，求钢丝的形状
+  （写出 $y$ 与 $x$ 的关系）。
+  \par\smallskip
+  % 原图：原始截图/phys2013_p1.png
+  \begin{figbox}
+    % 坐标轴（y 轴即旋转轴）
+    \draw[ax] (0,-0.25) -- (0,3.15);
+    \draw[ax] (-0.25,0) -- (3.30,0);
+    \node[smlbl,below left] at (-0.06,-0.04) {$O$};
+    \node[smlbl,left] at (-0.06,3.06) {$y$};
+    \node[smlbl,below] at (3.24,-0.06) {$x$};
+    % 钢丝形状（子午线截线）
+    \draw[domain=0:2.55,samples=70] plot (\x,{0.45*\x*\x});
+    % 套在钢丝上的小环
+    \node[ball,minimum size=2.8mm] at (1.45,0.946) {};
+    % 绕竖直轴的恒定角速度
+    \draw[ax] (0.50,2.55) arc (0:320:0.50 and 0.18);
+    \node[smlbl] at (0.80,2.70) {$\omega$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 质量为 $m_1$ 和 $m_2$ 的两物体用细绳相连，绳子套在质量 $m_0$、半径为 $r$
+  的滑轮上，$m_2$ 放在光滑桌面上，$m_1$ 悬挂，设滑轮为均质圆盘，绳子不可伸长，
+  绳子质量及轴承处摩擦忽略，绳子与滑轮间无滑动。求 $m_1$ 的加速度 $a$ 以及绳中
+  张力 $F_{T1}$ 和 $F_{T2}$。
+  \par\smallskip
+  % 原图：原始截图/phys2013_p1.png
+  \begin{figbox}
+    \draw[ground] (-2.8,0) -- (2.0,0);
+    \draw (-2.15,0) rectangle (-1.35,0.55);
+    \node[smlbl] at (-1.75,0.27) {$m_2$};
+    \draw (-1.15,0.45) -- (-0.55,1.15);
+    \draw (-1.15,0.45) -- (-0.55,-0.25);
+    \draw (0,0.45) circle (0.57);
+    \fill (0,0.45) circle (0.03);
+    \node[smlbl] at (0,0.45) {$m_0$};
+    \draw (-0.55,1.15) -- (0,1.15) arc (90:0:0.57) -- (0.57,-1.00);
+    \draw (0.57,-1.00) -- (0.80,-1.00);
+    \draw (0.80,-1.00) rectangle (1.45,-1.65);
+    \node[smlbl] at (1.12,-1.32) {$m_1$};
+    \draw[ax] (1.78,-0.82) -- (1.78,-1.35);
+    \node[smlbl,right] at (1.84,-1.08) {$a$};
+    \draw[ax] (-1.80,0.68) -- (-1.12,0.68);
+    \node[smlbl,above] at (-1.46,0.71) {$F_{T2}$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 质量为 $m$ 的板受恒力 $F$ 作用沿水平面运动，板与水平面之间摩擦系数为
+  $\mu$。板上放着质量为 $m_0$、半径为 $R$ 的圆柱体，
+  (1) 若圆柱在板上作纯滚动，求板的加速度；
+  (2) 为使圆柱作纯滚动，求 $F$ 最大值，设圆柱与板间摩擦系数也是 $\mu$。
+  \par\smallskip
+  % 原图：原始截图/phys2013_p1.png
+  \begin{figbox}
+    \draw[ground] (-2.5,0) -- (2.5,0);
+    \draw[line width=1.2pt] (-2.0,0.18) -- (1.65,0.18);
+    \draw (0.0,0.68) circle (0.50);
+    \fill (0.0,0.68) circle (0.03);
+    \node[smlbl,above] at (0.0,1.21) {$m_0$};
+    \node[smlbl,below] at (-0.95,0.12) {$m$};
+    \draw[ax] (1.65,0.38) -- (2.38,0.38);
+    \node[smlbl,above] at (2.03,0.40) {$F$};
+    \draw[ax] (0.65,0.18) -- (1.18,0.18);
+    \node[smlbl,below] at (0.95,0.13) {$f$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item $3.2$ 克氧气（看作刚性双原子分子理想气体）从初态 $a$（$p_1=1$ 大气压，
+  $V_1=1$ 升）出发，经等压过程到 $b$（$V_2=2$ 升），再经等体过程到 $c$
+  （$p_3=2$ 大气压），又绝热过程到 $d$，$d$ 的温度与 $a$ 相同，最后等温回到
+  $a$ 构成循环。已知 $1$ 大气压 $=10^{5}\,\mathrm{Pa}$，
+  $R=8.31\,\mathrm{J\cdot mol^{-1}\cdot K^{-1}}$，$\ln 64=4.16$，求循环效率
+  并在 $T$-$S$ 图上画出该循环形状。
+  \par\smallskip
+  % 原图：原始截图/phys2013_p2.png
+  \begin{figbox}
+    \draw[ax] (0,0) -- (0,2.8) node[above,smlbl] {$p$};
+    \draw[ax] (0,0) -- (3.5,0) node[right,smlbl] {$V$};
+    \coordinate (a) at (0.8,0.8);
+    \coordinate (b) at (2.3,0.8);
+    \coordinate (c) at (2.3,2.2);
+    \coordinate (d) at (1.25,1.45);
+    \draw[ax] (a) -- (b);
+    \draw[ax] (b) -- (c);
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+      (c) .. controls (2.05,1.65) and (1.55,1.28) .. (d);
+    \draw[postaction={decorate},decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}]
+      (d) .. controls (0.85,1.23) and (0.67,0.91) .. (a);
+    \fill (a) circle (0.035); \fill (b) circle (0.035);
+    \fill (c) circle (0.035); \fill (d) circle (0.035);
+    \node[smlbl,below left] at (a) {$a$};
+    \node[smlbl,below right] at (b) {$b$};
+    \node[smlbl,above right] at (c) {$c$};
+    \node[smlbl,left] at (d) {$d$};
+    \draw[dashl] (a) -- (0.8,0);
+    \draw[dashl] (b) -- (2.3,0);
+    \node[smlbl,below] at (0.8,-0.08) {$V_1$};
+    \node[smlbl,below] at (2.3,-0.08) {$V_2$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 平行板电容器极板面积 $S$、板间距为 $d$，其间充满两部分均匀介质，介电常数为
+  $\varepsilon_1$ 的介质与极板接触面积为 $S_1$，介电常数为 $\varepsilon_2$ 的
+  介质与极板接触面积为 $S_2$（$S_1+S_2=S$），电容器与理想电源 $U$ 相连，求：
+  (1) 电容器电容；
+  (2) 电场强度与电位移矢量分布；
+  (3) 两个介质界面极化电荷分布。
+  \par\smallskip
+  % 原图：原始截图/phys2013_p2.png
+  \begin{figbox}
+    \draw[line width=1pt] (-1.5,0.65) -- (1.5,0.65);
+    \draw[line width=1pt] (-1.5,-0.65) -- (1.5,-0.65);
+    \draw (-0.25,-0.65) rectangle (0.25,0.65);
+    \node[smlbl] at (-0.86,0) {$\varepsilon_1$};
+    \node[smlbl] at (0.85,0) {$\varepsilon_2$};
+    \draw[dim] (-1.5,-0.92) -- (1.5,-0.92);
+    \node[smlbl,below] at (0,-0.94) {$S=S_1+S_2$};
+    \draw[dim] (1.76,-0.65) -- (1.76,0.65);
+    \node[smlbl,right] at (1.80,0) {$d$};
+    \draw (1.5,0.65) -- (2.05,0.65) -- (2.05,0.15);
+    \draw (1.5,-0.65) -- (2.05,-0.65) -- (2.05,-0.05);
+    \draw[line width=1pt] (1.88,0.15) -- (2.22,0.15);
+    \draw[line width=1.5pt] (1.94,-0.05) -- (2.16,-0.05);
+    \node[smlbl,right] at (2.24,0.05) {$U$};
+  \end{figbox}
+
+  \workslot
+  \workkeep
+\item 半径为 $R_1$ 的金属圆环放置在与其垂直的匀强磁场中，磁感应强度为 $B$，方向
+  垂直纸面向里，圆环总电阻为 $R$。在金属圆环圆心处水平放置一半径为 $R_2$
+  （$R_2\ll R_1$）的小圆环，小圆环电阻为 $r$，小圆环表面绝缘，与金属圆环共面
+  且同心。有一直导线在金属环上以 $V$ 向右水平滑动，运动过程中长直导线始终与
+  金属圆环保持接触，求直导线从 $ab$ 滑到 $cd$ 时，通过小圆环横截面的电量。
+  已知直导线在 $ab$ 时，与金属圆环接触点长度为 $\sqrt{2}R_1$，电阻为
+  $\dfrac{13}{16}R$，$ab$、$cd$ 距圆心 $\dfrac{1}{\sqrt{2}}R_1$。
+  \par\smallskip
+  % 原图：原始截图/phys2013_p2.png
+  \begin{figbox}
+    \draw (0,0) circle (1.30);
+    \draw (0,0) circle (0.38);
+    \fill (0,0) circle (0.03);
+    \node[smlbl,below] at (0,-0.08) {$O$};
+    \node[smlbl] at (0,0.22) {$r$};
+    \draw[dashl] (0,0) -- (0,-1.30);
+    \node[smlbl,below] at (0,-1.32) {$R_1$};
+    \draw[thinl] (-0.92,-0.92) -- (-0.92,0.92);
+    \draw[thinl] (0.92,-0.92) -- (0.92,0.92);
+    \node[smlbl,left] at (-0.92,0.98) {$a$};
+    \node[smlbl,left] at (-0.92,-1.0) {$b$};
+    \node[smlbl,right] at (0.92,0.98) {$c$};
+    \node[smlbl,right] at (0.92,-1.0) {$d$};
+    \draw[ax] (-1.65,0.72) -- (-1.65,-0.72);
+    \node[smlbl,left] at (-1.68,0) {$V$};
+    \draw[ax] (-1.20,0.50) -- (-1.05,0.50);
+    \node[smlbl,above] at (-1.30,0.52) {$I$};
+    \draw[dashl] (0,0) -- (1.30,0.0);
+    \node[smlbl,below] at (0.72,-0.07) {$R_2$};
+  \end{figbox}
+
+  \workslot
+\end{timu}

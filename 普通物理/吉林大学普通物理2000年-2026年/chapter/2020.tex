@@ -1,0 +1,111 @@
+% =====================================================================
+%  2020 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2020_p1.png, 原始截图/phys2020_p2.png
+% =====================================================================
+\yearhead{2020}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+当汽船以 $15\,\mathrm{km/h}$ 的速度向正北方向航行时，船上的人观察到烟囱里的烟飘向正东方向；过了一会，船以 $25\,\mathrm{km/h}$ 的速度向正东方向航行，船上的人观察到烟飘向正西北方向。若这两次航行期间风速大小与方向均保持不变，求风速的大小及其方向。
+
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+光滑水平面 $AB$ 与竖直面内的半圆形导轨在 $B$ 点衔接，导轨半径为 $R$，一个质量为 $m$ 的静止小球在 $A$ 处压缩轻弹簧，释放后小球获得一向右速度，经过 $B$ 点时，进入导轨瞬间对导轨压力为其重力的 7 倍，之后小球向上运动恰好能沿轨道运动到 $C$ 点，求：
+  \begin{enumerate}
+    \item 释放小球前弹簧的弹性势能；
+    \item 小球由 $B$ 到 $C$ 克服阻力做功；
+    \item 小球离开 $C$ 点落回地面时动能大小。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+将一水平方向的瞬时冲量 $I$ 作用在静止于粗糙水平地面上的均质实心小球上。已知小球质量为 $m_0$、半径为 $R$，对质心的转动惯量 $J=\frac{2}{5}m_0R^2$。冲量作用点位于球心上方且距地面的垂直高度为 $h$，冲量作用线与球心同在平行于纸面的竖直平面内。试分析小球受到冲量以后的运动情况，并求小球最终进入纯滚动状态时的角速度 $\omega$。
+
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+$\nu\,\mathrm{mol}$ 理想气体（绝热指数 $\gamma$ 已知）经历如图所示的 $A\to B\to C\to A$ 准静态循环过程，其中 $AB$ 为等温过程，$BC$ 为等容过程，$CA$ 为绝热过程。已知 $A$ 状态参量为 $(T_1,V_1)$，$B$ 状态参量为 $(T_1,V_2)$，求：
+  \begin{enumerate}
+    \item $AB$ 过程中气体吸收的热量 $Q_{AB}$ 以及 $BC$ 过程中气体放出的热量 $Q_{BC}$；
+    \item 循环效率。
+  \end{enumerate}
+\par\smallskip
+% 原图：原始截图/phys2020_p2.png
+\begin{figbox}
+  % T-V 坐标系
+  \draw[ax] (0,0) -- (4.05,0) node[right,smlbl] {$V$};
+  \draw[ax] (0,0) -- (0,2.65) node[above,smlbl] {$T$};
+  \node[smlbl,below left] at (0,0) {$O$};
+  % 状态点 A、B、C（C->A 绝热线 TV^{gamma-1}=const 严格下凸）
+  \coordinate (A) at (0.85,2.15);
+  \coordinate (B) at (3.10,2.15);
+  \coordinate (C) at (3.10,0.907);
+  % A->B 等温，B->C 等容，C->A 绝热压缩
+  \draw[postaction={decorate},decoration={markings,mark=at position 0.52 with {\arrow{Stealth}}}]
+    (A) -- (B);
+  \draw[postaction={decorate},decoration={markings,mark=at position 0.52 with {\arrow{Stealth}}}]
+    (B) -- (C);
+  \draw[postaction={decorate},decoration={markings,mark=at position 0.52 with {\arrow{Stealth}}}]
+    plot[domain=3.10:0.85,samples=40] (\x,{2.15*pow(0.85/\x,0.667)});
+  % 坐标投影
+  \draw[dashl] (A) -- (0.85,0);
+  \draw[dashl] (C) -- (3.10,0);
+  \draw[dashl] (A) -- (0,2.15);
+  \node[smlbl,below] at (0.85,-0.06) {$V_1$};
+  \node[smlbl,below] at (3.10,-0.06) {$V_2$};
+  \node[smlbl,left] at (-0.06,2.15) {$T_1$};
+  % 状态点标注
+  \foreach \pt in {A,B,C} \fill (\pt) circle (0.04);
+  \node[smlbl,above] at (0.85,2.22) {$A(T_1,V_1)$};
+  \node[smlbl,above] at (3.10,2.22) {$B(T_1,V_2)$};
+  \node[smlbl,right] at (3.16,0.91) {$C$};
+\end{figbox}
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+半径为 $R$ 的导体球带电荷量为 $Q$（$Q>0$），导体球外同心包覆两层均匀各向同性电介质球壳：第一层介质内、外半径分别为 $R$ 和 $R_1$，相对介电常数为 $\varepsilon_{r1}$；第二层介质内、外半径分别为 $R_1$ 和 $R_2$，相对介电常数为 $\varepsilon_{r2}$。求：
+  \begin{enumerate}
+    \item 空间各区域（$r<R$、$R<r<R_1$、$R_1<r<R_2$ 及 $r>R_2$）的电场强度 $E(r)$；
+    \item 导体球表面（$r=R$）处的极化电荷总量 $q'_0$；
+    \item 导体球电势 $U$（取无穷远处为电势零点）。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+如图正方形载流线框边长 $2a$，电流强度 $I$，求：
+  \begin{enumerate}
+    \item 线框轴线上距中心 $x$ 处 $P$ 点磁感应强度；
+    \item 正方形线框磁矩。
+  \end{enumerate}
+\par\smallskip
+% 原图：原始截图/phys2020_p2.png
+\begin{figbox}
+  % 竖直平面内正方形载流线框（斜二测透视）
+  \draw[line width=0.9pt,postaction={decorate},
+    decoration={markings,
+      mark=at position 0.14 with {\arrow{Stealth}},
+      mark=at position 0.39 with {\arrow{Stealth}},
+      mark=at position 0.64 with {\arrow{Stealth}},
+      mark=at position 0.89 with {\arrow{Stealth}}}]
+    (-0.45,-1.15) -- (0.45,-0.65) -- (0.45,1.15) -- (-0.45,0.65) -- cycle;
+  % 中心 O 与对角虚线
+  \draw[dashl] (-0.45,-1.15) -- (0.45,1.15) (0.45,-0.65) -- (-0.45,0.65);
+  \fill (0,0) circle (0.04);
+  \node[smlbl,below left] at (-0.04,-0.04) {$O$};
+  % 边长与电流标注
+  \node[smlbl,left] at (-0.52,-0.15) {$2a$};
+  \node[smlbl,above] at (0,0.96) {$I$};
+  % 垂直于线框平面的水平轴线及距中心 x 处的 P 点
+  \draw[ax] (0,0) -- (2.95,0);
+  \fill (2.15,0) circle (0.045);
+  \node[smlbl,above] at (2.15,0.08) {$P$};
+  \draw[dim] (0,-0.28) -- (2.15,-0.28) node[midway,below,smlbl] {$x$};
+  \draw[dashl] (2.15,0) -- (2.15,-0.34);
+\end{figbox}
+\end{minipage}
+\vfill
+\end{timu}

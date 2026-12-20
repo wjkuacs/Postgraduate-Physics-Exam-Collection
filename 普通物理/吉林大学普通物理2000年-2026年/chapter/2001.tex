@@ -1,0 +1,88 @@
+% =====================================================================
+%  2001 年  吉林大学  普通物理（仅题干，据手写扫描件整理）
+%  原始扫描：原始截图/phys2001_p1.png, 原始截图/phys2001_p2.png
+% =====================================================================
+\yearhead{2001}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $M$、长度为 $l$ 的木棒静置于光滑水平面上，质量为 $m$ 的子弹以速度 $v_0$
+  沿水平方向射入木棒，并以速度 $v$ 从木棒中射出。求子弹从进入木棒到离开木棒的
+  过程中木棒前进的距离 $L$。设子弹在木棒中所受阻力为常量。
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+半径为 $r$、质量为 $m$、转动惯量 $I=mr^{2}$ 的均匀圆筒，从倾角为 $\theta$ 的
+  斜面上无滑地滚下，求圆筒质心的加速度。
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+从地球表面发射一物体，初速度 $v_0$ 的方向与铅垂线成 $60^{\circ}$ 角，
+  其大小为 $v_0=\sqrt{GM_e/R_e}$，其中 $G$ 为引力常量，$M_e$、$R_e$ 分别为地球的
+  质量和半径。忽略空气阻力与地球自转，问物体能上升多高？
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+如图所示，气缸内封闭有由刚性双原子分子组成的理想气体，其物质的量为
+  $2\,\mathrm{mol}$。初态时压强 $p_0=4\times10^{5}\,\mathrm{Pa}$、体积
+  $V_0=1\,\mathrm{m^{3}}$。现通过电阻丝对气体缓慢加热，使其体积增加一倍后停止。
+  忽略摩擦。求：气体内能增量和熵变，以及气体吸收的热量。
+  （已知 $R=8.31\,\mathrm{J\cdot K^{-1}\cdot mol^{-1}}$，$\ln 2=0.70$。）
+  \par\smallskip
+  % 原图：原始截图/phys2001_p1.png
+  \begin{figbox}
+    % 绝热气缸壁（U 形厚壁斜线阴影，上端开口通大气）
+    \path[wall] (-1.22,1.25) -- (-1.00,1.25) -- (-1.00,-1.05) -- (1.00,-1.05)
+      -- (1.00,1.25) -- (1.22,1.25) -- (1.22,-1.27) -- (-1.22,-1.27) -- cycle;
+    \draw[line width=0.7pt] (-1.22,1.25) -- (-1.22,-1.27) -- (1.22,-1.27) -- (1.22,1.25);
+    \draw[line width=0.7pt] (-1.00,1.25) -- (-1.00,-1.05) -- (1.00,-1.05) -- (1.00,1.25);
+    % 无摩擦绝热活塞
+    \draw[fill=black!15,line width=0.7pt] (-1.00,0.28) rectangle (1.00,0.56);
+    % 上方大气压示意
+    \draw[ax] (-0.35,1.08) -- (-0.35,0.64);
+    \draw[ax] (0.35,1.08) -- (0.35,0.64);
+    \node[smlbl,above] at (0,1.12) {大气压};
+    % 缸内理想气体
+    \node[smlbl] at (0,-0.18) {$p_0,\,V_0$};
+    % 缸内底部电阻丝加热
+    \draw[thinl] (-1.45,-0.78) -- (-0.62,-0.78);
+    \draw[decorate,decoration={zigzag,segment length=2.4mm,amplitude=1.1mm}]
+      (-0.62,-0.78) -- (0.62,-0.78);
+    \draw[thinl] (0.62,-0.78) -- (1.45,-0.78);
+    % 标注
+    \draw[ax] (1.65,0.42) -- (1.24,0.42);
+    \node[smlbl,right] at (1.68,0.42) {绝热壁};
+    \node[smlbl,right] at (1.48,-0.78) {电阻丝};
+  \end{figbox}
+\end{minipage}
+\vfill
+\newpage
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+球形电容器由半径为 $R_1$ 的导体球与和它同心、半径为 $R_2$ 的导体球壳组成，
+  两极之间的一半空间充满介电常数为 $\varepsilon$ 的电介质。将电容器充电至两极板间
+  电势差为 $U$（内球带正电），求：
+  \begin{enumerate}
+    \item 电容器的电容 $C$；
+    \item $R_1<r<R_2$ 处的
+    电场强度；
+    \item $r=R_1$ 处的极化电荷量；
+    \item 内导体球所带的自由电荷量。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+长为 $l$、半径为 $b$ 的 $N$ 匝细长螺线管的轴线中部放置一半径为 $a$ 的导体
+  圆环，圆环平面法线与螺线管轴线成 $45^{\circ}$ 角。已知圆环电阻为 $r$，螺线管
+  电阻为 $R$，电源电动势为 $\mathcal{E}$、内阻为零。求：
+  \begin{enumerate}
+    \item 螺线管的自感系数及
+    圆环对螺线管的互感系数；
+    \item 开关闭合后圆环内的电流（忽略互感）；
+    \item 圆环所受的
+    最大力矩（忽略圆环的自感和互感）。
+  \end{enumerate}
+\end{minipage}
+\vfill
+\end{timu}
