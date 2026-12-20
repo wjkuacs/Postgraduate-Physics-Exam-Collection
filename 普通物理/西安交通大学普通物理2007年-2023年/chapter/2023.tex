@@ -1,0 +1,233 @@
+% =====================================================================
+%  2023 年  西安交通大学  822 普通物理（仅题干，据原卷整理校对）
+%  原始页面：原始截图/phys2023_p1.png .. phys2023_p9.png
+% =====================================================================
+\yearhead{2023}
+
+\subsection*{一、选择题（每题 4 分，共 40 分）}
+\begin{timu}
+\item 在升降机的天花板上栓有轻绳，其下端系一重物，当升降机以加速度 $a_1$ 上升时，绳中的张力正好等于绳子所能承受的最大张力的一半。问升降机以多大的加速度上升时，绳子正好被拉断（\quad）。\\
+A. $2a_1$\qquad B. $2(a_1+g)$\qquad C. $2a_1+g$\qquad D. $a_1+g$
+
+\item 如图所示，一光滑细杆上端由光滑铰链固定，杆可绕其上端在任意角度的锥面上绕竖直轴 $OO'$ 作匀角速度转动。有一小环套在杆的上端处。开始使杆在一个锥面上运动起来，而后小环由静止开始沿杆下滑。在小环下滑过程中，小环、杆和地球系统的机械能以及小环与杆对轴 $OO'$ 的角动量这两个量中（\quad）。\\
+A. 机械能、角动量都守恒\qquad B. 机械能守恒、角动量不守恒\\
+C. 机械能不守恒、角动量守恒\qquad D. 机械能、角动量都不守恒
+% 原图：原始截图/phys2023_p2.png
+\begin{figbox}
+  \fill[wall] (-1.3,1.5) rectangle (1.3,1.68);
+  \draw[ground] (-1.3,1.5) -- (1.3,1.5);
+  \fill (0,1.5) circle (1.5pt) node[below left,smlbl] {$O$};
+  \draw[dashl] (0,1.5) -- (0,0.0);
+  \fill (0,0.0) circle (1.2pt) node[left,smlbl] {$O'$};
+  \draw[dashl] (0,0) ellipse (0.9 and 0.32);
+  \draw[line width=1.1pt] (0,1.5) -- (0.85,0.12);
+  \draw[ball,fill=white] (0.28,1.05) circle (0.08);
+\end{figbox}
+
+\item 气体分子的速率分布曲线如图所示，图中 $A,B$ 两部分面积相等，则图中 $v_0$ 为（\quad）。\\
+A. $v_p$\qquad B. $\bar{v}$\qquad C. $v_{\mathrm{rms}}$\qquad D. 大于和小于速率 $v_0$ 的分子各占一半
+% 原图：原始截图/phys2023_p2.png
+\begin{figbox}
+  \draw[ax] (-0.2,0) -- (2.8,0) node[right,lbl] {$v$};
+  \draw[ax] (0,-0.2) -- (0,1.8) node[above,lbl] {$f(v)$};
+  \node[smlbl,below left] at (0,0) {$O$};
+  \draw[line width=0.75pt,domain=0:2.5,samples=80] plot (\x,{1.4*(\x)*exp(0.5*(1-(\x)^2))});
+  \draw[dashl] (1.08,0) -- (1.08,1.39);
+  \node[smlbl,below] at (1.08,0) {$v_0$};
+  \node[smlbl] at (0.65,0.6) {$A$};
+  \node[smlbl] at (1.35,0.6) {$B$};
+\end{figbox}
+
+\item 如图所示，一定量的理想气体沿着图中直线从状态 $a$（压强 $p_1=4\,\mathrm{atm}$，体积 $V_1=2\,\mathrm{L}$）变到状态 $b$（压强 $p_2=2\,\mathrm{atm}$，体积 $V_2=4\,\mathrm{L}$）。则在此过程中（\quad）。\\
+A. 气体对外作正功，向外界放出热量\qquad B. 气体对外作正功，向外界吸收热量\\
+C. 气体对外作负功，向外界放出热量\qquad D. 气体对外作正功，内能减少
+% 原图：原始截图/phys2023_p3.png
+\begin{figbox}
+  \draw[ax] (-0.2,0) -- (2.9,0) node[below,lbl] {$V(\mathrm{L})$};
+  \draw[ax] (0,-0.2) -- (0,2.1) node[above,lbl] {$p(\mathrm{atm})$};
+  \node[smlbl,below left] at (0,0) {$O$};
+  \draw[dashl] (0.9,0) -- (0.9,1.6) -- (0,1.6);
+  \draw[dashl] (1.9,0) -- (1.9,0.8) -- (0,0.8);
+  \node[smlbl,left] at (0,1.6) {$4$};
+  \node[smlbl,left] at (0,0.8) {$2$};
+  \node[smlbl,below] at (0.9,0) {$2$};
+  \node[smlbl,below] at (1.9,0) {$4$};
+  \draw[line width=0.8pt,->] (0.9,1.6) -- (1.4,1.2);
+  \draw[line width=0.8pt] (1.4,1.2) -- (1.9,0.8);
+  \node[smlbl,above right] at (0.9,1.6) {$a$};
+  \node[smlbl,above right] at (1.9,0.8) {$b$};
+\end{figbox}
+
+\item 从电子枪同时射出两电子，初速分别为 $v$ 和 $2v$，方向如图所示。经均匀磁场偏转后，先回到出发点的是（\quad）。\\
+A. 初速为 $v$ 的电子\qquad B. 初速为 $2v$ 的电子\qquad C. 同时到达\qquad D. 无法判断
+% 原图：原始截图/phys2023_p3.png
+\begin{figbox}
+  \foreach \x in {0,0.5,1.0,1.5,2.0,2.5} {
+    \foreach \y in {0,0.5,1.0,1.5} {
+      \node[smlbl] at (\x,\y) {$\times$};
+    }
+  }
+  \draw[ball,fill=white] (0.85,0.22) circle (0.1);
+  \draw[ax] (0.85,0.32) -- (0.85,1.22);
+  \node[smlbl,left] at (0.85,0.8) {$2v$};
+  \draw[ball,fill=white] (1.35,0.22) circle (0.1);
+  \draw[ax] (1.35,0.32) -- (1.35,0.85);
+  \node[smlbl,right] at (1.35,0.6) {$v$};
+\end{figbox}
+
+\item 在以下公式中，$\vec{E}$ 是电场强度，可以说明静电场是保守场的是（\quad）。\\
+A. $\oint_L \vec{E}\cdot\mathrm{d}\vec{l}=0$\qquad
+B. $\oint_L \vec{E}\cdot\mathrm{d}\vec{l}=\dfrac{\sum q_{\text{内}}}{\varepsilon_0}$\\
+C. $\oint_S \vec{E}\cdot\mathrm{d}\vec{S}=0$\qquad
+D. $\oint_S \vec{E}\cdot\mathrm{d}\vec{S}=\dfrac{\sum q_{\text{内}}}{\varepsilon_0}$
+
+\item $\mathrm{Na}$ 的 D 线是平均波长为 $5893\,\text{\AA}$、间隔为 $6\,\text{\AA}$ 的黄色双线，为在光栅的二级光谱中分辨此双线，所选光栅的刻痕数应为（\quad）。\\
+A. $500$ 条\qquad B. $400$ 条\qquad C. $300$ 条\qquad D. $200$ 条
+
+\item 如图所示，用单色光垂直照射在观察牛顿环的装置上，当平凸镜垂直向上缓慢而远离平面玻璃时，可以观察到这些环状干涉条（\quad）。\\
+A. 向右移动\qquad B. 向中心收缩\qquad C. 向外扩张\qquad D. 静止不动
+% 原图：原始截图/phys2023_p4.png
+\begin{figbox}
+  \draw[line width=0.7pt] (-1.6,0) rectangle (1.6,0.22);
+  \draw[line width=0.7pt] (-1.55,0.65) -- (1.55,0.65);
+  \draw[line width=0.7pt] (-1.55,0.65) .. controls (-0.8,0.12) and (0.8,0.12) .. (1.55,0.65);
+  \foreach \x in {-1.2,-0.8,-0.4,0,0.4,0.8,1.2} {
+    \draw[ax] (\x,1.35) -- (\x,0.68);
+  }
+\end{figbox}
+
+\item 戴维孙--革末实验中电子射向晶体镍的表面，此实验（\quad）。\\
+A. 测量了电子的荷质比\qquad B. 确认了光电效应的真实性\\
+C. 表明了电子的波动性\qquad D. 观察到了原子能级的不连续性
+
+\item 与伽利略时空观相比较，狭义相对论中的哪个仍然保持不变（\quad）。\\
+A. 空间的绝对性\qquad B. 时间的绝对性\qquad C. 事件的同时性\qquad D. 光在真空中的速度
+\end{timu}
+
+\subsection*{二、填空题（每题 4 分，共 40 分）}
+\begin{timu}[start=11]
+\item 已知质点运动学方程为 $x=3\cos 4t$，$y=3\sin 4t$（SI），则该质点运动时的切向加速度为\underline{\hspace{1.4cm}}$\,\mathrm{m/s^2}$，法向加速度为\underline{\hspace{1.4cm}}$\,\mathrm{m/s^2}$。
+
+\item 图 (a) 表示 $t=0$ 时余弦波的波形图，波沿 $x$ 轴正向传播，则图中所表示的 $x=0$ 处振动的初相位为\underline{\hspace{1.4cm}}；图 (b) 为一余弦振动曲线，则图中所表示的振动的初相位为\underline{\hspace{1.4cm}}。
+% 原图：原始截图/phys2023_p5.png
+\begin{figbox}
+  \begin{scope}[xshift=-2.3cm]
+    \draw[ax] (-0.2,0) -- (2.3,0) node[below,smlbl] {$x$};
+    \draw[ax] (0,-0.8) -- (0,0.95) node[left,smlbl] {$y$};
+    \node[smlbl,below left] at (0,0) {$O$};
+    \draw[line width=0.7pt,domain=0:1.7,samples=60] plot (\x,{0.6*sin(deg(pi*\x/0.8))});
+    \node[smlbl] at (1.0,-0.95) {(a)};
+  \end{scope}
+  \begin{scope}[xshift=1.2cm]
+    \draw[ax] (-0.2,0) -- (2.3,0) node[below,smlbl] {$t$};
+    \draw[ax] (0,-0.8) -- (0,0.95) node[left,smlbl] {$y$};
+    \node[smlbl,below left] at (0,0) {$O$};
+    \draw[line width=0.7pt,domain=0:1.7,samples=60] plot (\x,{0.6*sin(deg(pi*\x/0.8))});
+    \node[smlbl] at (1.0,-0.95) {(b)};
+  \end{scope}
+\end{figbox}
+
+\item 如图所示，在 $P$--$V$ 图中，一定量的理想气体由 $A$ 点出发经历不同过程，其中 $AC$ 为等温过程，$AE$ 为绝热过程，则：哪一过程吸热最多？\underline{\hspace{1.2cm}}；哪一过程吸热而降温？\underline{\hspace{1.2cm}}；哪一过程放热？\underline{\hspace{1.2cm}}。
+% 原图：原始截图/phys2023_p5.png
+\begin{figbox}
+  \draw[ax] (-0.2,0) -- (2.6,0) node[below,lbl] {$V$};
+  \draw[ax] (0,-0.2) -- (0,2.2) node[left,lbl] {$P$};
+  \node[smlbl,below left] at (0,0) {$O$};
+  \draw[dashl] (0.55,0) node[below,smlbl] {$V_1$} -- (0.55,1.8);
+  \draw[dashl] (1.9,0) node[below,smlbl] {$V_2$} -- (1.9,1.8);
+  \draw[line width=0.7pt] (0.55,1.8) node[left,smlbl] {$A$} -- (1.9,1.8) node[right,smlbl] {$B$};
+  \draw[line width=0.7pt] (0.55,1.8) .. controls (0.95,1.4) and (1.35,1.25) .. (1.9,1.2) node[right,smlbl] {$C$};
+  \draw[line width=0.7pt] (0.55,1.8) .. controls (0.95,1.2) and (1.35,0.95) .. (1.9,0.85) node[right,smlbl] {$D$};
+  \draw[line width=0.7pt] (0.55,1.8) .. controls (0.9,1.0) and (1.3,0.65) .. (1.9,0.5) node[right,smlbl] {$E$};
+  \draw[line width=0.7pt] (0.55,1.8) .. controls (0.8,0.85) and (1.2,0.4) .. (1.9,0.22) node[right,smlbl] {$F$};
+\end{figbox}
+
+\item 人眼最敏感的黄绿光的波长为 $555\,\mathrm{nm}$，人眼的最小分辨角为 $2.68\times 10^{-4}\,\mathrm{rad}$。为使用望远镜后能分辨的角间距为 $4.00\times 10^{-7}\,\mathrm{rad}$，其望远镜直径至少应为 $D=$\underline{\hspace{1.6cm}}。为了充分利用此望远镜的分辨本领，望远镜的角放大率 $\gamma=$\underline{\hspace{1.6cm}}。
+
+\item 影响干涉条纹对比度（反衬度）的主要因素是：两相干光波\underline{\hspace{1.4cm}}的影响；\underline{\hspace{1.4cm}}的影响（空间相干性）；\underline{\hspace{1.4cm}}的影响（时间相干性）。
+
+\item 静质量为 $m_0$、边长为 $l$ 的立方体，沿着一棱边方向以高速 $u$ 运动，该运动的立方体的体积为 $V=$\underline{\hspace{1.4cm}}，动量 $p=$\underline{\hspace{1.4cm}}，能量 $E=$\underline{\hspace{1.4cm}}。
+
+\item 由玻尔的氢原子理论可知，当氢原子处于 $n=5$ 的激发态时，可发射\underline{\hspace{1.2cm}}种波长的光，其中可见光有\underline{\hspace{1.2cm}}种。
+
+\item 若 $\alpha$ 粒子（电量为 $2e$）在磁感应强度为 $B$ 的均匀磁场中沿半径为 $R$ 的圆形轨道运动，则 $\alpha$ 粒子的德布罗意波长为\underline{\hspace{1.8cm}}。
+
+\item 利用不确定关系 $\Delta x\Delta p_x\ge h$，可估算在直径为 $d=10^{-14}\,\mathrm{m}$ 的核内的质子最小动能的数量级为\underline{\hspace{1.8cm}}。
+
+\item 根据量子力学理论，原子内电子的量子态由 $(n,l,m_l,m_s)$ 四个量子数表征，处于基态的氦原子内两个电子的量子态可由\underline{\hspace{1.8cm}}和\underline{\hspace{1.8cm}}表征。
+\end{timu}
+
+\subsection*{三、解答题（共 70 分）}
+\begin{timu}[start=21]
+\item 如右图所示，长为 $l$ 的匀质细杆，一端悬于 $O$ 点，自由下垂，在 $O$ 点同时挂一单摆，摆长为 $l$，摆球的质量为 $m$。单摆从水平位置由静止开始自由下摆，与自由下垂的细杆作完全弹性碰撞，碰后单摆恰好静止。求：（15 分）
+  \begin{enumerate}
+  \item 细杆的质量 $M$；
+  \item 细杆转动的最大角度 $\theta$。
+  \end{enumerate}
+% 原图：原始截图/phys2023_p7.png
+\begin{figbox}
+  \fill[wall] (-1.6,1.5) rectangle (1.6,1.68);
+  \draw[ground] (-1.6,1.5) -- (1.6,1.5);
+  \draw[line width=0.7pt] (0.55,1.5) rectangle (0.68,0);
+  \node[lbl,right] at (0.72,1.35) {$O$};
+  \node[smlbl,right] at (0.72,0.8) {$l$};
+  \node[smlbl,right] at (0.72,0.08) {$M$};
+  \draw[line width=0.6pt] (0.55,1.4) -- (-1.35,1.4);
+  \fill (-1.35,1.4) circle (0.1) node[below=2pt,smlbl] {$m$};
+  \node[smlbl,below] at (-0.4,1.38) {$l$};
+  \draw[->,line width=0.6pt] (-1.65,1.15) arc (185:245:0.95);
+\end{figbox}
+
+\item 一热机，其工作物质为理想气体。它的循环如图所示，从初态 $a$ 经定体加热到状态 $b$，再由状态 $b$ 经绝热膨胀到状态 $c$，然后经定压压缩返回初始状态，求热机效率。（15 分）
+% 原图：原始截图/phys2023_p7.png
+\begin{figbox}
+  \draw[ax] (-0.2,0) -- (2.8,0) node[below,lbl] {$V$};
+  \draw[ax] (0,-0.2) -- (0,2.1) node[left,lbl] {$p$};
+  \node[smlbl,below left] at (0,0) {$O$};
+  \draw[line width=0.75pt] (0.7,0.5) node[below left,smlbl] {$a$} -- (0.7,1.6) node[above left,smlbl] {$b$};
+  \draw[line width=0.75pt] (0.7,1.6) .. controls (1.05,1.0) and (1.4,0.7) .. (1.9,0.5) node[below right,smlbl] {$c$};
+  \draw[line width=0.75pt] (1.9,0.5) -- (0.7,0.5);
+  \draw[dashl] (0.7,0.5) -- (0.7,0) node[below,smlbl] {$V_1$};
+  \draw[dashl] (1.9,0.5) -- (1.9,0) node[below,smlbl] {$V_2$};
+  \draw[dashl] (0,0.5) node[left,smlbl] {$p_2$} -- (0.7,0.5);
+  \draw[dashl] (0,1.6) node[left,smlbl] {$p_1$} -- (0.7,1.6);
+\end{figbox}
+
+\item 如图所示，一被限制在半径为 $R$ 的无限长圆柱内的均匀磁场的磁感应强度为 $\vec{B}$，若 $\vec{B}$ 均匀增加，求：（15 分）
+  \begin{enumerate}
+  \item 圆内 $AB$ 弧及弦 $AB$ 上的感应电动势；
+  \item 圆外 $CD$ 弧及弦 $CD$ 上的感应电动势。
+  \end{enumerate}
+% 原图：原始截图/phys2023_p8.png
+\begin{figbox}
+  \draw[line width=0.7pt] (0,0) circle (1.05);
+  \fill (0,0) circle (1.4pt) node[below right,smlbl] {$O$};
+  \foreach \p in {(-0.5,0.45),(0.5,0.45),(-0.7,0),(0.7,0),(-0.5,-0.5),(0.5,-0.5),(0,-0.65)} {
+    \node[smlbl] at \p {$\times$};
+  }
+  \draw[line width=0.7pt] (0,0) -- (-0.65,1.4) node[left,smlbl] {$D$};
+  \draw[line width=0.7pt] (0,0) -- (0.65,1.4) node[right,smlbl] {$C$};
+  \draw[line width=0.75pt] (-0.65,1.4) -- (0.65,1.4);
+  \draw[line width=0.75pt] (-0.65,1.4) arc (115:65:1.54);
+  \draw[line width=0.75pt] (-0.28,0.6) node[left,smlbl] {$A$} -- (0.28,0.6) node[right,smlbl] {$B$};
+  \draw[line width=0.75pt] (-0.28,0.6) arc (115:65:0.66);
+  \node[smlbl] at (0,0.32) {$\theta$};
+  \draw[ax] (0,0) -- (-0.6,-0.82);
+  \node[smlbl,left] at (-0.42,-0.35) {$R$};
+\end{figbox}
+
+\item 绿光 $500\,\mathrm{nm}$ 正入射在光栅常数为 $2.5\times 10^{-4}\,\mathrm{cm}$、宽度为 $3\,\mathrm{cm}$ 的光栅上，聚光镜的焦距为 $50\,\mathrm{cm}$。（15 分）
+  \begin{enumerate}
+  \item 求第 $1$ 级光栅光谱中能分辨的最小波长差；
+  \item 该光栅最多能看到第几级光谱？
+  \item 求第 $1$ 级光栅光谱的线色散。
+  \end{enumerate}
+
+\item 观察者甲以 $0.8c$（$c$ 为真空中的光速）相对于静止的乙运动。若甲携带一长度为 $l$、截面积为 $S$、质量为 $m$ 的棒，这根棒安放在运动方向上，求甲和乙分别测得此棒的密度为多少？（5 分）
+
+\item 宽度为 $a$ 的一维无限深方势阱中粒子的定态波函数为 $\psi_n=C\sin\dfrac{n\pi x}{a}$，$n=1,2,3,\ldots$ 试求：（5 分）
+  \begin{enumerate}
+  \item 根据波函数条件确定 $C$ 值；
+  \item 计算粒子处于第一激发态时，在 $x=a/4$ 的概率密度。
+  \end{enumerate}
+\end{timu}

@@ -1,0 +1,113 @@
+% =====================================================================
+%  2012 年  西安交通大学  822 普通物理（仅题干，据原卷整理校对）
+%  原始页面：原始截图/phys2012_p1.png .. phys2012_p4.png
+% =====================================================================
+\yearhead{2012}
+
+\subsection*{一、填空}
+\begin{timu}
+\item 质点沿题图所示的路径 $S$ 运动，在 $P$ 点的速度为 $v$，加速度为 $a$，则质点在该点的 $\dfrac{\mathrm{d}v}{\mathrm{d}t}=(\qquad)$；$\dfrac{\mathrm{d}s}{\mathrm{d}t}=(\qquad)$。
+% 原图：原始截图/phys2012_p1.png
+\begin{figbox}
+  \draw[line width=0.7pt] (-0.5,-0.9) .. controls (-0.3,-0.1) and (0.2,0.5) .. (0.8,0.8);
+  \coordinate (P) at (0.05,0.2);
+  \fill (P) circle (1.4pt) node[right=2pt,smlbl] {$P$};
+  \draw[ax] (P) -- ++(0.45,0.55) node[above,lbl] {$v$};
+  \draw[ax] (P) -- ++(0.6,-0.55) node[below,lbl] {$a$};
+\end{figbox}
+
+\item 一半径为 $R$ 的圆柱形区域存在均匀磁场，并以恒定速率增大（$\dfrac{\mathrm{d}B}{\mathrm{d}t}>0$），一根导线折成 $60^\circ$ 角，放在如图所示的位置，则导线 $a,b,c$ 三点电势最高的点是 $(\qquad)$，$a,b,c$ 三点感生电场最大的点是 $(\qquad)$。
+% 原图：原始截图/phys2012_p1.png
+\begin{figbox}
+  \draw[line width=0.7pt] (0,0) circle (1.2);
+  \fill (0,0) circle (1.4pt) node[above,smlbl] {$O$};
+  \foreach \p in {(-0.5,0.6), (0.3,0.7), (-0.7,0.1), (0.7,0.2), (-0.5,-0.6), (0.6,-0.55)} {
+    \node[smlbl] at \p {$\times$};
+  }
+  \coordinate (a) at (-0.6,-0.1);
+  \coordinate (b) at (0,-1.2);
+  \coordinate (c) at (0.6,-0.1);
+  \draw[line width=0.7pt] (a) -- (b) -- (c);
+  \node[lbl,left] at (a) {$a$};
+  \node[lbl,above right] at (b) {$b$};
+  \node[lbl,right] at (c) {$c$};
+  \draw[thinl] (-0.23,-0.78) arc (118:62:0.48);
+  \node[smlbl] at (0,-0.55) {$60^\circ$};
+\end{figbox}
+
+\item 一质点在 $xy$ 平面内运动，其运动方程为
+\[
+  \vec{r}=R\cos\omega t\,\vec{i}+R\sin\omega t\,\vec{j}
+\]
+式中 $R$ 是大于零的常数，从 $t_1=0$ 到 $t_2=\pi/\omega$ 时间内，该质点的位移为 $(\qquad)$；该质点经过的路程为 $(\qquad)$。
+
+\item 由实验测得在标准状况下，氦气粘度
+\[
+  \eta=1.89\times 10^{-5}\,\mathrm{Pa\cdot s},
+\]
+则在该条件下，氦原子的平均自由程为 $(\qquad)$。
+
+\item 一质量为 $m$ 的质点在指向圆心的平方反比力 $F=-\dfrac{k}{r^2}$ 的作用下做半径为 $r$ 的圆周运动时，此质点的速度大小 $v=(\qquad)$，若取距圆心无穷远处为势能零点，它的机械能 $E=(\qquad)$。
+
+\item 一质点在几个力的作用下，沿半径为 $2\,\mathrm{m}$ 的圆周运动，其中有一力是恒力，其大小为 $f=6.0\,\mathrm{N}$，方向沿图上 $A$ 点的切线向右，如图所示，当质点从 $A$ 点开始，沿逆时针方向走 $3/4$ 圆周时，力 $f$ 在此过程中所做的功 $A=(\qquad)$。
+% 原图：原始截图/phys2012_p2.png
+\begin{figbox}
+  \draw[line width=0.7pt] (0,0) circle (0.9);
+  \fill (0,0) circle (1.2pt) node[right=2pt,smlbl] {$O$};
+  \fill (0,-0.9) circle (1.5pt) node[below,lbl] {$A$};
+  \fill (-0.9,0) circle (1.5pt);
+  \draw[ax] (0,-0.9) -- (0,1.4);
+  \draw[ax] (0,-0.9) -- (1.8,-0.9) node[right,lbl] {$x$};
+  \draw[->,line width=0.6pt] (0.9,-0.02) -- (0.9,0.05);
+\end{figbox}
+\end{timu}
+
+\subsection*{二、选择题}
+\begin{timu}
+\item 在一定温度下，理想气体分子速率分布函数如图所示，那么当气体的温度降低时应有（\quad）。\\
+A. $v_p$ 变小，而 $f(v_p)$ 不变\qquad B. $v_p$ 和 $f(v_p)$ 都变小\\
+C. $v_p$ 变小，而 $f(v_p)$ 变大\qquad D. $v_p$ 不变，而 $f(v_p)$ 变大
+% 原图：原始截图/phys2012_p3.png
+\begin{figbox}
+  \draw[ax] (0,0) -- (2.8,0) node[below,lbl] {$v$};
+  \draw[ax] (0,0) -- (0,1.8) node[left,lbl] {$f(v)$};
+  \draw[line width=0.75pt,domain=0:2.5,samples=80] plot (\x,{1.5*(\x)*exp(0.5*(1-(\x)^2))});
+  \draw[dashl] (1.0,0) -- (1.0,1.5) -- (0,1.5);
+  \node[smlbl,below] at (1.0,0) {$v_p$};
+  \node[smlbl,left] at (0,1.5) {$f(v_p)$};
+  \node[smlbl,below left] at (0,0) {$O$};
+\end{figbox}
+
+\item 在长直导线 $L$ 中通有电流 $I$，$ABCD$ 为与 $L$ 共面的矩形线圈，下列情况下，矩形线圈中感应电流为零的是（\quad）。\\
+A. 矩形线圈，纸面内向右移动\qquad B. 矩形线圈以长直导线 $L$ 为轴旋转\\
+C. 矩形线圈以 $AD$ 边为旋转轴\qquad\quad D. 矩形线圈以 $AB$ 边为旋转轴
+% 原图：原始截图/phys2012_p3.png
+\begin{figbox}
+  \draw[ax] (0,-0.8) -- (0,0.8);
+  \node[lbl,left] at (0,0) {$I$};
+  \draw[line width=0.7pt] (0.5,-0.55) rectangle (1.7,0.55);
+  \node[smlbl,left] at (0.5,0.55) {$A$};
+  \node[smlbl,right] at (1.7,0.55) {$B$};
+  \node[smlbl,right] at (1.7,-0.55) {$C$};
+  \node[smlbl,left] at (0.5,-0.55) {$D$};
+\end{figbox}
+
+\item 一质点在 $Oy$ 轴上运动，其运动方程为
+\[
+  y=4t^2-2t^3
+\]
+式中 $y$ 以米计，$t$ 以秒计，则质点返回原点时的速度和加速度分别为（\quad）。\\
+A. $8\,\mathrm{m/s}$, $16\,\mathrm{m/s^2}$\qquad B. $-8\,\mathrm{m/s}$, $16\,\mathrm{m/s^2}$\\
+C. $-8\,\mathrm{m/s}$, $-16\,\mathrm{m/s^2}$\qquad D. $8\,\mathrm{m/s}$, $-16\,\mathrm{m/s^2}$
+\end{timu}
+
+\subsection*{三、计算}
+\begin{timu}
+\item 一质量为 $m$、半径为 $R$ 的实心球，在倾角为 $\theta$ 斜面作无滑动滚动，设静摩擦系数为 $\mu$，求使球只滚不滑时 $\theta$ 的取值范围。
+
+\item 已知质量为 $M$ 的粒子，在宽度为 $a$ 的一维无限深方势阱中运动，粒子的定态波函数为
+\[
+  \Psi_n(x,t)=\sqrt{\frac{2}{a}}\sin\frac{n\pi x}{a}
+\]
+（原卷印作 $\sin\frac{n}{x}\pi$）$n$ 为量子数，试计算该粒子位置的平均值 $\bar{x}$ 和动量的平均值（原卷印作“动量的平均值 $E_k$”）。
+\end{timu}

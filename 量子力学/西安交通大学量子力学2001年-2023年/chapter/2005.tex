@@ -1,0 +1,71 @@
+% =====================================================================
+%  2005 年  西安交通大学  量子力学（仅题干，据历年真题汇总 PDF 整理校对）
+%  原始页面：原始截图/qz2005_p1.png, 原始截图/qz2005_p2.png
+% =====================================================================
+\yearhead{2005}
+
+\begin{timu}
+
+\item 回答下列问题：（每小题 10 分，总共 100 分）
+  \begin{wen}[label=\arabic*.]
+  \item a) 量子力学中定态波函数具有什么样的形式？\\
+        b) 两个不同定态波函数线性叠加后，是否还是定态波函数？为什么？
+  \item a) 写出氢原子的基态波函数和基态能量值。\\
+        b) 基态氢原子的总磁矩在磁场方向的投影 $\mu_z$ 等于多少？
+  \item a) 氦（He）原子基态波函数可写成如下形式：
+        \[
+          \psi(\vec{r}_1,\vec{r}_2;s_{z1},s_{z2})=u(\vec{r}_1,\vec{r}_2)\chi(s_{z1},s_{z2})
+        \]
+        其空间波函数部分 $u(\vec{r}_1,\vec{r}_2)$ 是对称波函数还是反对称波函数？为什么？\\
+        b) 写出氦原子基态波函数的具体形式及原子态的表示。
+  \item a) 若 $\hat{A}$ 和 $\hat{B}$ 都是厄米算符，但不对易，试问 $\frac{1}{2}(\hat{A}\hat{B}-\hat{B}\hat{A})$ 是否是厄米算符？\\
+        b) $\hat{x}\hat{p}_x$ 是否是厄米算符？
+  \item 在氢原子情况下，对允许的电偶极跃迁，量子数 $l$ 和 $m$ 改变的选择定则是什么？
+  \item 下列波函数中，哪一个是完全对称的，哪一个是完全反对称的？\\
+        a) $u(\vec{r}_1)u(\vec{r}_2)\left[\chi_{\frac{1}{2}}(s_{z1})\chi_{-\frac{1}{2}}(s_{z2})-\chi_{-\frac{1}{2}}(s_{z1})\chi_{\frac{1}{2}}(s_{z2})\right]$\\
+        b) $r_{12}^2 e^{-\alpha(r_1+r_2)}$ 式中 $r_{12}=\sqrt{(x_1-x_2)^2+(y_1-y_2)^2+(z_1-z_2)^2}$，$\alpha$ 为常数。
+  \item 一个体系由两个自旋量子数为 $\frac{3}{2}$ 的全同粒子组成，问体系对称的自旋波函数和反对称的自旋波函数各有几个？
+  \item 指出下列算符中哪些是厄米算符：\\
+        a) $\dfrac{\dd^2}{\dd x^2}$\qquad b) $\ii\dfrac{\dd^2}{\dd x^2}$\qquad c) $\ii\dfrac{\dd}{\dd x}$
+  \item 证明自旋波函数 $\chi_{\frac{1}{2}}$ 和 $\chi_{-\frac{1}{2}}$ 都是 $\hat{S}_x^2$ 的本征函数，而不是 $\hat{S}_x$ 的本征函数。
+  \item 如果力学量 $\hat{A}$ 和 $\hat{B}$ 对易，它们必有共同的本征函数吗？试证明之。（假设 $\hat{A}$ 的本征值不存在简并）
+  \end{wen}
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）设粒子处在范围在 $[0,a]$ 的一维无限深势阱中，描述粒子状态的波函数为
+\[
+  \psi(x)=\frac{4}{\sqrt{a}}\sin\frac{\pi x}{a}\cos^2\frac{\pi x}{a}
+\]
+求粒子的能量的可能测量值及相应的概率。
+\end{minipage}
+\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）试证明：对如图 1 形状的势垒，粒子从左向右入射，粒子的反射系数 $R$ 及透射系数 $D$ 满足 $R+D=1$。（取粒子能量 $E>U_0$）
+% 原图：原始截图/qz2005_p1.png
+\begin{figbox}
+  \draw[ax] (-2.2,0) -- (3.0,0) node[right,lbl] {$x$};
+  \draw[ax] (0,-0.8) -- (0,2.2) node[right,lbl] {$U(x)$};
+  \draw[dashl] (-2.0,1.4) -- (2.8,1.4);
+  \node[lbl,left] at (0,1.4) {$U_0$};
+  \node[smlbl,below right] at (0,0) {$O$};
+  \draw[line width=0.8pt,domain=-2.0:2.6,samples=80] plot (\x,{0.7*(1+tanh(1.1*\x))});
+\end{figbox}
+\end{minipage}
+\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）一个质量为 $m$ 的粒子被限制在半径为 $r=a$ 和 $r=b$（$b>a$）的两个不可穿透同心球面之间运动，势能函数为
+\[
+  V(r)=\begin{cases}
+    0,      & a<r<b \\
+    \infty, & r\le a,\; r\ge b
+  \end{cases}
+\]
+求粒子的基态能量和相应的归一化波函数。
+\end{minipage}
+\vfill
+
+\end{timu}
