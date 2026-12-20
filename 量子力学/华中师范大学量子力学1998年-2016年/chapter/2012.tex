@@ -1,0 +1,163 @@
+% =====================================================================
+%  华中师范大学  量子力学  2012 年真题
+%  来源：原始截图/qz2012_p1.png -- qz2012_p2.png
+% =====================================================================
+\yearhead{2012}
+
+\textbf{一、选择题（共 30 分，每小题 5 分）}
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+在给定的状态 $\Psi(x,t)$ 中“测量”粒子的坐标，
+\begin{wen}[label=(\Alph*)]
+\item “测量”使得 $\Psi(x,t)$ 不再按照薛定谔方程演化，
+\item “测量”使得微观粒子不在任何位置，
+\item “测量”使得粒子的坐标越精确动量就越精确，
+\item “测量”使得 $\Psi(x,t)$ 突然和不连续的塌缩。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+加热的银原子束通过不均匀磁场后分裂为两束，让入射原子束先后经过 $z$、$x$ 和 $z$ 方向的三个磁场（见下图），最后观察的结果是
+% 原图：原始截图/qz2012_p1.png
+\begin{figbox}[x=0.9cm,y=0.9cm]
+  % 坐标系
+  \draw[ax] (-2.2,0) -- (-1.0,0) node[above,smlbl]{$y$};
+  \draw[ax] (-2.2,0) -- (-2.2,1.15) node[left,smlbl]{$z$};
+  \draw[ax] (-2.2,0) -- (-2.75,-0.55) node[below left,smlbl]{$x$};
+  % 入射束
+  \draw[ax] (-0.6,0) -- (1.4,0);
+  % 第一个磁场（z 方向）
+  \draw (0.1,0.55) -- (0.1,0.3) -- (0.9,0.3) -- (0.9,0.55);
+  \node[lbl] at (0.5,0.55) {S};
+  \draw (0.1,-0.55) -- (0.1,-0.3) -- (0.9,-0.3) -- (0.9,-0.55);
+  \node[lbl] at (0.5,-0.55) {N};
+  % 第一次分裂
+  \draw[thinl] (1.4,0.18) -- (2.9,0.18);
+  \node[smlbl] at (1.8,0.42) {$S_z^+$};
+  \draw[thinl] (1.4,-0.18) -- (2.4,-0.18);
+  \node[smlbl] at (1.8,-0.42) {$S_z^-$};
+  \fill[pattern=north east lines,pattern color=black!70] (2.4,-0.25) rectangle (2.6,-0.11);
+  % 第二个磁场（x 方向）
+  \draw (2.9,0.65) -- (2.65,0.45) -- (3.15,0.2) -- (3.35,0.4);
+  \node[lbl] at (3.0,0.58) {S};
+  \draw (2.8,-0.25) -- (2.65,-0.45) -- (3.15,-0.75) -- (3.35,-0.55);
+  \node[lbl] at (3.0,-0.58) {N};
+  % 第二次分裂
+  \draw[thinl] (2.9,0.18) -- (4.8,0.18);
+  \draw[thinl] (3.4,0.35) -- (4.7,0.35);
+  \node[smlbl] at (3.85,0.58) {$S_x^+$};
+  \draw[thinl] (3.4,-0.22) -- (4.2,-0.22);
+  \node[smlbl] at (3.85,-0.46) {$S_x^-$};
+  \fill[pattern=north east lines,pattern color=black!70] (4.2,-0.29) rectangle (4.4,-0.15);
+  % 第三个磁场（z 方向）
+  \draw (4.2,0.75) -- (4.2,0.5) -- (5.0,0.5) -- (5.0,0.75);
+  \node[lbl] at (4.6,0.72) {S};
+  \draw (4.2,-0.42) -- (4.2,-0.17) -- (5.0,-0.17) -- (5.0,-0.42);
+  \node[lbl] at (4.6,-0.38) {N};
+\end{figbox}
+\begin{wen}[label=(\Alph*)]
+\item $S_x$ 有 $S_x^+$ 和 $S_x^-$ 两个分量，
+\item $S_y$ 有 $S_y^+$ 和 $S_y^-$ 两个分量，
+\item $S_z$ 有 $S_z^+$ 和 $S_z^-$ 两个分量，
+\item $S_z$ 只有 $S_z^+$ 分量。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+设质量为 $m$ 粒子的两个本征函数分别是
+\[
+\psi_1(x)=c_1 e^{-ax^2/2},\qquad \psi_2(x)=c_2(x^2+b)e^{-ax^2/2}
+\]
+则粒子这两状态的能级间隔为
+\begin{wen}[label=(\Alph*)]
+\item $-\hbar^2/(mb)$，
+\item $-\hbar^2/(mb)^2$，
+\item $-\hbar/(mb)$，
+\item $\hbar^2/(mb)^2$。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+对于任意的 $\bra{a}$，若 $\braket{a}{b}=\braket{a}{c}$，则
+\begin{wen}[label=(\Alph*)]
+\item $\ket{b}\neq\ket{c}$，
+\item $\ket{b}=\ket{c}$，
+\item $\ket{a}=\ket{b}$，
+\item $\ket{a}=\ket{c}$。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+在一维情况下，若 $U(x)$ 连续，$U(\pm\infty)=0$ 且 $U(x)<0$，则该体系
+\begin{wen}[label=(\Alph*)]
+\item 两个束缚态，
+\item 无束缚态，
+\item 一个束缚态，
+\item 至少存在一个束缚态。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+微观体系在任意状态 $\Psi(x)$ 中，能量的平均值 $\overline{E}$
+\begin{wen}[label=(\Alph*)]
+\item $\le$ 体系的基态能量，
+\item 没有确定值，
+\item $\ge$ 体系的基态能量，
+\item $=$ 体系的基态能量。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+\end{timu}
+
+\textbf{二、问答题（共 20 分，每小题 10 分）}
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+试论述量子力学的基本假设。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+量子力学在描述体系运动时，可以选择不同的绘景和不同的表象，试分别论述薛定谔绘景和海森堡绘景及其特点。
+\end{minipage}\vfill
+\newpage
+\end{timu}
+
+\textbf{三、计算题（共 50 分，每小题 25 分）}
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一维无限深势阱中的粒子受到 $H'=bx$ 作用（其中 $b$ 为常数），求能级和波函数的一级修正。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+设体系的哈密顿为 $\hat{H}(t)=\hat{H}_0+\hat{H}'(t)$，其中 $\hat{H}_0\psi_k^{(0)}(x)=E_k^{(0)}\psi_k^{(0)}(x)$，$k=1,2,\cdots$，求在微扰
+\[
+\hat{H}'(t)=
+\begin{cases}
+0, & t<0\\
+\hat{A}\cos(\omega t), & t\ge 0
+\end{cases}
+\]
+作用下，体系的跃迁概率。
+\end{minipage}\vfill
+\newpage
+\end{timu}
+
+\textbf{四、证明题（共 50 分，每小题 25 分）}
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+能量为 $E$ 的粒子沿 $x$ 轴正向入射到一维势场
+\[
+U(x)=
+\begin{cases}
+U_0, & 0<x<a\\
+0, & x<0,\ x>a
+\end{cases}
+\]
+其中 $U_0>0$，证明在 $E>U_0$ 情况下，粒子的反射系数 $R$ 和透射系数 $D$ 满足：$D+R=1$。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+证明在任何状态中，守恒量取各种值的概率分布不随时间而变。
+\end{minipage}\vfill
+\end{timu}
