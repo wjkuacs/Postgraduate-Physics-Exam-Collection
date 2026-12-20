@@ -1,0 +1,74 @@
+% =====================================================================
+%  浙江大学 2007 年硕士研究生入学考试《量子力学》真题
+%  来源：原始截图/qz2007_p1.png--qz2007_p2.png
+% =====================================================================
+\yearhead{2007}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（50 分）简答题：
+\begin{wen}[label=\arabic*.]
+  \item 写出泡利矩阵的形式。
+  \item 量子力学中的可观测量算符为什么要求是厄米算符？
+  \item 放射性指的是束缚在某些原子核中的更小粒子有一定的概率逃逸出来，你认为这与什么量子效应有关？
+  \item 试求质量为 $m$ 的粒子处在长度为 $L$ 的一维盒子（可看成是无限深势阱）中，试求他对盒子壁的压力。（注：原卷“他”疑为“它”）
+  \item 自发辐射和受激辐射的区别是什么？
+  \item 写出测不准关系，并简要说明其物理含义。
+  \item 请分别指出下列三种能级对应的是哪些系统，
+  \[
+    E_n^{I} \propto \frac{1}{n^2}, \quad E_n^{II} \propto n^2, \quad E_n^{III} \propto n
+  \]
+  \item $\hat{H} = \hat{H}_0 + \hat{H}'$，设 $\Psi_n$ 为 $\hat{H}_0$ 的能量本征值为 $E_n$ 的非简并本征函数，如果 $\hat{H}'$ 可看作微扰。试写出能级的微扰论修正公式（写到二级修正）。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（25 分）：有一个质量为 $m$ 的粒子处在如下势阱中
+\[
+  V(x) = \begin{cases}
+    \infty, & x < 0 \\
+    -V_0,   & 0 < x < 0 \\
+    V_0,    & a < x < a + b \\
+    0,      & a + b < x
+  \end{cases}
+  \quad (\text{这里 } V_0 > 0)
+\]
+（注：原卷第二段区间写作 $0 < x < 0$，疑为 $0 < x < a$ 之笔误）
+\begin{wen}[label=\arabic*.]
+  \item 求能级与波函数。
+  \item 你认为通过调节 $a$ 和 $b$ 中的哪一个参数值可以让势阱中的粒子有一定的概率穿透出来，为什么？
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item[\textbf{3、4．}] \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（25 分 $+$ 25 分）从如下 (A)、(B)、(C) 中选做二个即可！
+\begin{wen}[label=(\Alph*)]
+  \item 求屏蔽库伦场（注：通常写作“屏蔽库仑场”）$V(r) = \dfrac{b}{r} e^{-r/a}$ 的微分散射截面（提示：可直接用中心势散射的玻恩近似公式的化简形式）。
+  \item 用分波法求势场 $V(r) = \begin{cases} 0 & r > a \\ \infty & r \le a \end{cases}$ 散射的 $s$ 波相移。
+  \item 有一种冷原子有两个能级简并的态 $\ket{1}$ 和 $\ket{2}$，最近科学家在他们的冷原子“暗态”实验中引入的激光场的效应相当于如下微扰哈密顿量，
+  \[
+    H' = \begin{pmatrix}
+      w_1 w_1 & w_1 w_2 \\
+      w_2 w_1 & w_2 w_2
+    \end{pmatrix}
+  \]
+  求出该微扰哈密顿量引起的能级修正和所对应得本征态。（注：原卷“得”疑为“的”之误）
+\end{wen}
+\end{minipage}\vfill
+
+\item[\textbf{5．}] \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（25 分）：电子被束缚在简谐振子势场中：$V(r) = \dfrac{1}{2}m\omega^2 x^2$（注：原卷左侧写作 $V(r)$，疑为 $V(x)$ 之笔误），若引入
+\[
+  \hat{a} = \left(\frac{m\omega}{2\hbar}\right)^{\frac{1}{2}}\left(\hat{x} + \frac{\ii}{m\omega}\hat{p}\right), \quad
+  \hat{a}^+ = \left(\frac{m\omega}{2\hbar}\right)^{\frac{1}{2}}\left(\hat{x} - \frac{\ii}{m\omega}\hat{p}\right)
+\]
+则有 $H = \hbar\omega(\hat{a}^+\hat{a} + \frac{1}{2})$，并有关系 $\hat{a}^+\ket{n} = \sqrt{n+1}\ket{n+1}$，$\hat{a}\ket{n} = \sqrt{n}\ket{n-1}$。显然基态 $\ket{0}$ 应满足 $\hat{a}\ket{0} = 0$。
+\begin{wen}[label=\arabic*.]
+  \item 试求基态波函数 $\psi_0$ 和第 1 激发态的波函数 $\psi_1$。
+  \item 如果该势阱中有两个电子（忽略它们间的相互作用），写出它们的基态波函数（提示：电子的自旋为 $1/2$ 的全同粒子）。
+  \item 如果加入均匀磁场 $B$，问当 $B$ 很强，超过某临近界 $B_c$ 时，上述基态还会是基态吗？是具体求出 $B_c$。（注：原卷“临近界”疑为“临界值”，“是具体求出”疑为“试具体求出”）
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}

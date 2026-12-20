@@ -1,0 +1,89 @@
+% =====================================================================
+%  浙江大学 2012 年硕士研究生入学考试《量子力学》真题
+%  来源：原始截图/qz2012_p1.png--qz2012_p2.png
+% =====================================================================
+\yearhead{2012}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（35 分）简答题：
+\begin{wen}
+  \item 证明厄米算符的本征值为实数。
+  \item 对于 $\hat{H} = \dfrac{\hat{p}^2}{2m} + \alpha \hat{L}_x$（$\alpha$ 为常数），下列力学量中 $\hat{H}$、$\hat{p}_x$、$\hat{p}_y$、$\hat{p}_z$、$\hat{p}^2$、$\hat{L}^2$、$\hat{L}_x$、$\hat{L}_y$、$\hat{L}_z$、$\hat{T}$ 哪些是守恒量？
+  \item 原子的受激辐射和自发辐射区别在哪里？
+  \item 你知道哪些纯量子效应？
+  \item 写出泡利矩阵
+  \[
+    \sigma^x = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \quad
+    \sigma^y = \begin{pmatrix} 0 & -\ii \\ \ii & 0 \end{pmatrix}, \quad
+    \sigma^z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}
+  \]
+  满足的对易关系。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）电子被束缚在简谐振子势场 $V(x) = \dfrac{1}{2}m\omega^2 x^2$ 中。若引入
+\[
+  \hat{a} = \frac{1}{\sqrt{2}}\left(\frac{x}{x_0} + \frac{\ii\hat{p}}{x_0 m\omega}\right), \quad
+  \hat{a}^+ = \frac{1}{\sqrt{2}}\left(\frac{x}{x_0} - \frac{\ii\hat{p}}{x_0 m\omega}\right), \quad
+  x_0 = \sqrt{\frac{\hbar}{m\omega}}
+\]
+则有 $\hat{H} = \hbar\omega(\hat{a}^+\hat{a} + \frac{1}{2})$，并有 $\hat{a}^+\ket{n} = \sqrt{n+1}\ket{n+1}$，$\hat{a}\ket{n} = \sqrt{n}\ket{n-1}$，显然基态应满足 $\hat{a}\ket{0} = 0$。
+\begin{wen}
+  \item 试求基态波函数。
+  \item 进一步求第一激发态的波函数。
+  \item 如果势阱中有两个电子（忽略它们间的相互作用），它们整体的基态波函数是什么？（提示：电子为自旋 $1/2$ 的全同粒子）
+  \item 如果进入均匀磁场 $B$，问当 $B$ 很强，超过某临界 $B_c$ 时，(3) 中所述基态还会是基态吗？试具体求 $B_c$。
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）有一质量为 $m$ 的粒子处于如下势阱中
+\[
+  V(x) = \begin{cases}
+    \infty, & x < 0 \\
+    -V_0,   & 0 < x < a \\
+    V_0,    & a < x < a + b \\
+    0,      & a + b < x
+  \end{cases}
+\]
+（这里 $V_0 > 0$）
+\begin{wen}
+  \item 试求其能级与波函数；
+  \item 问通过调节势阱宽度 $a$，能否让阱中的粒子有一定的几率穿透出来。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）将质子看作是半径为 $R$ 的带电球壳，
+\[
+  V(r) = \begin{cases}
+    \dfrac{e}{R}, & r < R \\[6pt]
+    \dfrac{e}{r}, & r > R
+  \end{cases}
+\]
+（其中 $e$ 为基本电荷值，$a_0$ 为玻尔半径，$R \ll a_0$），计算由于质子（即氢原子核）引起的氢原子基态能级的一级修正。（注：原卷写为电势形式，电子势能应为 $-eV(r)$）
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）求哈密顿量
+\[
+  \hat{H} = \sigma_1^x \sigma_2^x + \sigma_1^y \sigma_2^y + \alpha \sigma_1^z \sigma_2^z
+\]
+的本征值和本征矢量，试分析 $\alpha = 1$ 时有何特点。
+
+（提示：泡利矩阵的下标 $1, 2$ 表示第一个粒子和第二个粒子，因此可用矩阵直乘理解，即 $\sigma_1^x \sigma_2^x = \sigma_1^x \otimes \sigma_2^x$ 等等）
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）有一个量子系统，假如你已知基态和激发态的波函数分别是 $\psi_0, \psi_1, \psi_2, \psi_3, \ldots$，对应于 $E_0 < E_1 < E_2 < E_3 \ldots$，把两个全同粒子（不考虑它们之间的相互作用）放到该系统，
+\begin{wen}
+  \item 对于自旋为零的粒子，写出基态与第一激发态的波函数。
+  \item 对于自旋 $1/2$ 的粒子，写出基态波函数。
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}
