@@ -1,0 +1,79 @@
+% =====================================================================
+%  湖南大学  2006 年  量子力学
+%  原图：原始截图/qz2006_p1.png、qz2006_p2.png
+% =====================================================================
+\yearhead{2006}
+
+\begin{timu}
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（90 分）简单证明题和讨论题
+\begin{wen}[label=\arabic*)]
+\item{} [10 分] 证明在定态中，几率流与时间无关。
+\item{} [15 分] 在一维势场中运动的粒子，势能满足对称 $U(-x)=U(x)$，证明粒子的定态波函数具有确定的宇称。
+\item{} [15 分] 设 $f(\vec{r})$ 是只赖于空间的力学量，证明：$[f(\vec{r}),[\nabla^2,f(\vec{r})]]=-2(\nabla f)^2$。
+\item{} [20 分] 若 $\hat{A},\hat{B}$ 为任两个力学量，$\Delta A,\Delta B$ 为它们的偏差，证明：
+\[
+\overline{(\Delta A)^2}\cdot\overline{(\Delta B)^2}\ge \frac{1}{4}\left|[\hat{A},\hat{B}]\right|^2
+\]
+{\small（注：原卷右端对易子外未印平均值横线，此处照录。）}
+\item{} [20 分] 转动惯量为 $I$、电偶极矩为 $\vec{D}$ 的空间转子处在均匀电场 $\vec{\varepsilon}$ 中，如果电场较小，证明基态能量的二级修正为 $E_0^{(2)}=-\dfrac{1}{3\hbar^2}D^2\varepsilon^2 I$。
+\item{} [10 分] 你在量子力学学习和研究过程中，有没有对其中的某个问题特别有体会或者有感受？如果有，请写出来。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）质量为 $m$ 的一个粒子在边长为 $a$ 立方盒子中运动，粒子所受势能由下式给出：
+\[
+V=
+\begin{cases}
+0, & 0<x,y,z<a \\
+\infty, & \text{其它}
+\end{cases}
+\]
+\begin{wen}[label=\arabic*)]
+\item{} [8 分] 列出定态薛定谔方程，用分离变量法求系统能量本征值和归一化波函数。
+\item{} [8 分] 求系统基态能量、第一激发态能量，及基态与第一激发态简并度。
+\item{} [7 分] 假设有两个电子在方盒中运动，不考虑电子间相互作用，系统基态能是多少？并写出归一化系统基态波函数（提示：要考虑电子自旋）。
+\item{} [7 分] 假设有两个玻色子在方盒中运动，不考虑玻色子间相互作用，系统基态能是多少？并写出归一化系统基态波函数（提示：要考虑电子自旋）。{\small（注：原卷括号内“电子自旋”疑为笔误，应为“玻色子自旋”。）}
+\end{wen}
+\end{minipage}\vfill
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）中微子振荡（neutrino oscillation）实验发现 $e$ 电子中微子（electron neutrino）可以转变为 $\mu$ 中微子（muon neutrino）。我们用波函数 $\ket{1}$ 表示电子中微子，$\ket{2}$ 表示 $\mu$ 中微子，用非对角项不为零的 $2\times 2$ 矩阵表示哈密顿量，计算表明中微子将在 $e$ 中微子态 $\ket{1}$ 和 $\mu$ 中微子态 $\ket{2}$ 间振荡。
+\begin{wen}[label=\arabic*)]
+\item{} [10 分] 中微子哈密顿的本征方程是 $H\ket{\psi}=\lambda\ket{\psi}$，求对应本征值和归一化本征矢量；
+\item{} [10 分] 假设 $t=0$ 时，全部是 $e$ 中微子：$\ket{\psi(0)}=\ket{1}$；证明 $t$ 时刻，中微子波函数是
+\[
+\ket{\psi(t)}=e^{-\ii\frac{gt}{\hbar}}
+\begin{pmatrix}
+\cos\left(\dfrac{gt}{\hbar}\right) \\[6pt]
+-\ii\sin\left(\dfrac{gt}{\hbar}\right)
+\end{pmatrix}
+\]
+{\small（注：原卷指数中印为 $e^{-\ii\frac{gt}{\hbar}}$，按所给 $H$ 矩阵应为 $e^{-\ii\frac{\varepsilon t}{\hbar}}$，此处照录。）}
+\item{} [10 分] 求 $t$ 时刻 $e$ 中微子转变为 $\mu$ 中微子的几率。（提示：中微子哈密顿量的矩阵表示：$H=\begin{pmatrix}\varepsilon & g\\ g & \varepsilon\end{pmatrix}$，其中 $\varepsilon$ 和 $g$ 都是大于零的实数。假设 $\ket{1}=\begin{pmatrix}1\\ 0\end{pmatrix}$，$\ket{2}=\begin{pmatrix}0\\ 1\end{pmatrix}$，中微子波函数可表示为：$\ket{\psi}=a\ket{1}+b\ket{2}$，$a^2+b^2=1$）
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）质量为 $m$ 的粒子在一维线性谐振子势：$V(x)=\dfrac{1}{2}m\omega^2 x^2$ 中运动，按占有数表象，哈密顿可写为：$\hat{H}=\hbar\omega\left(\hat{a}^+\hat{a}+\dfrac{1}{2}\right)$。这里 $\hat{a}$ 是湮灭算符，$\hat{a}^+$ 是产生算符：
+\[
+\hat{a}=\sqrt{\frac{m\omega}{2\hbar}}\left(x+\frac{\ii}{m\omega}\hat{p}\right),\qquad
+\hat{a}^+=\sqrt{\frac{m\omega}{2\hbar}}\left(x-\frac{\ii}{m\omega}\hat{p}\right)
+\]
+已知一维线性谐振子基态波函数为：
+\[
+\psi_0(x)=\left(\frac{m\omega}{\pi\hbar}\right)^{\frac{1}{4}}e^{-\frac{m\omega x^2}{2\hbar}}
+\]
+\begin{wen}[label=\arabic*)]
+\item{} [10 分] 利用产生算符性质：$\hat{a}^+\psi_0(x)=\psi_1(x)$，求线性谐振子第一激发态在坐标表象下的波函数：$\psi_1(x)$。
+\item{} [10 分] 假设粒子处在基态 $\psi_0(x)$，突然改变一维线性谐振子的“振动频率”为 $\omega'=2\omega$，粒子新的基态能是多少？新的基态波函数是什么？
+\item{} [10 分] 假设这时粒子波函数仍然保持不变
+\[
+\psi(x)=\left(\frac{m\omega}{\pi\hbar}\right)^{\frac{1}{4}}e^{-\frac{m\omega x^2}{2\hbar}}
+\]
+此时测量粒子能量，发现粒子能量取新的基态能的几率是多少？（提示：$\int_{-\infty}^{\infty}e^{-x^2}\dd x=\sqrt{\pi}$）
+\end{wen}
+\end{minipage}\vfill
+\end{timu}
