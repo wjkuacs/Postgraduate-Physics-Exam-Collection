@@ -41,58 +41,60 @@
 \end{wen}
 \end{minipage}\vfill
 
+\end{timu}
+
+\newpage
+\noindent\textbf{计算题}（本部分共三小题，共计 60 分，每小题 20 分）
+\begin{timu}[label=\arabic*.]
+
 \item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
-\textbf{计算题}（本部分共三小题，共计 60 分，每小题 20 分）
-\begin{wen}[label=\arabic*.]
-  \item 一粒子在二维无限深的方势阱
-  \[
-    V(x,y)=\begin{cases}
-      0, & x\in[0,a],\; y\in[0,b],\\
-      \infty, & x\notin[0,a],\; y\notin[0,b].
-    \end{cases}
-  \]
-  （原卷第二行写作“$x\notin[0,a],\; y\notin[0,b]$”，严格应为“或”）中运动，计算其能量的本征值和本征函数.
-  \item 设在一维无限深势阱
-  \[
-    V(x)=\begin{cases}
-      0, & x\in[0,a],\\
-      \infty, & x\notin[0,a].
-    \end{cases}
-  \]
-  中运动，求其能量的本征值和本征函数. 若粒子的运动状态用
-  \[
-    \psi(x)=\frac{4}{\sqrt{a}}\sin\frac{\pi x}{a}\cos^2\frac{\pi x}{a}
-  \]
-  描述，求粒子能量的可能测量值及其相应的几率.
-  \item 已知一维线性谐振子的哈密顿量为
-  \[
-    \hat{H}=\frac{\hat{p}^2}{2m}+\frac{1}{2}m\omega^2\hat{x}^2
-  \]
-  其能级为
-  \[
-    E_n=\hbar\omega\left(n+\frac{1}{2}\right),\quad n=0,1,\ldots
-  \]
-  对应的本征函数为：
-  \[
-    \varphi_n=N_n\exp\left(-\frac{\xi^2}{2}\right)H_n(\xi)
-  \]
-  其中
-  \[
-    N_n=\left(\frac{\alpha}{\pi^{\frac{1}{2}}2^n n!}\right)^{\frac{1}{2}},\quad \alpha=\sqrt{\frac{m\omega}{\hbar}},\quad \xi=\alpha x
-  \]
-  现在假设此谐振子带电荷 $e$，并且将此谐振子放入弱电场 $E$ 中，电场沿 $x$ 轴正向. 此时的哈密顿量为
-  \[
-    \hat{H}=\frac{\hat{p}^2}{2m}+\frac{1}{2}m\omega^2\hat{x}^2-eE\hat{x}
-  \]
-  \begin{wen}[label=(\alph*)]
-    \item 请用微扰法（$E$ 较小）求体系的定态能量和波函数（能级精确到二级，波函数到一级）.
-    \item 求此问题的精确解.
-  \end{wen}
-  厄密函数的性质：
-  \[
-    \xi H_n(\xi)=\frac{1}{2}H_{n+1}(\xi)+nH_{n-1}(\xi)
-  \]
+一粒子在二维无限深的方势阱
+\[
+  V(x,y)=\begin{cases}
+    0, & x\in[0,a],\; y\in[0,b],\\
+    \infty, & x\notin[0,a],\; y\notin[0,b].
+  \end{cases}
+\]
+（原卷第二行写作“$x\notin[0,a],\; y\notin[0,b]$”，严格应为“或”）中运动，计算其能量的本征值和本征函数.
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+设在一维无限深势阱
+\[
+  V(x)=\begin{cases}
+    0, & x\in[0,a],\\
+    \infty, & x\notin[0,a].
+  \end{cases}
+\]
+中运动，求其能量的本征值和本征函数. 若粒子的运动状态用
+\[
+  \psi(x)=\frac{4}{\sqrt{a}}\sin\frac{\pi x}{a}\cos^2\frac{\pi x}{a}
+\]
+描述，求粒子能量的可能测量值及其相应的几率.
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+已知一维线性谐振子的哈密顿量为
+\[
+  \hat{H}=\frac{\hat{p}^2}{2m}+\frac{1}{2}m\omega^2\hat{x}^2
+\]
+其能级为 $E_n=\hbar\omega\left(n+\frac{1}{2}\right)$（$n=0,1,\ldots$），对应的本征函数为：
+\[
+  \varphi_n=N_n\exp\left(-\frac{\xi^2}{2}\right)H_n(\xi),\quad
+  N_n=\left(\frac{\alpha}{\pi^{\frac{1}{2}}2^n n!}\right)^{\frac{1}{2}},\quad
+  \alpha=\sqrt{\frac{m\omega}{\hbar}},\quad \xi=\alpha x
+\]
+现在假设此谐振子带电荷 $e$，并且将此谐振子放入弱电场 $E$ 中，电场沿 $x$ 轴正向. 此时的哈密顿量为
+\[
+  \hat{H}=\frac{\hat{p}^2}{2m}+\frac{1}{2}m\omega^2\hat{x}^2-eE\hat{x}
+\]
+\begin{wen}[label=(\alph*)]
+  \item 请用微扰法（$E$ 较小）求体系的定态能量和波函数（能级精确到二级，波函数到一级）.
+  \item 求此问题的精确解.
 \end{wen}
+厄密函数的性质：$\xi H_n(\xi)=\frac{1}{2}H_{n+1}(\xi)+nH_{n-1}(\xi)$
 \end{minipage}\vfill
 
 \end{timu}
