@@ -1,0 +1,91 @@
+% ---------------------------------------------------------------------
+%  2018 年中国科学技术大学量子力学（828）真题
+%  来源：分类后原件/中国科学技术大学/量子力学/第一份真题&答案/10-23（无11、17、21） 量子力学真题.pdf（p20--21）
+%  OCR 草稿：xiaomi-ocr (mode="page")，已对照原始截图逐字逐式校对
+%  原始截图：原始截图/qz2018_p1.png、qz2018_p2.png
+% ---------------------------------------------------------------------
+\yearhead{2018}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+设粒子处于一维势场中，
+\[
+V(x) = \begin{cases}
+  +\infty, & x < 0, \\
+  r(x - a), & x > 0,
+\end{cases}
+\]
+$r$ 为常数，$a > 0$。
+\begin{wen}
+  \item 求 $E$ 为哪些值时，在 $x = a$ 的左侧边界上 $\psi(a) = 0$；
+  \item 求满足 (1) 条件的态函数。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一维谐振子的 Hamilton 量 $H = -\dfrac{\hbar^2}{2m}\dfrac{\partial^2}{\partial x^2} + \dfrac{1}{2}m\omega^2 x^2$，$t = 0$ 时态函数是由第一激发态和第二激发态组合而成的 $\psi = A\left(\psi_1 + \dfrac{1}{2}\psi_2\right)$，$\psi_1$ 是第一激发态波函数，$\psi_2$ 是第二激发态波函数。求此后任意 $t$ 时刻 $\bar{x}$ 及 $\dfrac{\dd\bar{x}}{\dd t}$。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+两个全同粒子束缚在一维无限深势阱中
+\[
+V = \begin{cases}
+  +\infty, & |x| > a, \\
+  0, & |x| < a,
+\end{cases}
+\]
+其中一个处于基态，另一个处于第一激发态。
+\begin{wen}
+  \item 当粒子为全同玻色子或全同费米子时的波函数。
+  \item 满足上述两种情形时，两粒子均处于 $x < 0$ 的概率。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+态矢量具有三维，$H$ 基矢为 $\ket{1}, \ket{2}, \ket{3}$，
+\[
+H = \hbar\omega\begin{pmatrix} 0 & 0 & -\ii \\ 0 & 1 & 0 \\ \ii & 0 & 0 \end{pmatrix},\qquad
+A = \begin{pmatrix} -1 & 0 & -3\ii \\ 0 & 2 & 0 \\ 3\ii & 0 & -1 \end{pmatrix},\qquad
+B = \begin{pmatrix} 0 & \sqrt{2} & 0 \\ \sqrt{2} & 0 & -\ii\sqrt{2} \\ 0 & \ii\sqrt{2} & 0 \end{pmatrix},
+\]
+$\omega$ 为常数。
+\begin{wen}
+  \item $H, A, B$ 满足条件的全同粒子正交完备集的可能情况；
+  \item 从 (1) 中选出由守恒量构成的全同粒子正交完备集。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+设质量为 $m$ 的粒子在三维空间中运动。$u(\vec{x}, 0) = u_{200} + \ii u_{311}$，其中 $u_{nlm}$ 中的 $n$ 是主量子数，$l$ 是轨道量子数，$m$ 是磁量子数。
+\begin{wen}
+  \item 求任意 $t$ 时刻，能量、角动量平方的期望值；
+  \item 设在 $x$ 方向上测得 $L_x = \hbar$，求此瞬间后的波函数；
+  \item 那么 (2) 之后的 $\bar{z}$ 及 $\bar{p}_z$ 为多少？
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+对于两个 $1/2$ 自旋的粒子体系定义算符 $p_{12} = \dfrac{1}{2}(1 + \vec{\sigma}_1\cdot\vec{\sigma}_2)$，其中 $\vec{\sigma}_1, \vec{\sigma}_2$ 分别为两个粒子的 Pauli 算符。
+\begin{wen}
+  \item 求 $p_{12}$ 的本征值、本征态；
+  \item 证明 $p_{12}\alpha(1)\beta(2) = \beta(1)\alpha(2)$，$p_{12}\beta(1)\alpha(2) = \alpha(1)\beta(2)$；
+  \item $S$ 为两粒子的总自旋 $S = S_1 + S_2 = \dfrac{\hbar}{2}(\vec{\sigma}_1 + \vec{\sigma}_2)$，求 $S^2$ 用 $p_{12}$ 表示。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+设在束缚态中，如一维谐振子，本征态为 $\ket{1}, \ket{2}, \cdots, \ket{n}$，能量为 $\varepsilon_1 < \varepsilon_2 < \varepsilon_3 < \cdots < \varepsilon_n$，受到了微扰 $H'$，$H' = \ii\lambda[A, H_0]$，
+\begin{wen}
+  \item 请问为什么微扰 $H'$ 中会有虚数；
+  \item 求微扰后的能级（精确到 $\lambda$ 一阶），波函数（精确到 $\lambda$ 的二阶）。
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}

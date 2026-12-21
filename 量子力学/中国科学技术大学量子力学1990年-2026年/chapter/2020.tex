@@ -1,0 +1,85 @@
+% ---------------------------------------------------------------------
+%  2020 年中国科学技术大学量子力学（828）真题
+%  来源：分类后原件/中国科学技术大学/量子力学/第一份真题&答案/10-23（无11、17、21） 量子力学真题.pdf（p24--27）
+%  OCR 草稿：xiaomi-ocr (mode="page")，已对照原始截图逐字逐式校对
+%  原始截图：原始截图/qz2020_p1.png ~ qz2020_p4.png
+% ---------------------------------------------------------------------
+\yearhead{2020}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）一维谐振子的 Hamilton 量为 $H = \dfrac{p^2}{2m} + \dfrac{1}{2}m\omega^2 x^2$，引入湮灭算符 $a = \dfrac{m\omega x + \ii p}{\sqrt{2m\hbar\omega}}$ 和产生算符 $a^\dagger = \dfrac{m\omega x - \ii p}{\sqrt{2m\hbar\omega}}$。
+\begin{wen}
+  \item 相干态 $\ket{z}$ 定义为湮灭算符 $a$ 的本征态 $a\ket{z} = z\ket{z}$，其中 $z = \alpha + \ii\beta$ 为任意复常数。计算在相干态 $\ket{z}$ 下，谐振子的坐标和动量的期望值；
+  \item 在 Heisenberg 图像中一维谐振子的坐标算符和动量算符随时间的演化如下给出：
+  \[
+  x_H(t) = e^{\frac{\ii}{\hbar}Ht} x e^{-\frac{\ii}{\hbar}Ht},\qquad
+  p_H(t) = e^{\frac{\ii}{\hbar}Ht} p e^{-\frac{\ii}{\hbar}Ht}.
+  \]
+  请由此通过计算给出处在第 (1) 小题相干态下的谐振子其坐标和动量的期望值随时间变化的函数关系。
+
+  【计算时可能会用到 Baker--Hausdorff 公式：$e^A B e^{-A} = B + [A, B] + \cdots + \dfrac{1}{n!}[A, [A, \ldots, [A, B], \ldots]] + \cdots$】
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）一维谐振子势场中运动的粒子，其中 Hamilton 量为 $H = \dfrac{p^2}{2m} + \dfrac{1}{2}m\omega^2 x^2$，其中 $m$ 为粒子质量，$\omega$ 为频率。
+\begin{wen}
+  \item 证明在能量本征态下动能 $T$ 和势能 $V$ 的关系：$\expv{T} = \expv{V}$；
+  \item 粒子在初始时刻 $t = 0$ 时处于如下的态：$\ket{\psi} = \dfrac{1}{\sqrt{2}}(\ket{0} + \ket{2})$，其中 $\ket{0}$ 是归一化的基态，$\ket{2}$ 是归一化第二激发态，请验证此粒子在 $t$ 时刻状态下 (1) 的关系是否成立，并对你的结论给出解释。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）一粒子在三维球对称势中运动，波函数为 $\psi = (r + x + 2y + 2z)f(r)$，其中 $r = \sqrt{x^2 + y^2 + z^2}$。
+\begin{wen}
+  \item 在此态下测量 $L^2$ 的可能值是多少，概率分别是多少；
+  \item 在此态下测量 $L_z$ 的可能值是多少，概率分别是多少；
+  \item 在此态下测量 $L_x$ 的可能值是多少，概率分别是多少。
+\end{wen}
+【其中 $Y_{00} = \dfrac{1}{\sqrt{4\pi}}$，$Y_{1,\pm 1} = \mp\sqrt{\dfrac{3}{8\pi}}\sin\theta\,e^{\pm\ii\varphi}$，$Y_{1,0} = \sqrt{\dfrac{3}{4\pi}}\cos\theta$】
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）一带电量为 $q$ 的粒子，质量为 $m$，在相互平行的均匀磁场和均匀电场中运动，电场取为 $\vec{E} = (0, 0, E)$，矢势取为 $\vec{A} = \dfrac{1}{2}(-By, Bx, 0)$。定义速度算符 $\vec{v} = \dfrac{\vec{p} - q\vec{A}/c}{m}$，其中 $\vec{p}$ 为正则动量。
+\begin{wen}
+  \item 写出体系哈密顿量（显式包含 $E, B$ 形式），并写出此系统的一组守恒力学量完全集，说明原因；
+  \item 求速度期望值关于时间的导数 $\dfrac{\dd\expv{\vec{v}}}{\dd t}$ 的各分量的表达式，用速度期望 $\expv{\vec{v}}$ 各分量及 $E, B$ 等常量表达；
+  \item 若初始时刻速度算符期望值为 $\expv{\vec{v}} = (0, a, 0)$，求 $t$ 时刻速度算符期望值。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）一个自旋为 $1/2$ 的粒子一直处于 $z$ 方向，磁感应强度 $B_z$ 的磁场中，自旋与磁场的相互作用可以表示为哈密顿量：$H = -\vec{B}\cdot\vec{\sigma}$。
+\begin{wen}
+  \item 如果存在一个小的扰动磁场 $\vec{B}' = (\mu, 0, 0)$（$\mu$ 是一个小量），则系统基态能级的移动是多少？（近似到 $\mu$ 的最低阶）；
+  \item 如果系统初始状态为 $\sigma_z$ 的本征态 $\begin{pmatrix} 0 \\ 1 \end{pmatrix}$，在 (1) 中的扰动下，系统跃迁到量子态 $\begin{pmatrix} 1 \\ 0 \end{pmatrix}$ 的概率随时间如何变化？系统处于量子态 $\begin{pmatrix} 1 \\ 0 \end{pmatrix}$ 的概率是否可能为 $1$？为什么？
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（25 分）氢原子（高斯单位制库仑势 $U(r) = -\dfrac{e^2}{r}$）中的电子（不考虑电子自旋）$t = 0$ 时刻所处的波函数为 $\psi = \psi_{211} + 2\psi_{200}$，其中 $\psi_{nlm} = R_{nl}(r)Y_{lm}(\theta,\varphi)$ 是已经归一化的能量本征态波函数，能量本征值为 $E_n = -\dfrac{e^2}{2a}\dfrac{1}{n^2}$，$a$ 为玻尔半径，$n = n_r + l + 1 = 1, 2, 3, \cdots$。
+\begin{wen}
+  \item 求 $\psi$ 态下测量能量的可能取值及概率；
+  \item 若某 $t_0 > 0$ 时刻瞬间加入沿 $z$ 方向磁场 $\vec{B} = (0, 0, B)$，假设加入磁场瞬间波函数没有改变，之后电子能量的可能取值是什么，概率分别是多少？写出一般的 $t > t_0$ 时刻的归一化的波函数 $\psi(t)$。【不考虑电子自旋，忽略相互作用中正比于 $B^2$ 的项】
+  \item 求 (2) 中加入磁场后一般的 $t > t_0$ 时刻 $\bra{\psi(t)}\dfrac{x}{r}\ket{\psi(t)}$。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（25 分）一个自旋为 $1/2$ 的粒子，在一维无穷大晶格上运动，随时间的每一步演化由下面的幺正算符决定：$U = T \cdot R_y(\theta)$，其中 $R_y(\theta) = e^{-\ii\theta\sigma_y}$，$T = \sum_{j=-\infty}^{\infty}\bigl(\ketbra{j+1}{j}\otimes\ketbra{\uparrow}{\uparrow} + \ketbra{j-1}{j}\otimes\ketbra{\downarrow}{\downarrow}\bigr)$，$\sigma_y$ 是泡利矩阵，$\ket{j}$ 表示粒子处于第 $j$ 个格点的归一化局域态（晶格周期为 $1$）。这一步的演化可以由一个等效哈密顿量来描述，即：$U = e^{-\ii H_{\mathrm{eff}}}$。
+\begin{wen}
+  \item 证明右平移算符 $\sum_{j=-\infty}^{\infty}\ketbra{j+1}{j}$ 的本征态为 $\ket{k} = \sum_{j=-\infty}^{\infty} e^{\ii kj}\ket{j}$，$k \in (-\pi, \pi)$ 定义为动量；
+  \item 请将局域态 $\ket{j}$ 表示为不同动量 $\ket{k}$ 的叠加态，并计算等效哈密顿量 $H_{\mathrm{eff}}$ 在动量空间中的表示；
+  \item 在此等效哈密顿量 $H_{\mathrm{eff}}$ 中，如果 $\theta = \dfrac{\pi}{2}$，求任意给定动量 $k$ 的自旋本征态。
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}
