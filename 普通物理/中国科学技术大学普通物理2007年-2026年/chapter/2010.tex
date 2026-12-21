@@ -1,0 +1,140 @@
+% ---------------------------------------------------------------------
+%  2010 年中国科学技术大学普通物理 A（624）真题
+%  来源：分类后原件/中国科学技术大学/普通物理/第一份真题&答案/中科大-普通物理A-2010.pdf
+%  原始截图：原始截图/phys2010_p1.png ~ phys2010_p4.png
+% ---------------------------------------------------------------------
+\yearhead{2010}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）如图所示升降机内物体 $m_1$，$m_2$，用滑轮连接；升降机以加速度 $a = g/2$ 上升，求：
+\begin{wen}
+  \item 在机内的观察者看到这两个物体的加速度是多少？（10 分）
+  \item 在机外地面上的观察者看到的加速度又是多少？（10 分）
+\end{wen}
+% 原图：原始截图/phys2010_p1.png（第 1 题图）
+\begin{figbox}[scale=0.8]
+  \draw[line width=0.9pt] (-0.9,-0.8) rectangle (0.9,0.8);
+  \draw[ax] (0,0.8) -- (0,1.6) node[right] {$a$};
+  \draw[pattern=north east lines,pattern color=black!40] (-0.9,-0.8) rectangle (0.1,0.1);
+  \draw (-0.55,0.1) rectangle (-0.15,0.45) node[midway,font=\scriptsize] {$m_1$};
+  \draw (-0.15,0.28) -- (0.3,0.28);
+  \draw (0.1,0.1) -- (0.3,0.22);
+  \draw (0.3,0.22) circle (0.14);
+  \draw (0.44,0.22) -- (0.44,-0.15);
+  \draw (0.26,-0.5) rectangle (0.62,-0.15) node[midway,font=\scriptsize] {$m_2$};
+\end{figbox}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）质量分别为 $m_A$ 与 $m_B$ 的两木块用原长为 $l_0$、弹性系数为 $k$ 的轻弹簧相连，静止的放在光滑地面上。质量为 $m$ 的子弹以水平初速 $v_0$ 射入木块 $m_A$，设子弹射入过程的时间极短。求：
+\begin{wen}
+  \item 弹簧的最大压缩长度；（10 分）
+  \item 木块 $m_B$ 相对于地面的最大速度。（10 分）
+\end{wen}
+% 原图：原始截图/phys2010_p1.png（第 2 题图）
+\begin{figbox}[scale=0.8]
+  \draw[ground] (-2.2,0) -- (2.2,0);
+  \foreach \x in {-2.0,-1.7,-1.4,-1.1,-0.8,-0.5,-0.2,0.1,0.4,0.7,1.0,1.3,1.6,1.9}
+    \draw[thinl] (\x,0) -- (\x-0.12,-0.15);
+  \draw (-1.7,0) rectangle (-1.0,0.45) node[midway,font=\scriptsize] {$m_B$};
+  \draw[decorate,decoration={coil,aspect=0.5,segment length=5pt,amplitude=4.5pt}] (-1.0,0.22) -- (0.4,0.22);
+  \draw (0.4,0) rectangle (1.1,0.45) node[midway,font=\scriptsize] {$m_A$};
+  \draw (1.65,0.22) -- (2.05,0.28) -- (2.05,0.16) -- cycle;
+  \node[below,font=\scriptsize] at (1.85,0.15) {$m$};
+\end{figbox}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）如图，两相互平行且完全相同的刻度尺，其长度是 $l_0$。现各以 $v = 0.6c$ 的速率（相对于惯性系 $K$）相向运动，运动方向平行于尺子。求任一尺子的观察者测量另一尺子的长度。
+% 原图：原始截图/phys2010_p2.png（第 3 题图）
+\begin{figbox}[scale=0.8]
+  \draw (-2.2,0) rectangle (-1.0,0.15);
+  \draw[ax] (-1.9,0.3) -- (-1.3,0.3) node[midway,above,font=\scriptsize] {$v=0.6c$};
+  \draw (1.0,0) rectangle (2.2,0.15);
+  \draw[ax] (1.9,0.3) -- (1.3,0.3) node[midway,above,font=\scriptsize] {$v=0.6c$};
+  \node[below] at (0,-0.15) {$K$};
+\end{figbox}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）如图所示，厚度为 $b$ 的无限大平板（绝对介电常数为 $\varepsilon_0$）内均匀分布有电荷密度为 $\rho$（$\rho > 0$）的自由电荷，在板外侧分别有绝对介电常数为 $\varepsilon_1$ 和 $\varepsilon_2$ 的电介质。求：
+\begin{wen}
+  \item 板内外的电场分布；
+  \item 板外的 $A$ 点和 $B$ 点分别相距左右两板壁为 $l$，求电势差 $U_{AB}$。
+\end{wen}
+% 原图：原始截图/phys2010_p2.png（第 4 题图）
+\begin{figbox}[scale=0.8]
+  \draw[pattern=north east lines,pattern color=black!45] (-1.1,-0.9) rectangle (-0.4,0.9);
+  \draw[pattern=north east lines,pattern color=black!45] (0.4,-0.9) rectangle (1.1,0.9);
+  \draw (-0.4,-0.9) -- (-0.4,0.9) (0.4,-0.9) -- (0.4,0.9);
+  \node[fill=white,inner sep=1pt,font=\scriptsize] at (-0.75,0.35) {$\varepsilon_1$};
+  \node[font=\scriptsize] at (0,0.35) {$\rho$};
+  \node[fill=white,inner sep=1pt,font=\scriptsize] at (0.75,0.35) {$\varepsilon_2$};
+  \fill (-1.1,0) circle (1.3pt) node[left,font=\scriptsize] {$A$};
+  \fill (1.1,0) circle (1.3pt) node[right,font=\scriptsize] {$B$};
+  \draw[dim] (-1.1,-0.35) -- (-0.4,-0.35) node[midway,above,font=\scriptsize] {$l$};
+  \draw[dim] (-0.4,-0.6) -- (0.4,-0.6) node[midway,above,font=\scriptsize] {$b$};
+  \draw[dim] (0.4,-0.35) -- (1.1,-0.35) node[midway,above,font=\scriptsize] {$l$};
+\end{figbox}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）一无限平面的下方充满相对磁导率为 $\mu_r$ 的磁介质，上方为真空。设一无限长直电流位于磁介质的表面，电流强度为 $I$，求空间磁感应强度的分布。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）如图所示，磁感应强度 $B$ 在圆内均匀分布，且 $B = B_0 \sin\omega t$，求下列情况下 $a, b$ 两点间的电势差（$Ob = Oa = r$）：
+\begin{wen}
+  \item $ab$ 之间用跨过第二、三、四象限的圆弧导线相连接；
+  \item $ab$ 之间用跨过第一象限的圆弧导线相连接；
+  \item $ab$ 之间没有导线连接。
+\end{wen}
+% 原图：原始截图/phys2010_p3.png（第 6 题图）
+\begin{figbox}[scale=0.8]
+  \draw[ax] (-1.3,0) -- (1.3,0) node[right,font=\scriptsize] {$x$};
+  \draw[ax] (0,-1.3) -- (0,1.3) node[right,font=\scriptsize] {$y$};
+  \draw (0,0) circle (0.9);
+  \fill (0.45,0) circle (1.2pt) node[below,font=\scriptsize] {$a$};
+  \fill (0,0.45) circle (1.2pt) node[left,font=\scriptsize] {$b$};
+  \node[above right,font=\scriptsize] at (0,0) {$O$};
+  \node[below left,font=\scriptsize] at (0,-0.05) {$\vec{B}$};
+  \foreach \x/\y in {-0.4/0.4, 0.4/0.4, -0.4/-0.4, 0.4/-0.4}
+    \node at (\x,\y) {$\times$};
+\end{figbox}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）假定钠原子的最低光谱项的数值如下（单位为 $\mathrm{cm}^{-1}$）：
+\begin{align*}
+3s\ {}^2S_{1/2}\quad 41448;\qquad & 3p\ {}^2P_{1/2,3/2}\quad 24484;\qquad 3d\ {}^2D_{3/2,5/2}\quad 12274;\\
+4s\ {}^2S_{1/2}\quad 15705;\qquad & 4p\ {}^2P_{1/2,3/2}\quad 11180;\qquad 4d\ {}^2D_{3/2,5/2}\quad 6897;\\
+4f\ {}^2F_{5/2,7/2}\quad 6858;\qquad & 5s\ {}^2S_{1/2}\quad 8246;\qquad\ \ 5p\ {}^2P_{1/2,3/2}\quad 6407;
+\end{align*}
+指出当用下列方法激发时，会观察到什么跃迁：
+\begin{wen}
+  \item 用波长为 $412.3\,\mathrm{nm}$ 的光照射；
+  \item 用能量为 $3.3\,\mathrm{eV}$ 的电子轰击（假定钠的初态为 $3s$）。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）稀有气体原子结构的特征是最高的 $p$-壳层均被填满。
+\begin{wen}
+  \item 写出氖原子的电子组态；
+  \item 解释氖原子的电子组态符号的意义；
+  \item 氖原子中最低的激发态组是相应于一个 $2p$ 电子激发到 $3s$ 轨道上去，剩余电子组成“壳心”。写出该激发态的电子组态；
+  \item 在 $L$-$S$ 耦合下求出 (3) 中所说氖原子最低激发组态的量子数（$L, S, J$）；
+  \item 在 $L$-$S$ 耦合下求出 (3) 中所说氖原子最低激发组态的 $L = 1, S = 1, J = 2$ 态的 Land\'e $g$ 因子；
+  \item 氖的 $1s^2 2s^2 2p^5 3p$ 组态的结构用 Russel-Saunders 耦合理论描述是很不成功的。一种较好的描述是“对耦合”方案。在这方案中是外层电子的轨道角动量 $\vec{L}_2$ 与壳心的总角动量 $\vec{J}_c$ 耦合。然后，合矢量 $\vec{K}$（$\vec{K} = \vec{L}_2 + \vec{J}_c$）再与外层的一个电子的自旋 $\vec{S}_2$ 耦合给出这一原子的总角动量 $\vec{J}$。计算 $1s^2 2s^2 2p^5 3p$ 组态的状态的量子数 $J_c, K, J$。
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}

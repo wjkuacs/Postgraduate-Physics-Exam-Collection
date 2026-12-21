@@ -1,0 +1,127 @@
+% ---------------------------------------------------------------------
+%  2007 年中国科学技术大学普通物理 A（617）真题
+%  来源：分类后原件/中国科学技术大学/普通物理/第一份真题&答案/中科大-普通物理A-2007.pdf
+%  原始截图：原始截图/phys2007_p1.png、phys2007_p2.png、phys2007_p3.png
+% ---------------------------------------------------------------------
+\yearhead{2007}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）一个速度为 $v$ 的航天员经过地球时和他在地球上的朋友对好了钟（$t' = t = 0$），一段时间后，地球上的朋友同时观察两个人的钟，直接观察 $t$，并用望远镜观察 $t'$，问当 $t'$ 读数 $1$ 小时的时候，$t$ 的读数是多少？
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）质量分别为 $m_A$ 和 $m_B$ 的两个物体 $A$、$B$，固定在倔强系数为 $k$ 的弹簧两端，竖直地放在水平桌面上，如图所示，用一力 $F$ 垂直地压在 $A$ 上，并使其静止不动。然后突然撤去 $F$，问欲使 $B$ 离开桌面 $F$ 至少应多大？
+% 原图：原始截图/phys2007_p1.png（第 2 题图）
+\begin{figbox}[scale=0.8]
+  \draw[ground] (-0.8,0) -- (0.8,0);
+  \foreach \x in {-0.7,-0.5,-0.3,-0.1,0.1,0.3,0.5,0.7}
+    \draw[thinl] (\x,0) -- (\x-0.15,-0.2);
+  \draw (-0.3,0) rectangle (0.3,0.45);
+  \node[right] at (0.35,0.22) {$B$};
+  \draw[decorate,decoration={coil,aspect=0.5,segment length=4pt,amplitude=4pt}] (0,0.45) -- (0,1.45);
+  \draw (-0.3,1.45) rectangle (0.3,1.9);
+  \node[right] at (0.35,1.68) {$A$};
+  \draw[ax] (0,2.55) -- (0,1.92);
+  \node[left] at (-0.05,2.3) {$F$};
+\end{figbox}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）一个如图所示的装置，其中 $m_1$、$m_2$、$M_1$、$M_2$、$R_1$、$R_2$ 都已知，且 $m_1 > m_2$，滑轮都是圆盘形的。设绳子长度不变，绳子的质量以及滑轮轴上的摩擦力均可不计，绳子与滑轮间不打滑，滑轮质量均匀分布。求 $m_2$ 的加速度 $a$ 及绳子的张力 $T_1$、$T_2$、$T_3$。
+% 原图：原始截图/phys2007_p2.png（第 3 题图）
+\begin{figbox}[scale=0.8]
+  \draw[ground] (-1.8,2.0) -- (1.8,2.0);
+  \foreach \x in {-1.6,-1.3,-1.0,-0.7,-0.4,-0.1,0.2,0.5,0.8,1.1,1.4,1.7}
+    \draw[thinl] (\x,2.0) -- (\x+0.15,2.2);
+  \draw (-1.0,1.5) circle (0.35);
+  \draw (-1.15,2.0) -- (-1.0,1.5) -- (-0.85,2.0);
+  \draw[dashl] (-1.0,1.5) -- (-0.75,1.25) node[midway,above right,font=\scriptsize] {$R_2$};
+  \node[left,font=\scriptsize] at (-1.35,1.6) {$M_2$};
+  \draw (1.0,1.3) circle (0.5);
+  \draw (0.85,2.0) -- (1.0,1.3) -- (1.15,2.0);
+  \draw[dashl] (1.0,1.3) -- (0.65,0.95) node[midway,below right,font=\scriptsize] {$R_1$};
+  \node[right,font=\scriptsize] at (1.45,1.5) {$M_1$};
+  \draw (-1.35,1.5) -- (-1.35,0.1);
+  \node[right,font=\scriptsize] at (-1.35,0.8) {$T_2$};
+  \draw (-1.55,-0.25) rectangle (-1.15,0.1) node[midway,font=\scriptsize] {$m_2$};
+  \draw (-0.85,1.82) -- (0.85,1.78);
+  \node[below,font=\scriptsize] at (0,1.78) {$T_3$};
+  \draw (1.5,1.3) -- (1.5,-0.35);
+  \node[left,font=\scriptsize] at (1.5,0.5) {$T_1$};
+  \draw (1.25,-0.8) rectangle (1.75,-0.35) node[midway,font=\scriptsize] {$m_1$};
+\end{figbox}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）由两共轴金属圆柱面构成一空气电容器，设空气的击穿场强为 $E_b$，内、外圆柱面的半径分别为 $R_1$、$R_2$，在空气不击穿的前提下，
+\begin{wen}
+  \item 如何选择内半径，以使两导体间的电势差最大？
+  \item 如何选择内半径，以使电容器的储能最大？
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）如图所示一直流电源电动势 $\varepsilon$、电阻 $R_1$ 和 $R_2$、电感 $L$。求：
+\begin{wen}
+  \item 当开关 $K$ 刚一合上瞬时，$R_1$ 和 $R_2$、$L$ 中的电流瞬时值各为多少？
+  \item 开关 $K$ 合上后 $L$ 中电流随时间变化的函数关系？
+  \item 电路稳定后 $R_1$ 和 $R_2$、$L$ 中的电流各为多少？
+\end{wen}
+% 原图：原始截图/phys2007_p2.png（第 5 题图）
+\begin{figbox}[scale=0.8]
+  \draw (0,0) -- (0,1.6) -- (2.8,1.6) -- (2.8,0) -- (1.6,0);
+  \draw (1.3,0) -- (0,0);
+  \draw[fill=white] (-0.12,0.45) rectangle (0.12,1.15) node[midway,left=6pt] {$R_1$};
+  \draw (0,1.0) -- (0.8,1.0);
+  \draw[fill=white] (0.8,0.88) rectangle (1.6,1.12) node[midway,above=5pt] {$R_2$};
+  \draw (1.6,1.0) -- (2.8,1.0);
+  \draw[decorate,decoration={coil,amplitude=3pt,segment length=4pt}] (0.7,1.6) -- (1.8,1.6);
+  \node[above=5pt] at (1.25,1.6) {$L$};
+  \draw[line width=0.9pt] (1.15,-0.15) -- (1.15,0.15);
+  \draw (1.3,-0.28) -- (1.3,0.28);
+  \node[above left] at (1.15,0.1) {$\varepsilon$};
+  \draw (1.6,0) -- (1.9,0.25);
+  \node[above] at (1.75,0.2) {$K$};
+\end{figbox}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）一半无限大、磁导率为 $\mu_1$ 的磁介质表面放一磁导率为 $\mu_2$ 的无限长磁介质半圆柱，半径为 $a$，设在 $A$、$B$ 置入反向直流电流 $I$，电流与圆柱轴平行。求空间磁场分布。
+% 原图：原始截图/phys2007_p3.png（第 6 题图）
+\begin{figbox}[scale=0.8]
+  \draw[ax] (-1.8,0) -- (1.8,0) node[right] {$x$};
+  \draw[ax] (0,-0.6) -- (0,1.5) node[right] {$y$};
+  \draw (-1.0,0) arc (180:0:1.0);
+  \draw (-1.0,0) circle (0.11) node {$\cdot$};
+  \draw (1.0,0) circle (0.11) node {$\times$};
+  \node[below] at (-1.0,-0.1) {$A$};
+  \node[below] at (1.0,-0.1) {$B$};
+  \node[below right] at (0,0) {$O$};
+  \node[below] at (-0.4,-0.1) {$\mu_1$};
+  \node at (-0.45,0.45) {$\mu_2$};
+  \node[above left] at (-0.75,0.75) {真空};
+\end{figbox}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）电子在垂直于均匀磁场 $\vec{B}$ 的平面内运动，用玻尔理论求电子定态归到的半径和能级（不考虑电子自旋）。% 原卷“归到”疑为“轨道”
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）
+\begin{wen}
+  \item 计算氢原子基态的结合能；
+  \item 氢原子从具有结合能为 $0.544\,\mathrm{eV}$ 的能态跃迁到具有激发能为 $10.2\,\mathrm{eV}$ 的能态，求发射光子的能量，并在能级图上画出这个跃迁及能级所对应的量子数。
+\end{wen}
+（已知氢原子的里德伯常数 $R_H = 1.1 \times 10^{-7}\,\mathrm{m}^{-1}$，$c = 3 \times 10^8\,\mathrm{m/s}$，$h = 6.63 \times 10^{-34}\,\mathrm{J\cdot s}$）% 原卷如此：10^{-7} 疑为 10^{7}
+\end{minipage}\vfill
+
+\end{timu}

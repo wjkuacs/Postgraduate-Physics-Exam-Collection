@@ -1,0 +1,150 @@
+% ---------------------------------------------------------------------
+%  2021 年中国科学技术大学普通物理 A（617）真题
+%  来源：分类后原件/中国科学技术大学/普通物理/第二份真题&答案/21 普通物理真题.pdf
+%  原始截图：原始截图/phys2021_p1.png ~ phys2021_p4.png
+% ---------------------------------------------------------------------
+\yearhead{2021}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）半径为 $r_0$ 的球形雨滴在云层中从静止下落，由于水汽的吸附作用，雨滴不断增大，若其体积的增长率是其表面积的 $k$ 倍（$k$ 为常数），忽略空气中的阻力作用，设重力加速度 $g$ 为常数。
+\begin{wen}[label=\arabic*.]
+  \item 写出雨滴半径随时间变化关系；
+  \item 求出任一时刻 $t$ 时雨滴的速度；
+  \item 证明雨滴的加速度最终将趋于一极限值，并求出此加速度。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）如图所示，在半顶角为 $\theta$ 的倒立固定圆锥面的光滑内壁上，一质量为 $m$ 的小球在距离锥顶 $h_0$ 高的水平面内做匀速圆周运动，试求：
+\begin{wen}[label=\arabic*.]
+  \item 小球做圆周运动的速率 $v_0$；
+  \item 若在某时刻，不改变小球的速度方向，速率从 $v_0$ 增为 $\sqrt{1+\alpha}\,v_0$，$\alpha > 0$，小球随即离开原轨道但不会离开圆锥内壁，试问小球是否会在距离锥顶某个高度 $h$ 处的水平面内做圆周运动？说明理由；
+  \item 按第 2 问，小球若不再做圆周运动，试求运动过程中相对锥顶能达到的最大高度 $h_{\max}$ 和最低高度 $h_{\min}$。
+\end{wen}
+% 原图：原始截图/phys2021_p1.png（第 2 题图）
+\begin{figbox}[scale=0.72]
+  \draw (0,0) -- (-0.85,1.5);
+  \draw (0,0) -- (0.85,1.5);
+  \draw[dashl] (-0.85,1.5) arc (180:360:0.85 and 0.22);
+  \draw (-0.85,1.5) arc (180:0:0.85 and 0.22);
+  \draw[dashl] (0,0) -- (0,1.65);
+  \draw[dashl] (-0.68,1.2) arc (180:360:0.68 and 0.16);
+  \draw[dashl] (-0.68,1.2) arc (180:0:0.68 and 0.16);
+  \fill (0.64,1.27) circle (0.08);
+  \draw (0,0.45) arc (90:60:0.45);
+  \node[right,font=\scriptsize] at (0.05,0.4) {$\theta$};
+  \draw[dashl] (0,0) -- (1.2,0);
+  \draw[dashl] (0.68,1.2) -- (1.2,1.2);
+  \draw[dim] (1.1,0) -- (1.1,1.2) node[midway,right,font=\scriptsize] {$h_0$};
+\end{figbox}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）一平面简谐纵波沿 $x$ 轴正方向传播，在 $t = 0$ 时，原点 $O$ 处质元的振动是经过平衡位置向负方向运动，在距离原点 $O$ 为 $x_0 = \dfrac{11}{4}\lambda$ 处有一波密介质的反射面，波被垂直界面反射，设入射波和反射波振幅都为 $A$，频率为 $\nu$，试求：
+\begin{wen}[label=\arabic*.]
+  \item 入射波和反射波的波动表达式；
+  \item 合成波的波动表达式；
+  \item 在原点到反射面间各个波节和波腹点的坐标；
+  \item 距反射面为 $\dfrac{3\lambda}{4}$ 的 $Q$ 点处质元的合振动的表达式。
+\end{wen}
+% 原图：原始截图/phys2021_p2.png（第 3 题图）
+\begin{figbox}[scale=0.75]
+  \draw[ax] (-0.4,0) -- (3.0,0) node[right,font=\scriptsize] {$x$};
+  \fill (0,0) circle (1.2pt) node[above,font=\scriptsize] {$O$};
+  \fill (1.45,0) circle (1.2pt) node[above,font=\scriptsize] {$Q$};
+  \draw[dashl] (0,-0.45) -- (0,0.45);
+  \draw[dashl] (2.2,-0.45) -- (2.2,0.45);
+  \draw[dim] (0,-0.32) -- (2.2,-0.32) node[midway,below,font=\scriptsize] {$x_0$};
+\end{figbox}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）真空中电荷 $Q$ 均匀分布在一球壳内，球壳的内外半径分别为 $a$ 和 $b$，以无穷远处为电势零点，求：
+\begin{wen}[label=\arabic*.]
+  \item 空间各点的电场强度；
+  \item 空间各处的电势；
+  \item 球壳之外的静电能；
+  \item 球壳体内的静电能。
+\end{wen}
+% 原图：原始截图/phys2021_p2.png（第 4 题图）
+\begin{figbox}[scale=0.72]
+  \draw (0,0) circle (0.95);
+  \draw (0,0) circle (0.5);
+  \draw[ax] (0,0) -- (0.35,-0.35) node[above,font=\scriptsize] {$a$};
+  \draw[ax] (0,0) -- (0.8,0.52) node[midway,above,font=\scriptsize] {$b$};
+  \node[below left,font=\scriptsize] at (0,0) {$O$};
+  \node[font=\scriptsize] at (-0.5,0.45) {$Q$};
+\end{figbox}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）一个圆心位于原点 $O$、半径为 $b$、电阻为 $R$ 的细导电圆环，固定于与 $z$ 轴垂直的平面上，一个磁偶极子位于 $z$ 轴上，其固有磁矩为 $\vec{m} = -m\vec{e}_z$，初始时磁偶极子与圆环相距 $a$，以匀速率 $v$ 沿 $z$ 轴负方向运动。不计圆环的自感，磁偶极子激发的磁感应强度为 $\vec{B}(\vec{r}) = \dfrac{\mu_0}{4\pi}\left[\dfrac{3(\vec{m}\cdot\vec{r})\vec{r}}{r^5} - \dfrac{\vec{m}}{r^3}\right]$，求：
+\begin{wen}[label=\arabic*.]
+  \item 磁偶极子的磁场在圆环内的磁通量；
+  \item 圆环上的感应电流；
+  \item 磁偶极子与圆环之间的互能。
+\end{wen}
+% 原图：原始截图/phys2021_p3.png（第 5 题图）
+\begin{figbox}[scale=0.75]
+  \draw (0,0) ellipse (0.22 and 0.72);
+  \draw[ax] (0,0) -- (2.8,0) node[below,font=\scriptsize] {$z$};
+  \fill (1.5,0) circle (1.5pt) node[above,font=\scriptsize] {$m$};
+  \draw[ax] (1.75,0.35) -- (1.25,0.35) node[midway,above,font=\scriptsize] {$v$};
+\end{figbox}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）三个电阻 $R_1$、$R_2$ 和 $R_3$，与一个电容器 $C$ 组成的电路如图所示，电源电动势为 $V_0$，内阻不计，电容器由两个圆形极板组成，其半径为 $b$，间距为 $d$，$d \ll b$。开始时开关 $K$ 处于接通状态，当电路达到稳定状态时将开关 $K$ 断开，此时记为零时刻，求之后的 $t$ 时刻：
+\begin{wen}[label=\arabic*.]
+  \item 电容器正极板的电量所满足的电路方程；
+  \item 电容器的放电电流强度和极板间的位移电流强度；
+  \item 极板间的磁感应强度；
+  \item 电容器内的能流密度。
+\end{wen}
+% 原图：原始截图/phys2021_p3.png（第 6 题图）
+\begin{figbox}[scale=0.72]
+  \draw (0,0) -- (0,0.45);
+  \draw (0,0.45) -- (0.18,0.85);
+  \node[left,font=\scriptsize] at (0.05,0.65) {$K$};
+  \draw (0,0.9) -- (0,1.6) -- (2.2,1.6) -- (2.2,1.25);
+  \draw (2.0,1.25) -- (2.4,1.25) (2.0,1.1) -- (2.4,1.1);
+  \node[right,font=\scriptsize] at (2.4,1.18) {$C$};
+  \draw (2.2,1.1) -- (2.2,0.5) -- (1.5,0.5);
+  \draw[fill=white] (2.1,0.6) rectangle (2.3,0.98) node[midway,right=4pt,font=\scriptsize] {$R_3$};
+  \draw (1.5,1.6) -- (1.5,0.0) -- (0,0);
+  \draw[fill=white] (1.4,0.8) rectangle (1.6,1.25) node[midway,left=4pt,font=\scriptsize] {$R_1$};
+  \draw[fill=white] (1.4,0.12) rectangle (1.6,0.45) node[midway,left=4pt,font=\scriptsize] {$R_2$};
+  \draw (-0.15,0.22) -- (0.15,0.22) (-0.28,0.34) -- (0.28,0.34);
+  \node[right,font=\scriptsize] at (0.2,0.28) {$V_0$};
+\end{figbox}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）处于基态的氧原子细束经过斯特恩—盖拉赫实验中的非均匀磁场，试问：
+\begin{wen}[label=\arabic*.]
+  \item 会分裂出多少束？
+  \item 测量出磁矩分量 $\mu_z$ 的最大值为多少？（单位用玻尔磁子 $\mu_B$ 表示）
+  \item 若基态的氧原子处于 $B = 0.4\,\mathrm{T}$ 的恒定磁场中，当微波发生器的频率为何值时，才会发生顺磁共振现象？
+\end{wen}
+（已知玻尔磁子 $\mu_B = 9.274 \times 10^{-24}\,\mathrm{J\cdot T^{-1}} = 5.788 \times 10^{-5}\,\mathrm{eV\cdot T^{-1}}$，普朗克常数 $h = 6.626 \times 10^{-34}\,\mathrm{J\cdot s} = 4.136 \times 10^{-15}\,\mathrm{eV\cdot s}$）
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）已知钙原子的原子序数为 $20$，
+\begin{wen}[label=\arabic*.]
+  \item 写出钙原子基态的电子组态；
+  \item 如果 $4s$ 的一个电子被激发到 $3d$ 或者 $4p$（其余电子不变）按 $LS$ 耦合写出钙原子基态、激发态 $4s3d$ 和 $4s4p$ 的原子态符号（光谱项符号）；
+  \item 画出这些态的能级示意图和所有可能的电偶极允许跃迁，并在图中标出各种原子态；
+  \item 定性解释 ${}^1P$ 和 ${}^3P$ 能量差别，以及 ${}^1P$ 和 ${}^1D$ 能量差别的物理原因。
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}

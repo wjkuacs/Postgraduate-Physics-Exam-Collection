@@ -1,0 +1,108 @@
+% ---------------------------------------------------------------------
+%  2023 年中国科学技术大学普通物理（617）真题
+%  来源：分类后原件/中国科学技术大学/普通物理/第二份真题&答案/23 普通物理真题.pdf
+%  原始截图：原始截图/phys2023_p1.png ~ phys2023_p4.png
+% ---------------------------------------------------------------------
+\yearhead{2023}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+如图，用轻绳悬挂一个均质圆环（半径为 $R$），环上穿两个质量相同的小串珠，小串珠与环之间无摩擦。令小串珠从环顶左右两侧自静止开始自由滑下，为使过程中环会上升，试求环质量与一个小串珠的质量之比 $\gamma$ 的可取值。
+% 原图：原始截图/phys2023_p1.png
+\begin{figbox}[scale=0.75]
+  \draw[wall] (-0.9,1.2) rectangle (0.9,1.4);
+  \draw[ground] (-0.9,1.2) -- (0.9,1.2);
+  \draw (0,1.2) -- (0,0.0);
+  \draw (0,-0.65) circle (0.65);
+  \draw[fill=white] (-0.22,-0.04) ellipse (0.04 and 0.12);
+  \draw[fill=white] (0.22,-0.04) ellipse (0.04 and 0.12);
+\end{figbox}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一个质量为 $m$ 的卫星绕质量为 $M$ 的小行星做半径为 $R$ 的圆周运动，其中 $m \ll M$。若小行星质量突然减半，求卫星的轨道方程。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+静质量为 $m$ 的粒子在外力 $F$ 作用下直线运动，$x(t) = \sqrt{c^2 t^2 + b^2} - b$，其中 $b$ 为常数，$c$ 为真空光速。求力 $F$。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一半径为 $a$ 的圆环处于 $xy$ 平面上，环心在坐标原点，已知圆环均匀带电，电荷线密度为 $\lambda$，
+\begin{wen}
+  \item 求点 $(\Delta x, 0, 0)$ 处的电势，其中 $0 < \Delta x \ll a$，近似计算；
+  \item 利用电势与电场的关系，求全空间的电场强度，精确到 $\Delta x$ 量级。
+\end{wen}
+% 原图：原始截图/phys2023_p2.png
+\begin{figbox}[scale=0.75]
+  \draw (0,0) ellipse (1.1 and 0.35);
+  \draw[ax] (0,0) -- (0,1.4) node[right,font=\scriptsize] {$z$};
+  \draw[ax] (0,0) -- (1.6,0) node[below,font=\scriptsize] {$x$};
+  \draw[ax] (0,0) -- (1.1,0.9) node[right,font=\scriptsize] {$y$};
+  \node[below left,font=\scriptsize] at (0,0) {$O$};
+\end{figbox}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+如图，一边长为 $a$ 的正方形线圈 $N$ 匝，在垂直纸面向内的磁场 $B$ 中匀速转动，角速度为 $\omega$，已知线圈电阻为 $R$，自感为 $L$，初始时，线框平面与磁场垂直，试求：
+\begin{wen}
+  \item 求感生电势；
+  \item 稳定后，求线圈中的电流 $I$ 与 $t$ 的关系；
+  \item 求维持稳定所需外力矩。
+\end{wen}
+% 原图：原始截图/phys2023_p3.png
+\begin{figbox}[scale=0.75]
+  \draw (0,0.85) -- (0.85,0) -- (0,-0.85) -- (-0.85,0) -- cycle;
+  \draw (0,-1.25) -- (0,1.35);
+  \draw[->] (-0.25,1.2) arc (180:360:0.25 and 0.08);
+  \node[right,font=\scriptsize] at (0.2,1.1) {$\omega$};
+  \draw (0.38,0.12) circle (0.11) node {$\times$};
+  \node[below,font=\scriptsize] at (0.38,0.0) {$B$};
+\end{figbox}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+如图，两同轴薄圆管内、外圆管半径分别为 $a, b$，带电量分别为 $Q, -Q$，且均匀分布。已知圆管长度 $L \gg b$，现让两圆管同时逆时针转动，角速度 $\omega = kt$，$k$ 为常数。求全空间：
+\begin{wen}
+  \item 磁场 $\vec{H}$；
+  \item 电场 $\vec{E}$；
+  \item 能流密度。
+\end{wen}
+% 原图：原始截图/phys2023_p4.png
+\begin{figbox}[scale=0.7]
+  \draw (0,0.6) ellipse (0.65 and 0.2);
+  \draw (-0.65,0.6) -- (-0.65,-0.5) (0.65,0.6) -- (0.65,-0.5);
+  \draw (-0.65,-0.5) arc (180:360:0.65 and 0.2);
+  \draw (0,0.6) ellipse (0.24 and 0.08);
+  \draw (-0.24,0.6) -- (-0.24,0.42) (0.24,0.6) -- (0.24,0.42);
+  \draw (0,-0.95) -- (0,-0.7) (0,0.6) -- (0,1.2);
+  \draw[->] (-0.2,1.0) arc (180:360:0.2 and 0.07);
+  \node[right,font=\scriptsize] at (0.05,0.88) {$\omega$};
+\end{figbox}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+在氢原子波尔理论中，$n = 2$ 的能级只有一个，
+\begin{wen}
+  \item 考虑电子自旋及相对论效应，讨论这个能级的分裂情况；
+  \item 在 (1) 的基础上考虑兰姆移动，进一步讨论能级分裂情况及有效磁矩。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+铯原子处于基态，求：
+\begin{wen}
+  \item 原子态及角动量；
+  \item 在 $1\,\mathrm{T}$ 弱磁场中，能级分裂数及相应的能量；
+  \item 使电子自旋翻转需要的外加震荡电场频率。
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}

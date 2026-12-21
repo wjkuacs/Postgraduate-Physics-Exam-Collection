@@ -1,0 +1,135 @@
+% ---------------------------------------------------------------------
+%  2011 年中国科学技术大学普通物理 A（617）真题
+%  来源：分类后原件/中国科学技术大学/普通物理/第一份真题&答案/中科大-普通物理A-2011.pdf
+%  原始截图：原始截图/phys2011_p1.png、phys2011_p2.png、phys2011_p3.png
+% ---------------------------------------------------------------------
+\yearhead{2011}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）在铅直水平面内有一光滑的半圆形管道，圆的半径为 $R$。管内有一条长度正好为半圆周长 $\pi R$ 的链条，其线密度为 $\lambda$，如图所示。若由于微小扰动，链条从管内向外滑出。求：
+\begin{wen}
+  \item 当链条刚从管口全部滑出时的速度；
+  \item 当链条从管口滑出的长度为 $x = \dfrac{1}{3}\pi R$ 时的速度与加速度。
+\end{wen}
+% 原图：原始截图/phys2011_p1.png（第 1 题图）
+\begin{figbox}[scale=0.8]
+  \draw[pattern=north east lines,pattern color=black!45] (-1.0,0) arc (180:0:1.0) -- cycle;
+  \draw[line width=0.9pt] (-1.15,0) arc (180:0:1.15);
+  \draw[dashl] (1.07,0) -- (1.07,-0.9);
+  \draw[line width=1.6pt,dotted] (-1.07,0) arc (180:0:1.07);
+  \draw[line width=1.6pt,dotted] (1.07,0) -- (1.07,-0.85);
+  \draw[dim] (1.4,0) -- (1.4,-0.85) node[midway,right,font=\scriptsize] {$x$};
+\end{figbox}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）一线轴质量为 $m$，绕质心轴的转动惯量为 $I$，大小半径分别为 $R$ 和 $r$，小半径的轴上绕线，以力 $F$ 拉线，拉力方向与水平面的夹角用 $\theta$ 表示。线轴放置在水平桌面上，与桌面之间的摩擦系数为 $\mu$。问：当摩擦系数 $\mu$ 满足什么条件时，线轴为纯滚动；此时线轴的加速度和角加速度各为多少？
+% 原图：原始截图/phys2011_p1.png（第 2 题图；原卷正文误印“力 E”，图中作 F）
+\begin{figbox}[scale=0.8]
+  \draw[ground] (-1.5,-0.9) -- (1.5,-0.9);
+  \foreach \x in {-1.3,-1.0,-0.7,-0.4,-0.1,0.2,0.5,0.8,1.1,1.4}
+    \draw[thinl] (\x,-0.9) -- (\x-0.15,-1.08);
+  \draw (0,0) circle (0.9);
+  \draw (0,0) circle (0.45);
+  \draw[ax] (0,0) -- (-0.84,-0.3) node[midway,above,font=\scriptsize] {$R$};
+  \draw[ax] (0,0) -- (-0.3,-0.33) node[above right,font=\scriptsize] {$r$};
+  \draw[ax] (0.18,-0.41) -- (1.45,0.12) node[above left,font=\scriptsize] {$F$};
+  \draw[dashl] (0.18,-0.41) -- (1.3,-0.41);
+  \draw (0.75,-0.41) arc (0:23:0.57) node[midway,right=1pt,font=\scriptsize] {$\theta$};
+\end{figbox}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）一艘静长为 $90$ 米的飞船以速度 $v = 0.8c$ 飞行。当飞船的尾部经过地面上某信号站时，该信号站发出一光信号。
+\begin{wen}
+  \item 当光信号到达飞船头部时，飞船头部离地面信号站的距离为多远？
+  \item 按地面上的时间，信号从信号站发出共需多少时间 $\Delta t$ 才到达飞船头部？
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）两个接地的半无限大导体垂直相接，点电荷 $q$ 与两个板的距离均为 $a$。求 $q$ 所受的静电力以及整个体系的相互作用能。
+% 原图：原始截图/phys2011_p2.png（第 4 题图）
+\begin{figbox}[scale=0.8]
+  \draw[line width=0.9pt] (0,1.4) -- (0,0) -- (1.6,0);
+  \draw (0,0) -- (0,-0.22);
+  \draw (-0.18,-0.22) -- (0.18,-0.22) (-0.12,-0.3) -- (0.12,-0.3) (-0.06,-0.38) -- (0.06,-0.38);
+  \node[below left,font=\scriptsize] at (0,0) {$O$};
+  \fill (1.0,1.0) circle (1.5pt) node[above right,font=\scriptsize] {$q$};
+  \draw[dashl] (0,1.0) node[left,font=\scriptsize] {$a$} -- (1.0,1.0) -- (1.0,0) node[below,font=\scriptsize] {$a$};
+\end{figbox}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）球形电容器加电压 $U$，两个极板的半径分别为 $a$ 和 $c = 4a$，极板之间充满与极板同心的两层导电介质，介电常数和电导率分别为 $\varepsilon_1 = 3\varepsilon_0$、$\sigma_1 = 2\sigma$ 和 $\varepsilon_2 = 2\varepsilon_0$、$\sigma_2 = \sigma$，两介质界面的半径为 $b = 2a$。求：
+\begin{wen}
+  \item 介质内的电流密度；
+  \item 两介质界面处的自由电荷量。
+\end{wen}
+% 原图：原始截图/phys2011_p2.png（第 5 题图；原卷正文误印 \sigma_{21}=\sigma，图中作 \sigma_2）
+\begin{figbox}[scale=0.75]
+  \draw[pattern=north east lines,pattern color=black!40] (0,0) circle (1.1);
+  \draw[fill=white] (0,0) circle (0.78);
+  \draw[pattern=north west lines,pattern color=black!35] (0,0) circle (0.78);
+  \draw[fill=white] (0,0) circle (0.42);
+  \draw[ax] (0,0) -- (0.28,0.3) node[above,font=\scriptsize] {$a$};
+  \draw[ax] (0,0) -- (0.55,-0.55) node[below,font=\scriptsize] {$b$};
+  \draw[ax] (0,0) -- (-0.78,-0.78) node[midway,above left,font=\scriptsize] {$c$};
+  \node[fill=white,inner sep=0.5pt,font=\scriptsize] at (0,0.58) {$\varepsilon_1,\sigma_1$};
+  \node[fill=white,inner sep=0.5pt,font=\scriptsize] at (0,0.95) {$\varepsilon_2,\sigma_2$};
+  \draw (0.78,0.12) -- (1.6,0.3);
+  \draw (1.1,0.0) -- (1.6,0.12);
+  \draw (1.6,0.02) -- (1.6,0.4) (1.75,0.12) -- (1.75,0.3);
+  \node[above,font=\scriptsize] at (1.68,0.4) {$U$};
+\end{figbox}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）如图所示，一半径为 $a$ 的小线圈，电阻为 $R$，开始时与一个半径为 $b$（$b \gg a$）的大线圈共面且同心，固定大线圈，并在其中维持恒定电流 $I$，使小线圈绕其直径以匀角速 $\omega$ 转动（忽略线圈自感），求：
+\begin{wen}
+  \item 小线圈中的感应电流；
+  \item 为使小线圈保持匀角速转动，需对它施加的力矩。
+\end{wen}
+% 原图：原始截图/phys2011_p2.png（第 6 题图）
+\begin{figbox}[scale=0.75]
+  \draw (0,0) circle (1.0);
+  \draw (0,0) circle (0.38);
+  \draw[dashl] (0,-1.3) -- (0,1.35);
+  \draw[->] (-0.25,1.2) arc (180:360:0.25 and 0.08);
+  \draw[->] (0.25,1.2) arc (0:150:0.25 and 0.08);
+  \node[right,font=\scriptsize] at (0.25,1.2) {$\omega$};
+  \draw[ax] (0,0) -- (-0.94,0.34) node[midway,below,font=\scriptsize] {$b$};
+  \draw[ax] (0,0) -- (0.32,-0.2) node[right,font=\scriptsize] {$a$};
+  \draw[->] (0.94,0.34) arc (20:45:1.0) node[midway,right,font=\scriptsize] {$I$};
+\end{figbox}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）$\mu^-$ 子的质量为电子质量的 $207$ 倍，除质量不同外，其余均与电子相同。而氦核的质量约为电子的 $7300$ 倍。
+\begin{wen}
+  \item 设一个氦核俘获一个 $\mu^-$ 子后形成的原子处于基态。
+  \begin{wen}
+    \item 试求该体系的能量；
+    \item 定性画出 $\mu^-$ 子径向概率密度 $P(r)$ 随它与氦核距离 $r$ 的变化曲线，并在 $r$ 轴上标明 $\mu^-$ 子绕核的第一玻尔轨道半径的位置及数值。
+  \end{wen}
+  \item 设氦原子中的一个电子被一个 $\mu^-$ 子取代后形成的原子处于基态。
+  \begin{wen}
+    \item 计算电子绕核的轨道半径；
+    \item 该原子体系的化学性质最类似于哪种元素？为什么？已知氢原子的电离能为 $13.6\,\mathrm{eV}$，玻尔半径为 $0.53\,\text{\AA}$。
+  \end{wen}
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）若两个非等效 $d$ 电子有强的自旋—轨道作用，从而导致 $jj$ 耦合，试求它们总角动量量子数 $J$ 的可能值；若它们发生 $LS$ 耦合，则它们总角动量量子数 $J$ 的可能值又如何？比较两种情况下可能的原子态数目及 $J$ 值。
+\end{minipage}\vfill
+
+\end{timu}

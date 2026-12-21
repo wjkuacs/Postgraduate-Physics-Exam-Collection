@@ -1,0 +1,109 @@
+% ---------------------------------------------------------------------
+%  2025 年中国科学技术大学普通物理 A（617）真题
+%  来源：分类后原件/中国科学技术大学/普通物理/第二份真题&答案/25 普通物理真题.pdf
+%  原始截图：原始截图/phys2025_p1.png、phys2025_p2.png
+% ---------------------------------------------------------------------
+\yearhead{2025}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+如图，质量为 $m$、半径为 $R$ 的匀质圆盘，通过一个长为 $2R$ 的轻杆连接在 $O$ 点，初始时角度为 $\theta_0$（有 $\theta_0 \ll 1$），杆的一端通过铰链连接在 $O$ 点，另一端连接在圆盘的圆心 $C$ 处，不计摩擦，
+\begin{wen}
+  \item 若圆盘可以绕着 $C$ 点自由转动，求系统的周期；
+  \item 若轻杆与圆盘连接的 $C$ 点是固定的，求此时系统的周期，并求出 $\theta = \theta_0$ 时，杆的角加速度，以及 $\theta = 0$ 时杆的角速度。
+\end{wen}
+% 原图：原始截图/phys2025_p1.png
+\begin{figbox}[scale=0.72]
+  \draw[wall] (-0.5,1.2) rectangle (0.5,1.4);
+  \draw[ground] (-0.5,1.2) -- (0.5,1.2);
+  \node[above,font=\scriptsize] at (0,1.25) {$O$};
+  \draw[dashl] (0,1.2) -- (0,-0.8);
+  \draw[line width=0.9pt] (0,1.2) -- (0.55,0.0);
+  \draw[fill=gray!30] (0.55,0.0) circle (0.45);
+  \fill (0.55,0.0) circle (1pt) node[right,font=\scriptsize] {$C$};
+  \node[above right,font=\scriptsize] at (0.28,0.6) {$2R$};
+  \draw (0,0.65) arc (-90:-65:0.55);
+  \node[below left,font=\scriptsize] at (0,0.65) {$\theta_0$};
+  \node[below,font=\scriptsize] at (0.65,-0.5) {$R,m$};
+\end{figbox}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一个卫星围绕地球做半径为 $R_0$ 的匀速圆周运动，某时刻卫星的发动机开始工作，使卫星沿飞行方向加速，从 $v_0$ 加速到 $\alpha v_0$，加速所用时间忽略不计，此后卫星围绕地球做椭圆轨道运动。除了将地球视为质点外，不要做任何其他近似。
+\begin{wen}[label=\arabic*.]
+  \item 若将加速前卫星的机械能记为 $E_0$，尝试用 $E_0$ 与 $\alpha$ 表示加速后的机械能 $E$；
+  \item 若 $\alpha = \alpha_0$ 时，卫星刚好能脱离地球引力的束缚，求此时的 $\alpha_0$；
+  \item 当 $\alpha < \alpha_0$ 时，卫星沿椭圆轨道运行，记与地球最远的距离为 $R_{\max}$，请将 $R_{\max}$ 求出来（用 $R_0, \alpha_0$ 表示）。% 原卷如此：疑为用 R_0, \alpha 表示
+\end{wen}
+% 原图：原始截图/phys2025_p1.png
+\begin{figbox}[scale=0.68]
+  \draw (0,0) ellipse (1.2 and 0.72);
+  \draw (-0.55,0) circle (0.55);
+  \fill (-0.55,0) circle (1.5pt);
+  \draw[dashl] (-0.55,0) -- (-1.1,0) node[midway,above,font=\scriptsize] {$R_0$};
+  \draw[ax] (-1.1,0) -- (-1.1,-0.35) node[right,font=\scriptsize] {$v_0$};
+  \draw[ax] (-1.2,0) -- (-1.2,-0.55) node[left,font=\scriptsize] {$\alpha v_0$};
+\end{figbox}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一个电子以 $60\,\mathrm{GeV}$ 能量穿过直径约为 $10^5$ 光年的星系，在运动电子自身看来穿过这个星系大约需要多少天？电子静止能量为 $0.5\,\mathrm{MeV}$，取一年为 $360$ 天。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+简答题
+\begin{wen}[label=\arabic*.]
+  \item 解释顺磁介质磁化的微观机理；
+  \item 根据上面顺磁介质的磁化原理，在弱磁场中，介质磁化强度 $\vec{M}$ 与磁场强度 $\vec{H}$ 应当满足 $\vec{M} = \chi_m \vec{H}$ 的规律，其中磁化率 $\chi_m$ 是常数。那么实际环境中磁化规律是否满足上式？如果不满足，说明不同情况下的磁化规律有何变化。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+如果，平行板电容器之间充满了两层不同的介质，介质的介电常数分别为 $\varepsilon_1$ 和 $\varepsilon_2$，两种介质的厚度分别为 $d_1, d_2$，电容器正负极板间的电压为 $U$。忽略边缘效应，解答如下问题：
+\begin{wen}
+  \item 求面极化电荷分布和极板间电场强度的分布；
+  \item 若将极板间的介质全部换成介电常数为 $\varepsilon = \varepsilon_0(1 + kx)$ 的介质（$k$ 为常数，$x$ 为到正极板之间的距离），求此时极板间的电场分布情况，并求出体极化电荷分布。
+\end{wen}
+% 原图：原始截图/phys2025_p2.png
+\begin{figbox}[scale=0.75]
+  \draw[line width=0.9pt] (0,0) -- (2.2,0) node[right,font=\scriptsize] {$(-)$};
+  \draw[line width=0.9pt] (0,1.0) -- (2.2,1.0) node[right,font=\scriptsize] {$(+)$};
+  \draw (0,0.5) -- (2.2,0.5);
+  \node[font=\scriptsize] at (1.1,0.75) {$d_1, \varepsilon_1$};
+  \node[font=\scriptsize] at (1.1,0.25) {$d_2, \varepsilon_2$};
+  \draw (-0.25,0) -- (-0.25,1.0);
+  \node[left,font=\scriptsize] at (-0.25,0.5) {$U$};
+\end{figbox}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+有电阻 $R = 30\,\Omega$，电感 $L = 45\,\mathrm{mH}$，电容 $C = 35\,\mu\mathrm{F}$，与电压 $U = 200\cos\omega t\,\mathrm{V}$ 的电源串联，其中 $\omega = 100\,\mathrm{rad/s}$，求电路的复阻抗，电流强度，功率因数。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+$1932$ 年安德森实验发现电子的反粒子，即正电子的存在。电子偶素是由正电子和电子构成粒子素，不考虑粒子湮灭，回答下列问题：
+\begin{wen}[label=\arabic*.]
+  \item 求电子偶素的基态能量；
+  \item 考虑到相对论的影响，电子偶素巴耳末系的第一条谱线（也就是波长最长的谱线）会分裂成多少条？产生这些分裂的原因是什么？请列出涉及到的原子态符号。
+  \item 画出产生这些谱线的能级跃迁图。
+\end{wen}
+（注：电子与正电子的质量相等，为 $m_e = 0.511\,\mathrm{MeV}/c^2 = 9.1096 \times 10^{-31}\,\mathrm{kg}$；电子电量 $e = 1.602 \times 10^{-19}\,\mathrm{C}$；精细结构常数 $\alpha = \dfrac{e^2}{4\pi\varepsilon_0 h c} = \dfrac{1}{137}$）% 原卷如此：分母 h 应为 \hbar
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+$\mathrm{Na}$ 原子光谱中主线系第一条谱线由两条波长为 $589.6\,\mathrm{nm}$ 和 $589.0\,\mathrm{nm}$ 的谱线构成，问：
+\begin{wen}[label=\arabic*.]
+  \item 上述分裂的两个能级差是多大（用 $\mathrm{eV}$ 表示）；
+  \item 若把钠原子放置在一个弱的外磁场中，钠原子的能级和光谱会进一步发生分裂，试求 ${}^2P_{3/2}$ 能级分裂后的最小能级与 ${}^2P_{1/2}$ 分裂后的最大能级相重合所需要的外磁场大小。
+\end{wen}
+（注：组合常数 $hc = 1240\,\mathrm{eV\cdot nm}$；玻尔磁子 $\mu_B = 9.27 \times 10^{-24}\,\mathrm{J/T} = 5.788 \times 10^{-5}\,\mathrm{eV/T}$）
+\end{minipage}\vfill
+
+\end{timu}
