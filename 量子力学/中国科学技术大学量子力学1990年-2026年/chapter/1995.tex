@@ -1,0 +1,105 @@
+% ---------------------------------------------------------------------
+%  1995 年中国科学技术大学量子力学真题（实验型 + 理论型）
+%  来源：分类后原件/中国科学技术大学/量子力学/第二份真题&答案/90到02量子力学.pdf（p9--11）
+%  OCR 草稿：xiaomi-ocr (mode="page")，已对照原始截图逐字逐式校对并剔除解答
+%  原始截图：原始截图/qz90_02_p09.png、qz90_02_p10.png、qz90_02_p11.png
+% ---------------------------------------------------------------------
+\yearhead{1995}
+
+\noindent\textbf{\large 一、实验型}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\begin{wen}
+  \item 简要说明量子力学的态叠加原理与经典波动力学的叠加原理有何根本的区别。
+  \item 试证明，在任何状态下，厄密算符的平均值都是实数。
+  \item 下列对称性分别导致什么物理量守恒：空间反射不变性，空间平移不变性，空间转动不变性，时间平移不变性。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+粒子在一维势场 $V(x)$ 中运动，试证明：属于不同能级的束缚态波函数相互正交。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $m$、速度为 $v$、能量为 $E = mv^2/2$ 的粒子沿 $x$ 轴方向运动，其位置测量的误差为 $\Delta x$，设 $\Delta t = \dfrac{\Delta x}{v}$，试由不确定关系 $\Delta x\,\Delta p \geqslant \dfrac{\hbar}{2}$，导出能量和时间的不确定关系：$\Delta E\,\Delta t \geqslant \dfrac{\hbar}{2}$。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一维谐振子的哈密顿量算符为 $\hat{H} = \dfrac{1}{2m}\hat{p}^2 + \dfrac{1}{2}m\omega^2 x^2$。引入无量纲算符：
+\[
+Q = \sqrt{\frac{m\omega}{\hbar}}\,x, \qquad \hat{P} = \frac{1}{\sqrt{m\omega\hbar}}\,\hat{p}, \qquad a = \frac{1}{\sqrt{2}}(Q + \ii\hat{P}), \qquad a^\dagger = \frac{1}{\sqrt{2}}(Q - \ii\hat{P}).
+\]
+\begin{wen}
+  \item 计算 $[Q, \hat{P}]$、$[a, a^\dagger]$、$[a, a^\dagger a]$、$[a^\dagger, a^\dagger a]$。
+  \item 将 $\hat{H}$ 用 $a, a^\dagger$ 表示；设 $\ket{n}$ 是 $\hat{H}$ 的本征值为 $E_n$ 的本征态，求出全部能级 $E_n$。
+  \item 证明：$a^\dagger a\ket{n} = n\ket{n}$，$a\ket{n} = \sqrt{n}\ket{n-1}$，$a^\dagger\ket{n} = \sqrt{n+1}\ket{n+1}$。
+  \item 在能量表象中，计算 $a, a^\dagger, Q, \hat{P}$ 的矩阵元。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+测量一个电子（处于自由空间）自旋的 $z$ 分量，结果为 $\hbar/2$。
+\begin{wen}
+  \item 紧接测量自旋的 $x$ 分量，可能得到什么结果？
+  \item 得到这些结果的几率是多少？
+  \item 如果测量自旋方向的轴与 $z$ 轴成 $\theta$ 角，测得各种可能值的几率分别为多少？
+  \item 在 (3) 中测得的期望值为多少？
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+有一个两能级体系，哈密顿量为 $\hat{H} = \hat{H}_0 + \hat{H}'$。在 $\hat{H}_0$ 表象，$\hat{H}_0$ 和 $\hat{H}'$ 表示为
+\[
+\hat{H}_0 = \begin{pmatrix} E_1 & 0 \\ 0 & E_2 \end{pmatrix}, \qquad \hat{H}' = b \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}.
+\]
+$\hat{H}'$ 为微扰，$b$ 表征微扰强度。试求 $\hat{H}$ 的本征值和本征态。
+\end{minipage}\vfill
+
+\end{timu}
+
+\newpage
+\noindent\textbf{\large 二、理论型}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一个质量为 $\mu$ 的粒子在势阱
+\[
+V(x) = \begin{cases} \infty, & x < 0,\; x > a, \\ \alpha\delta(x - a/2), & 0 < x < a \end{cases}
+\]
+中运动，其中 $\alpha$ 为常数，试求第一激发态的能量。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $\mu$、电荷为 $q$ 的粒子在均匀定常的磁场中运动。取不对称规范：$A_x = -By$，$A_y = A_z = 0$，$B$ 为磁场大小，可知 $y_0 = -c\hat{p}_x/qB$ 是守恒量。证明 $x_0 = c\hat{p}_y/qB + x$ 也是守恒量，请问它与 $y_0$ 是否可以同时被观察？
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+两个相互耦合的一维谐振子由哈密顿算符
+\[
+\hat{H} = \frac{\hat{p}_1^2}{2\mu} + \frac{\hat{p}_2^2}{2\mu} + \frac{1}{2}\mu\omega^2\bigl[(x_1 - a)^2 + (x_2 - a)^2 + \lambda(x_1 - x_2)^2\bigr]
+\]
+描写，$\lambda > 1/2$。请求出此体系的能量。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+算符 $b$ 及其厄密共轭 $b^\dagger$ 满足下面的关系：$bb^\dagger + b^\dagger b = 1$，$b^2 = 0$，$(b^\dagger)^2 = 0$。它们被称为费米子算符，而 $N = b^\dagger b$ 是费米子数算符。
+\begin{wen}
+  \item 求 $N$ 的本征值；
+  \item 在 $N$ 表象中给出 $b$ 与 $b^\dagger$ 的表达式。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+电子偶素是由正电子和电子构成的类氢体系。考虑处于基态的电子偶素（$l = 0$）。系统的哈密顿量可写为 $\hat{H} = \hat{H}_0 + \hat{H}_s$，其中 $\hat{H}_0$ 是通常的与自旋无关的库仑力部分，$\hat{H}_s = A\hat{\bm{S}}_p\cdot\hat{\bm{S}}_e$ 是正电子与电子的自旋作用部分。请问在无外磁场存在时，选择怎样的自旋和角动量的本征态最为方便？对于这些态，计算由于 $\hat{H}_s$ 引起的能量的改变。
+\end{minipage}\vfill
+
+\end{timu}

@@ -1,0 +1,103 @@
+% ---------------------------------------------------------------------
+%  1998 年中国科学技术大学量子力学真题（实验型 + 理论型）
+%  来源：分类后原件/中国科学技术大学/量子力学/第二份真题&答案/90到02量子力学.pdf（p17--19）
+%  OCR 草稿：xiaomi-ocr (mode="page")，已对照原始截图逐字逐式校对并剔除解答
+%  原始截图：原始截图/qz90_02_p17.png、qz90_02_p18.png、qz90_02_p19.png
+% ---------------------------------------------------------------------
+\yearhead{1998}
+
+\noindent\textbf{\large 一、实验型}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+设一维谐振子能量本征值为 $E_n$，相应的本征函数为 $\psi_n(x)$。
+\begin{wen}
+  \item 由厄密多项式 $H_n(x)$ 的递推关系：$H_{n+1}(x) - 2xH_n(x) + 2nH_{n-1}(x) = 0$，$H'_n(x) = 2nH_{n-1}(x)$，导出 $x\psi_n(x)$ 及 $\psi'_n(x)$ 满足的递推关系。
+  \item 求 $\psi_n(x)$ 上坐标和动量算符的平均值：$\overline{x}, \overline{p}$。
+  \item 求证谐振子的零点能 $E_0 = \hbar\omega/2$ 是测不准关系 $\overline{\Delta x^2}\,\overline{\Delta p^2} \geqslant \dfrac{\hbar^2}{4}$ 的直接后果，其中 $\Delta x^2 = (x - \overline{x})^2$，$\Delta p^2 = (p - \overline{p})^2$。
+  \item 求 $\psi_n(x)$ 上动能算符和势能算符的平均值：$\overline{T}, \overline{V}$。它们之间的关系是什么？
+\end{wen}
+提示：$\psi_n(x) = N_n e^{-\alpha^2 x^2/2} H_n(\alpha x)$，$N_n = \sqrt{\dfrac{\alpha}{\sqrt{\pi}\,2^n n!}}$，$\alpha = \sqrt{\dfrac{\mu\omega}{\hbar}}$。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+已知角动量的三个分量 $\hat{j}_x, \hat{j}_y, \hat{j}_z$ 满足的对易关系是
+\[
+[\hat{j}_x, \hat{j}_y] = \ii\hbar\hat{j}_z, \qquad [\hat{j}_y, \hat{j}_z] = \ii\hbar\hat{j}_x, \qquad [\hat{j}_z, \hat{j}_x] = \ii\hbar\hat{j}_y.
+\]
+定义算符 $\hat{j}^2 = \hat{j}_x^2 + \hat{j}_y^2 + \hat{j}_z^2$ 和 $\hat{j}_\pm = \hat{j}_x \pm \ii\hat{j}_y$。
+\begin{wen}
+  \item 求对易关系：$[\hat{j}^2, \hat{j}_\pm]$，$[\hat{j}_z, \hat{j}_\pm]$，$[\hat{j}_+, \hat{j}_-]$。
+  \item 若 $\hat{j}^2$ 和 $\hat{j}_z$ 的共同本征函数为 $\psi_{jm}$，其中 $j$ 和 $m$ 是相应的量子数，求证 $\hat{j}_\pm\psi_{jm}$ 也是 $\hat{j}^2$ 和 $\hat{j}_z$ 的共同本征函数，并求出相应的本征值。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+把一个自旋为 $\hbar/2$ 的粒子置于磁场 $\bm{B}$ 中，若已知 $\bm{B} = B_0(\sin\theta\,\bm{e}_x + \cos\theta\,\bm{e}_z)$，其中 $\bm{e}_x$ 与 $\bm{e}_z$ 为 $x$ 和 $z$ 方向的单位矢量，$B_0, \theta$ 均为常数。体系的哈密顿量为 $\hat{H} = -\hat{\bm{M}}\cdot\bm{B}$，其中 $\hat{\bm{M}}$ 为自旋磁矩，$\hat{\bm{M}} = 2\mu_B\hat{\bm{S}}$，$\mu_B$ 为玻尔磁子。试求 $\hat{H}$ 的本征值和本征矢。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一个质量为 $m$ 的粒子在一维势
+\[
+V(x) = \begin{cases} \infty, & |x| > 3a, \\ 0, & a < x < 3a, \\ V_0, & |x| < a, \\ 0, & -3a < x < -a \end{cases}
+\]
+中运动。将 $V_0$ 部分视为在 $6a$ 长的平坦势（即：$V = 0, |x| < 3a;\; V = \infty, |x| > 3a$）上的微扰，用一级微扰方法求基态能量。
+\end{minipage}\vfill
+
+\end{timu}
+
+\newpage
+\noindent\textbf{\large 二、理论型}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $m$ 的粒子在一维势场
+\[
+V = \begin{cases} 0, & |x| > a, \\ -V_0, & |x| < a \end{cases} \qquad (V_0 > 0)
+\]
+中运动。
+\begin{wen}
+  \item 求基态能量 $E_0$ 满足的方程；
+  \item 求存在且仅存在一个束缚态的条件。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+自旋为 $\hbar/2$ 的带电粒子（电荷为 $q$，质量为 $m$）受到均匀磁场 $\bm{B} = B\bm{e}_y$ 的作用（$\bm{e}_y$ 为 $y$ 方向的单位矢量），其哈密顿量为 $\hat{H} = \hbar\omega + \dfrac{eB}{mc}\hat{S}_y$。如果 $t = 0$ 时粒子的自旋指向正 $x$ 轴方向，求粒子自旋平均值时间演化。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一个质量为 $m$ 的粒子在一维势
+\[
+V(x) = \begin{cases} \infty, & |x| > 3a, \\ 0, & a < x < 3a, \\ V_0, & |x| < a, \\ 0, & -3a < x < -a \end{cases}
+\]
+中运动。
+\begin{wen}
+  \item $V_0 = 0$ 时，求粒子的能谱；
+  \item $V_0 \neq 0$ 时，用一级微扰方法求基态能量。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+设有算符 $a_i$ 和 $a_i^\dagger$ 满足如下对易关系（$a_i^\dagger$ 是 $a_i$ 的厄密共轭，$i, j = 1, 2$）：
+\[
+a_i a_j^\dagger - a_j^\dagger a_i = \delta_{ij}, \qquad a_i a_j - a_j a_i = 0, \qquad a_i^\dagger a_j^\dagger - a_j^\dagger a_i^\dagger = 0.
+\]
+试求哈密顿量（$\omega_0 > \omega_1 > 0$）$\hat{H} = \hbar\omega_0(a_1^\dagger a_1 + a_2^\dagger a_2) + \ii\hbar\omega_1(a_1^\dagger a_2 - a_2^\dagger a_1)$ 的能谱。
+
+提示：仅利用 $a_1$ 和 $a_2$，$a_1^\dagger$ 和 $a_2^\dagger$ 之间的线性变换，可将 $\hat{H}$ 化为二个不耦合的谐振子的哈密顿量之和。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+将上题哈密顿量 $\hat{H}$ 中与 $\omega_1$ 有关的部分当作微扰，请用定态微扰论求出第一激发态能量的修正。
+
+提示：第一激发态是二度简并的。
+\end{minipage}\vfill
+
+\end{timu}

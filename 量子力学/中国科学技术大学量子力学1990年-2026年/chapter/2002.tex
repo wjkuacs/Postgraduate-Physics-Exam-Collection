@@ -1,0 +1,95 @@
+% ---------------------------------------------------------------------
+%  2002 年中国科学技术大学量子力学真题（实验型 + 理论型）
+%  来源：分类后原件/中国科学技术大学/量子力学/第二份真题&答案/90到02量子力学.pdf（p28--30）
+%  OCR 草稿：xiaomi-ocr (mode="page")，已对照原始截图逐字逐式校对并剔除解答
+%  原始截图：原始截图/qz90_02_p28.png、qz90_02_p29.png、qz90_02_p30.png
+% ---------------------------------------------------------------------
+\yearhead{2002}
+
+\noindent\textbf{\large 一、实验型}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+对于氢原子结构，采用电子绕核做圆周运动的半经典模型：
+\begin{wen}
+  \item 从德布罗意（驻）波的观点导出玻尔关于定态轨道的量子化条件。
+  \item 从牛顿定律和 (1) 的量子化条件导出氢原子量子化轨道半径和能量。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一个质量为 $\mu$ 的粒子，处于势阱
+\[
+V(x) = \begin{cases} \infty, & x < 0, \\ 0, & 0 \leqslant x \leqslant a, \\ \infty, & x > a \end{cases}
+\]
+中，$t = 0$ 时，其归一化波函数为 $\psi(x, t = 0) = \sqrt{\dfrac{2}{5a}}\left(1 - 4\cos\dfrac{\pi x}{a}\right)\sin\dfrac{\pi x}{a}$，求：
+\begin{wen}
+  \item 在后来某一时刻 $t = t_0$ 时的波函数；
+  \item 在 $t = 0$ 和 $t = t_0$ 时体系的平均能量。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+设 $\hat{F}$ 为厄密算符，证明在能量表象中下式成立：
+\[
+\sum_n^\infty (E_n - E_k)|F_{nk}|^2 = \frac{1}{2}\langle k | [\hat{F}, [\hat{H}, \hat{F}]] | k \rangle.
+\]
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+设钠原子（原子序数为 $11$）处于沿 $z$ 方向的强磁场 $B$ 中：
+\begin{wen}
+  \item 计入自旋（但不计入自旋--轨道耦合），写出其价电子的哈密顿量（只计入 $B$ 的一次项），并写出相应定态能量和波函数的通式（主要标志出对量子数和空间坐标的依赖性）。
+  \item 说明此情形下钠原子发射光谱中黄线的（正常）塞曼分裂现象。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+设质量为 $m$、电荷为 $q$ 的粒子被约束在谐振子势 $V(x) = \dfrac{1}{2}kx^2$ 内。现沿 $x$ 方向加上一个恒定的常数电场 $E$。试计算其基态 $\ket{0}$ 和第一激发态 $\ket{1}$ 的能级移动，准确到 $E^2$ 级。
+
+提示：$\langle m | x | n \rangle = \sqrt{\dfrac{\hbar}{m\omega}}\left(\sqrt{\dfrac{n}{2}}\,\delta_{m,n-1} + \sqrt{\dfrac{n+1}{2}}\,\delta_{m,n+1}\right)$，其中 $\omega$ 是振动圆频率。
+\end{minipage}\vfill
+
+\end{timu}
+
+\newpage
+\noindent\textbf{\large 二、理论型}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一个质量为 $\mu$ 的粒子在势阱 $V(x) = A\delta(x)$ 中作束缚态运动，其中 $A < 0$ 为常数。求值 $a$，使粒子处于范围 $-a < x < a$ 的几率为 $25\%$。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+纠缠态可能在量子通讯中有重大应用。两个量子体系的复合系统的纠缠态是指不能用子系统的直积表示的态。例如，两个自旋为 $1/2$ 的粒子的各自本征态为 $\ket{m, \alpha}$，其中 $m = \frac{1}{2}, -\frac{1}{2}$，为磁量子数，$\alpha = 1, 2$，标记不同的粒子，则复合系统的非耦合基如 $\ket{m, 1}\ket{n, 2}$，（$m, n = \frac{1}{2}, -\frac{1}{2}$），就是些非纠缠态；而一个耦合基如
+\[
+\ket{00} = \frac{1}{\sqrt{2}}\left(\ket{\tfrac{1}{2}, 1}\ket{-\tfrac{1}{2}, 2} - \ket{-\tfrac{1}{2}, 1}\ket{\tfrac{1}{2}, 2}\right)
+\]
+就是个纠缠态。试作出此复合体系一套互相正交归一的纠缠态（它们也可作为此复合系统的完备基）。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+设算符 $\hat{H}$ 具有连续本征值 $\omega$，其本征函数 $u(x, \omega)$ 构成正交完备系，求方程 $(\hat{H} - \omega^*)V(x) = F(x)$ 的解，其中 $F(x)$ 为已知函数，$\omega^*$ 为某个特定的本征值。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一个质量为 $\mu$ 的粒子作一维无限运动，当其哈密顿算符为 $\hat{H} = \dfrac{\hat{p}^2}{2\mu} + V(x)$ 时，能级为 $E_n$。如果哈密顿算符变为 $\hat{H}^* = \hat{H} + \dfrac{\lambda}{\mu}\hat{p}$，求此时的能级 $E_n^*$。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+设力学量 $\hat{F}$ 和角动量 $\hat{J}_i$（$i = 1, 2, 3$）对易，即 $\hat{F}$ 为标量算符。试证在 $(\hat{J}^2, \hat{J}_3)$ 的共同本征态 $\ket{jm}$ 中，$\hat{F}$ 的平均值与量子数 $m$ 无关。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一个两能级系统，哈密顿量为 $\hat{H}$，能级间隔大小为 $A$。现在此系统受到一个微扰 $\hat{H}'$，在 $\hat{H}$ 表象中，$\hat{H}'$ 的表示为 $\hat{H}' = \lambda(\sigma_1 + \sigma_2)$，其中 $\sigma_1, \sigma_2$ 是泡利矩阵，$\lambda$ 为实数。请算出系统受扰后的能级间隔（精确到二级微扰修正）。
+\end{minipage}\vfill
+
+\end{timu}

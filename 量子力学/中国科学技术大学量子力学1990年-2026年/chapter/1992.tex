@@ -1,0 +1,106 @@
+% ---------------------------------------------------------------------
+%  1992 年中国科学技术大学量子力学真题（实验型 + 理论型）
+%  来源：分类后原件/中国科学技术大学/量子力学/第二份真题&答案/90到02量子力学.pdf（p4--5）
+%  OCR 草稿：xiaomi-ocr (mode="page")，已对照原始截图逐字逐式校对并剔除解答
+%  原始截图：原始截图/qz90_02_p04.png、qz90_02_p05.png
+% ---------------------------------------------------------------------
+\yearhead{1992}
+
+\noindent\textbf{\large 一、实验型}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+简单回答下列问题：
+\begin{wen}
+  \item 举出一个实验事实说明微观粒子具有波粒二象性。
+  \item 量子力学的波函数与经典的波场有何本质的区别？
+  \item 如图所示，一个光子入射到半透半反镜面 $M$，$P_1$ 和 $P_2$ 为光电探测器，试分别对照经典与量子的观点说明，$P_1$ 和 $P_2$ 是否能同时接收到光信号（$l_1 = l_2$）。
+\end{wen}
+% 原图：原始截图/qz90_02_p04.png（图 9.2）
+\begin{figbox}[scale=0.75]
+  \draw[ax] (-1.2,0) -- (1.4,0);
+  \draw[ax] (0,0) -- (0,-1.0);
+  \draw[line width=1.1pt] (-0.35,0.35) -- (0.35,-0.35);
+  \draw (1.4,-0.25) rectangle (1.85,0.25) node[midway,font=\scriptsize] {$P_1$};
+  \draw (-0.25,-1.0) rectangle (0.25,-1.45) node[midway,font=\scriptsize] {$P_2$};
+  \node[above,font=\scriptsize] at (0.7,0) {$l_1$};
+  \node[right,font=\scriptsize] at (0,-0.5) {$l_2$};
+\end{figbox}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+若厄密算符 $\hat{A}$ 与 $\hat{B}$ 具有共同本征函数，即 $\hat{A}\psi_{na} = A_a\psi_{na}$，$\hat{B}\psi_{na} = B_a\psi_{na}$，而且构成体系状态的完备函数组，试证明 $[\hat{A}, \hat{B}] = 0$。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+在一维谐振子的哈密顿量 $\hat{H} = \dfrac{\hat{p}^2}{2\mu} + \dfrac{1}{2}\mu\omega^2 x^2$ 中引进
+\[
+a = \frac{1}{\sqrt{2}}\left(\sqrt{\frac{\mu\omega}{\hbar}}\,x + \ii\frac{1}{\sqrt{\mu\omega\hbar}}\,\hat{p}\right),\qquad
+a^\dagger = \frac{1}{\sqrt{2}}\left(\sqrt{\frac{\mu\omega}{\hbar}}\,x - \ii\frac{1}{\sqrt{\mu\omega\hbar}}\,\hat{p}\right).
+\]
+\begin{wen}
+  \item 证明 $[a, a^\dagger] = 1$；
+  \item 用 $a, a^\dagger$ 写出哈密顿量 $\hat{H}$；
+  \item 设 $\ket{n}$ 为 $\hat{H}$ 的本征矢，本征值为 $E_n$，证明 $a\ket{n}$ 为 $\hat{H}$ 的本征矢，本征值为 $(E_n - \hbar\omega)$。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+在 $\hat{S}_z$ 的对角表象（用泡利矩阵的形式表示）中，求出自旋算符 $\hat{S}_x, \hat{S}_y, \hat{S}_z$ 的本征值和本征矢量。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+在 $t = 0$ 时，氢原子的波函数
+\[
+\psi(\bm{r}, 0) = \frac{1}{\sqrt{10}}\bigl(2\psi_{100} + \psi_{210} + \sqrt{2}\,\psi_{211} + \sqrt{3}\,\psi_{21,-1}\bigr),
+\]
+式中波函数的下标分别是量子数 $n, l, m$ 的值，忽略自旋和辐射跃迁。
+\begin{wen}
+  \item 该体系的能量期待值是多少？
+  \item 在 $t$ 时刻体系处于 $l = 1, m = 1$ 的态的几率是多少？
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}
+
+\newpage
+\noindent\textbf{\large 二、理论型}
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+$N$ 个质量都是 $m$ 的粒子在一宽为 $a$ 的无限深方势阱中运动，忽略彼此间的相互作用，请求出最低的 $4$ 条能级，并写下相应的简并度。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\begin{wen}
+  \item 写出角动量算符 $\hat{L}_x, \hat{L}_y, \hat{L}_z$ 及算符 $\hat{L}^2$ 之间的一切对易关系；
+  \item 设 $\psi_{lm}$ 是 $\hat{L}^2$ 与 $\hat{L}_z$ 的本征态，本征值分别为 $l(l+1)\hbar^2$ 和 $m\hbar$，证明 $\varphi = (\hat{L}_x + \ii\hat{L}_y)\psi_{lm}$ 亦为 $\hat{L}^2$ 与 $\hat{L}_z$ 的本征态，求出本征值；
+  \item 证明当 $l = 0$ 时，态 $\psi_{00}$ 也是 $\hat{L}_x$ 与 $\hat{L}_y$ 的本征态。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+请根据不确定关系估计氢原子基态的能量。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+有一个定域电子（作为近似模型，可以不考虑轨道运动），受到均匀磁场的作用，磁场 $B$ 指向正 $x$ 轴方向，相互作用势为 $\hat{H} = \dfrac{eB\hbar}{2\mu c}\sigma_x = \dfrac{eB}{\mu c}\hat{S}_x$。设 $t = 0$ 时电子自旋朝上，即 $s_z = \hbar/2$，求 $t > 0$ 时自旋 $\hat{\bm{S}}$ 的平均值。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+假定氢原子内的质子是一个半径为 $10^{-13}\,\mathrm{cm}$ 的均匀带电球壳，而不是点电荷，试用一级微扰论计算氢原子 $1s$ 态能量的改变。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一束中子射向氢分子而发生弹性碰撞，忽略电子对中子的作用，而两原子核与中子的作用可用下面的简化势代替：$V(\bm{r}) = -V_0\bigl[\delta^{(3)}(\bm{r} + \bm{a}) + \delta^{(3)}(\bm{r} - \bm{a})\bigr]$，其中 $V_0$ 是常数，$\bm{a}$ 是常矢量（$\bm{a}$ 与 $-\bm{a}$ 分别是两核的位置矢量）。试求高能下的中子散射微分散射截面，并指出散射截面的一个极大的方向。
+\end{minipage}\vfill
+
+\end{timu}
