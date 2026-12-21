@@ -1,0 +1,121 @@
+% ---------------------------------------------------------------------
+%  2016 年中国科学技术大学普通物理 A（617）真题
+%  来源：分类后原件/中国科学技术大学/普通物理/第二份真题&答案/617普通物理A真题07-23【无17】.pdf（p27--29）
+%  OCR 草稿：xiaomi-ocr (mode="page")，已对照原始截图逐字逐式校对
+%  原始截图：原始截图/phys2016_p1.png、phys2016_p2.png、phys2016_p3.png
+% ---------------------------------------------------------------------
+\yearhead{2016}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（共 20 分）长为 $L$、质量为 $m$ 的均质细棒绕太阳作半径为 $R$（细棒中心到太阳的距离）的圆周运动。太阳质量为 $M$，万有引力常数为 $G$。假设细棒总是沿着径向，试计算细棒中心处的张力。（太阳视为质点，此外不要做任何近似。）
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（共 20 分）两个质量均为 $m$ 的小球置于光滑的水平桌面上，其中心用原长为 $d$、倔强系数为 $k$ 的轻弹簧连接。初始时体系静止，然后在 $t = 0$ 时刻给其中一个小球突然施加一个冲击力，使其获得垂直于弹簧的速度 $v_0$。
+\begin{wen}
+  \item 导出 $t > 0$ 时弹簧长度 $l(t)$ 所满足的微分方程；
+  \item 在运动过程中弹簧的最短长度等于多少？
+  \item 导出弹簧的最大长度所满足的方程，并在 $v_0$ 很小的情形下求其近似解。
+\end{wen}
+% 原图：原始截图/phys2016_p1.png（第 2 题图）
+\begin{figbox}[scale=0.75]
+  \draw[fill=gray!35] (-1.2,0) circle (0.25);
+  \draw[fill=gray!35] (1.2,0) circle (0.25);
+  \draw[decorate,decoration={coil,aspect=0.5,segment length=6pt,amplitude=5pt}] (-1.2,0) -- (1.2,0);
+  \draw[ax] (-1.2,0) -- (-1.2,0.7) node[right,font=\scriptsize] {$v_0$};
+  \draw[dim] (-1.2,-0.45) -- (1.2,-0.45) node[midway,fill=white,inner sep=1pt,font=\scriptsize] {$d$};
+\end{figbox}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（共 15 分）六根相同的均质细棒通过光滑的铰链连接成正六边形，并置于光滑的水平桌面上。现在，在细棒 1 的中点 $P$ 处施加一垂直于该棒的冲击力，在极短时间的作用后细棒 1 获得速度 $u$。试求此时与其相对的细棒 4 的速度 $v$。
+% 原图：原始截图/phys2016_p2.png（第 3 题图）
+\begin{figbox}[scale=0.75]
+  \draw (-0.5,-0.866) -- (0.5,-0.866) -- (1.0,0) -- (0.5,0.866) -- (-0.5,0.866) -- (-1.0,0) -- cycle;
+  \foreach \x/\y in {-0.5/-0.866, 0.5/-0.866, 1.0/0, 0.5/0.866, -0.5/0.866, -1.0/0}
+    \draw[fill=white] (\x,\y) circle (0.06);
+  \draw[ax] (0,-0.866) -- (0,-0.3) node[right,font=\scriptsize] {$u$};
+  \node[below left,font=\scriptsize] at (0,-0.866) {$1$};
+  \node[below right,font=\scriptsize] at (0,-0.866) {$P$};
+  \node[below right,font=\scriptsize] at (0.75,-0.43) {$2$};
+  \node[above right,font=\scriptsize] at (0.75,0.43) {$3$};
+  \node[above,font=\scriptsize] at (0,0.866) {$4$};
+  \node[above left,font=\scriptsize] at (-0.75,0.43) {$5$};
+  \node[below left,font=\scriptsize] at (-0.75,-0.43) {$6$};
+\end{figbox}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（共 15 分）两个同心薄导体球壳，半径分别为 $a$ 和 $2a$，带电量分别为 $Q$ 和 $2Q$，两球壳之间是介电常数为 $2\varepsilon_0$ 的电介质，求该体系的：
+\begin{wen}
+  \item 宏观静电能；
+  \item 总静电能。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（共 20 分）两块长方形导体薄板平行放置，并通以等大反向的电流 $I$，导体板长 $a$，宽 $b$，两板间距 $d$，$d$ 远小于 $a$ 和 $b$，两板之间充有绝对磁导率分别为 $\mu_1$ 和 $\mu_2$ 的两种磁介质，体积各占一半，介质--介质界面垂直于导体板。设导体板的绝对磁导率为 $\mu_0$，求：
+\begin{wen}
+  \item 两磁介质中的磁场强度；
+  \item 两磁介质表面的磁化面电流密度。
+\end{wen}
+% 原图：原始截图/phys2016_p2.png（第 5 题图）
+\begin{figbox}[scale=0.72]
+  \draw (0,0) rectangle (2.0,0.45);
+  \draw (0,0.45) -- (0.6,0.95) -- (2.6,0.95) -- (2.0,0.45);
+  \draw (2.0,0) -- (2.6,0.5) -- (2.6,0.95);
+  \draw (1.0,0) -- (1.0,0.45) -- (1.6,0.95);
+  \draw[pattern=north east lines,pattern color=black!35] (0,0) rectangle (1.0,0.45);
+  \draw[pattern=north west lines,pattern color=black!35] (1.0,0) rectangle (2.0,0.45);
+  \node[fill=white,inner sep=0.5pt,font=\scriptsize] at (0.5,0.22) {$\mu_1$};
+  \node[fill=white,inner sep=0.5pt,font=\scriptsize] at (1.5,0.22) {$\mu_2$};
+  \draw[ax] (1.5,0.85) -- (1.1,0.55) node[right,font=\scriptsize] {$I$};
+  \node[below,font=\scriptsize] at (1.0,0) {$a$};
+  \node[below right,font=\scriptsize] at (2.3,0.25) {$b$};
+  \node[right,font=\scriptsize] at (2.6,0.72) {$d$};
+\end{figbox}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（共 20 分）有两个半径分别为 $a$ 和 $b$ 的同轴圆环，分开距离 $x$，分别载流 $i_a$ 和 $i_b$。若 $a \ll b$，求：
+\begin{wen}
+  \item 两圆环互感；
+  \item 两圆环的相互作用力。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（共 10 分）指出下列原子辐射跃迁中哪些是电偶极允许跃迁，哪些是禁戒跃迁，并说明后者所违背的选择定则：
+\begin{wen}
+  \item 氦 $1s2p\,{}^1P_1 \to 1s^2\,{}^1S_0$；
+  \item 氦 $1s2p\,{}^3P_1 \to 1s^2\,{}^1S_0$；
+  \item 碳 $3p3s\,{}^3P_1 \to 2p^2\,{}^3P_0$；
+  \item 碳 $2p3s\,{}^3P_0 \to 2p^2\,{}^3P_0$；
+  \item 钠 $2p^6 4d\,{}^2D_{5/2} \to 2p^6 3p\,{}^2P_{1/2}$。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（共 15 分）已知某原子的一个能级为三重结构，且随能量的增加，两个能级间隔之比为 $3:5$，试由朗德间隔定则确定这些能级的 $S$、$L$ 和 $J$ 值，并写出状态符号。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（共 15 分）处于弱磁场中的某碱金属离子，其多重态能级会发生分裂。请问：
+\begin{wen}
+  \item ${}^2P_{3/2}$ 和 ${}^2D_{5/2}$ 态的 $g$ 因子各为多少？
+  \item ${}^2P_{3/2}$ 和 ${}^2D_{5/2}$ 态各自磁分裂能级中，哪个态的相邻磁能级间隔大？
+  \item ${}^2P_{3/2}$ 和 ${}^2D_{5/2}$ 态相距最远的磁能级间隔为多少？（用 $\mu_B B$ 来表示）
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}

@@ -1,0 +1,104 @@
+% ---------------------------------------------------------------------
+%  2013 年中国科学技术大学普通物理 A（617）真题
+%  来源：分类后原件/中国科学技术大学/普通物理/第二份真题&答案/617普通物理A真题07-23【无17】.pdf（p18--20）
+%  OCR 草稿：xiaomi-ocr (mode="page")，已对照原始截图逐字逐式校对
+%  原始截图：原始截图/phys2013_p1.png、phys2013_p2.png、phys2013_p3.png
+% ---------------------------------------------------------------------
+\yearhead{2013}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）在一条宽度为 $b$、河水以速率 $v$ 向北流的运河，在北纬纬度 $\lambda$ 处，求东岸的河水水面比西岸的高多少。（地球自转角速度是 $\omega$，当地重力加速度为 $g$）
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）从喷泉中喷出的水柱，把一个质量为 $m$ 的圆筒倒顶在空中。水以恒定的速率 $v_0$ 从面积为 $S$ 的小孔中喷出，射向空中（不考虑空气阻力和水流的发散问题）。在冲击桶底后，有比例为 $\alpha$ 的水附在桶底，随即顺内壁流下，其速度可略，其余则以原速竖直溅下，水的密度记为 $\rho$，试求水桶停留的高度 $H$。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）两根长度同为 $l$ 的轻杆用质量 $m$ 的球形铰链 $B$ 相连，两杆另一端分别连接质量 $m$ 和 $2m$ 的小球 $A$ 和 $C$。开始时两杆并拢竖立在光滑水平面上，铰链球在上，然后从静止释放，下面两球朝两侧滑动，两杆始终在同一平面内，略去所有摩擦阻力。求：
+\begin{wen}
+  \item 铰链球 $B$ 碰到桌面时的速度；
+  \item 两杆夹角为 $90^\circ$ 时，质量为 $2m$ 的小球速度。
+\end{wen}
+% 原图：原始截图/phys2013_p1.png（第 3 题图）
+\begin{figbox}[scale=0.75]
+  \draw (-1.4,0) -- (1.4,0);
+  \draw[line width=0.9pt] (-0.85,0) -- (0,1.25) -- (0.85,0);
+  \fill (-0.85,0) circle (1.6pt) node[above left,font=\scriptsize] {$A$} node[above,yshift=6pt,xshift=-5pt,font=\scriptsize] {$m$};
+  \fill (0,1.25) circle (1.6pt) node[above,font=\scriptsize] {$B$} node[below right,font=\scriptsize] {$m$};
+  \fill (0.85,0) circle (1.6pt) node[above right,font=\scriptsize] {$C$} node[above,yshift=6pt,xshift=5pt,font=\scriptsize] {$2m$};
+\end{figbox}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）如图，平板电容器的极板面积为 $2S$，两极板相距 $d$，加上电压 $U$，电容器内部填充两种各向同性均匀介质，各占一半，绝对介电常数 $\varepsilon_1 < \varepsilon_2$。
+\begin{wen}
+  \item 求正极板处的自由电荷面密度和极化电荷面密度；
+  \item 定性画出自由电荷的电场线和电位移线，简述理由。
+\end{wen}
+% 原图：原始截图/phys2013_p2.png（第 4 题图）
+\begin{figbox}[scale=0.75]
+  \draw[line width=0.9pt] (0,0) rectangle (2.6,0.12);
+  \draw[line width=0.9pt] (0,0.88) rectangle (2.6,1.0);
+  \draw (0,0.12) -- (0,0.88) (1.3,0.12) -- (1.3,0.88) (2.6,0.12) -- (2.6,0.88);
+  \node[above,font=\scriptsize] at (0.65,1.0) {$S$};
+  \node[above,font=\scriptsize] at (1.95,1.0) {$S$};
+  \node[font=\scriptsize] at (0.65,0.5) {$\varepsilon_1$};
+  \node[font=\scriptsize] at (1.95,0.5) {$\varepsilon_2$};
+  \draw[dim] (-0.25,0.12) -- (-0.25,0.88) node[midway,left,font=\scriptsize] {$d$};
+  \draw (2.6,0.94) .. controls (3.3,1.2) and (3.3,0.6) .. (3.3,0.55);
+  \draw (2.6,0.06) .. controls (3.3,-0.2) and (3.3,0.4) .. (3.3,0.45);
+  \draw (3.15,0.55) -- (3.45,0.55) (3.22,0.45) -- (3.38,0.45);
+  \node[right,font=\scriptsize] at (3.45,0.5) {$U$};
+\end{figbox}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）真空中一无限长载流直导线与一载流的等腰梯形回路处于同一平面内，相对位置如图所示，所载电流分别为 $I_1$ 和 $I_2$，且 $I_2 \ll I_1$，求：
+\begin{wen}
+  \item 载流等腰梯形回路各边所受的安培力和回路所受的合力；
+  \item 无限长直导线与等腰梯形回路间的互感系数。
+\end{wen}
+% 原图：原始截图/phys2013_p2.png（第 5 题图）
+\begin{figbox}[scale=0.75]
+  \draw[ax] (0,-1.0) -- (0,1.4) node[left,font=\scriptsize] {$I_1$};
+  \draw (0.55,-0.55) node[below left,font=\scriptsize] {$B$} -- (0.55,0.55) node[above left,font=\scriptsize] {$A$} -- (1.45,1.15) node[above,font=\scriptsize] {$C$} -- (1.45,-1.15) node[below,font=\scriptsize] {$D$} -- cycle;
+  \draw[dashl] (0.55,0.55) -- (0,0) -- (0.55,-0.55);
+  \draw (0,0.28) arc (90:45:0.28) node[midway,above,font=\scriptsize] {$45^\circ$};
+  \draw[dim] (0,-0.7) -- (0.55,-0.7) node[midway,above,font=\scriptsize] {$a$};
+  \draw[dim] (0,-1.25) -- (1.45,-1.25) node[midway,above,font=\scriptsize] {$b$};
+  \node[right,font=\scriptsize] at (1.45,0) {$I_2$};
+\end{figbox}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）电导率为 $\sigma$、绝对介电常数为 $\varepsilon$ 的导线中载有圆频率为 $\omega$ 的交流电，求传导电流密度有效值与位移电流密度有效值之比。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（8 分）已知原子 $\mathrm{Ne}$（$Z = 10$），$\mathrm{Mg}$（$Z = 12$），$\mathrm{P}$（$Z = 15$）和 $\mathrm{Ar}$（$Z = 18$）的电子壳按理想次序填充，试写出它们的电子组态。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）已知中性碳原子的某一激发态有三个精细结构能级（正常次序）其能量分别比基态高出 $60333\,\mathrm{cm}^{-1}$，$60353\,\mathrm{cm}^{-1}$ 和 $60393\,\mathrm{cm}^{-1}$。
+\begin{wen}
+  \item 确定该精细结构的 $S, L, J$ 值；
+  \item 由上述激发态向这基态谱项三重态（要考虑不同 $J$ 值）跃迁时可产生多少精细结构谱线（上、下两谱项的宇称是相反的）？画出能级和跃迁。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（17 分）$\mathrm{Na}$ 原子 $3P \to 3S$ 跃迁的精细结构为两条，波长分别为 $589.593\,\mathrm{nm}$，$588.996\,\mathrm{nm}$。试求当能级 ${}^2P_{3/2}$ 在磁场中分裂后的最低能级与 ${}^2P_{1/2}$ 分裂后的高能级相重合时所需要的磁感应强度 $B$。（假设磁场为弱场）
+\end{minipage}\vfill
+
+\end{timu}

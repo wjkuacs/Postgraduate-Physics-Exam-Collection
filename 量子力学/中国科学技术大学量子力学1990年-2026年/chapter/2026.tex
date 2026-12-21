@@ -1,0 +1,139 @@
+% ---------------------------------------------------------------------
+%  2026 年中国科学技术大学量子力学（828）真题（考后回忆版）
+%  来源：分类后原件/中国科学技术大学/量子力学/2026中科大828量子力学试题.pdf
+% ---------------------------------------------------------------------
+\yearhead{2026}
+
+\noindent{\footnotesize（采用自然单位制 $\hbar = c = 1$，数值估算时恢复单位。）}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+粒子在如下图所示的势场中运动。
+% 原图：2026中科大828量子力学试题.pdf 第 1 页
+\begin{figbox}[scale=0.75]
+  \draw[ax] (-1.8,0) -- (2.2,0) node[right,font=\scriptsize] {$x$};
+  \draw[ax] (0,-0.2) -- (0,1.6) node[above,font=\scriptsize] {$V$};
+  \draw[line width=0.9pt] (-1.6,0) -- (-0.6,0) -- (-0.6,1.1) -- (0.6,1.1) -- (0.6,0) -- (1.8,0);
+  \draw[dashl] (-1.6,0.65) -- (1.8,0.65);
+  \node[left,font=\scriptsize] at (-1.55,0.65) {$E$};
+  \node[above left,font=\scriptsize] at (0,1.1) {$V_0$};
+  \node[below,font=\scriptsize] at (0,0) {$O$};
+  \node[below,font=\scriptsize] at (-0.6,0) {$A$};
+  \node[below,font=\scriptsize] at (0.6,0) {$B$};
+\end{figbox}
+\begin{wen}
+  \item 写出波函数在两个不连续点 $A$、$B$ 的连接条件，并用薛定谔方程推导这些条件。
+  \item 能量 $E = 1.0\,\mathrm{eV}$ 的电子向右入射到高度 $V_0 = 2.0\,\mathrm{eV}$ 的矩形势垒。透射系数为
+  \[
+  T = |S|^2 = \frac{1}{\cosh^2(2kd) + \frac{1}{4}\left(\frac{k}{k_1} - \frac{k_1}{k}\right)^2\sinh^2(2kd)},
+  \]
+  $k_1 = \sqrt{2mE}/\hbar$，$k = \sqrt{2m(V_0 - E)}/\hbar$。估算 $T \approx 10^{-3}$ 时的势垒宽度参数 $d$。
+
+  提示：将双曲函数近似成指数函数。取 $\hbar c \approx 197.3\,\mathrm{MeV\cdot fm}$，$m_e c^2 \approx 0.511\,\mathrm{MeV}$，$\ln 2 \approx 0.6931$，$\ln 3 \approx 1.0986$，$\ln 5 \approx 1.6094$，$\ln 7 \approx 1.9459$。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一维系统的哈密顿量 $H = \dfrac{p^2}{2\mu} + V(x)$，$\ket{n}$ 为对应能量 $E_n$ 的本征态。令 $x_{nm} = \bra{n}x\ket{m}$。
+\begin{wen}
+  \item 证明下式。提示：计算 $[[x, H], x]$。
+  \[
+  \sum_n (E_n - E_m)|x_{nm}|^2 = \frac{1}{2\mu}.
+  \]
+  \item 利用不确定关系证明基态动能满足
+  \[
+  \expv{T}_0 \ge \frac{1}{8\mu\expv{(\Delta x)^2}_0}.
+  \]
+  \item 利用第 (2) 问中的不等式证明
+  \[
+  \expv{T}_0 \ge \frac{E_1 - E_0}{4}.
+  \]
+  \item 分别用谐振子和无限深方势阱验证第 (3) 问的不等式。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+某系统的角动量算符为
+\[
+J_x = \frac{1}{\sqrt{2}}\begin{pmatrix} 0 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix},\qquad
+J_y = \frac{1}{\sqrt{2}}\begin{pmatrix} 0 & -\ii & 0 \\ \ii & 0 & -\ii \\ 0 & \ii & 0 \end{pmatrix},\qquad
+J_z = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & -1 \end{pmatrix}.
+\]
+\begin{wen}
+  \item 若系统处于 $J_x$ 本征值为 $1$ 的本征态，求 $\expv{J_z}$、$\expv{J_z^2}$ 和 $\Delta J_z$。
+  \item 若系统处于态 $\ket{\psi} = \dfrac{1}{\sqrt{14}}\left(\sqrt{3},\; 2\sqrt{2}\,\ii,\; -\sqrt{3}\right)^{\mathrm{T}}$，测量 $J_x$ 可能得到哪些值？相应概率各是多少？
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $\mu$ 的三维零自旋粒子处于下列势场中：
+\[
+V(x, y, z) = \begin{cases}
+  \frac{1}{2}\mu\omega^2 z^2, & 0 < x < a,\; 0 < y < a, \\
+  +\infty, & \text{其他区域}.
+\end{cases}
+\]
+其中 $\omega \ge \dfrac{3\pi}{2\mu a^2}$。
+\begin{wen}
+  \item 求系统哈密顿量的本征谱。
+  \item 求基态、第一激发态对应的简并度和归一化波函数。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+两个零自旋全同粒子组成一个系统，其薛定谔方程为
+\[
+\ii\hbar\frac{\partial\psi}{\partial t} = \left[-\frac{\hbar^2(\nabla_1^2 + \nabla_2^2)}{2m} + \frac{1}{2}m\omega^2|\bm{r}_1 - \bm{r}_2|^2\right]\psi,
+\]
+其中 $\psi = \psi(\bm{r}_1, \bm{r}_2, t)$，$\bm{r}_1$、$\bm{r}_2$ 为两粒子的位置矢量。
+\begin{wen}
+  \item 判断系统在时间反演、空间反演、时间平移、空间平移、空间转动、洛伦兹变换、全同粒子交换下是否保持不变。
+  \item 写出系统的定态薛定谔方程。
+  \item 将运动分解为质心运动和相对运动，写出描述相对运动且包含其哈密顿量 $H$ 在内的一组力学量完全集，给出共同本征态并标出主量子数。
+  \item 根据全同性原理给出主量子数需要满足的条件。
+  \item 求系统基态和第一激发态的能量及其简并度。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+$2025$ 年诺贝尔物理学奖涉及电路中的宏观量子隧穿和能量量子化。考虑 $LC$ 振荡电路，以及用约瑟夫森结替换电感后得到的非线性模型。
+\begin{wen}
+  \item 标准 $LC$ 振荡电路的哈密顿量为 $H = \dfrac{Q^2}{2C} + \dfrac{\Phi^2}{2L}$。两项分别为电容的电能和电感的磁能。$Q$ 与 $\Phi$ 是一对共轭量，满足 $[Q, \Phi] = \ii$。设
+  \[
+  Q = \frac{a + a^\dagger}{\sqrt{2Z_r}},\qquad \Phi = \sqrt{\frac{Z_r}{2}}\,\frac{a - a^\dagger}{\ii},\qquad Z_r = \sqrt{\frac{L}{C}}.
+  \]
+  $Z_r$ 为阻抗，$a^\dagger$ 为微波光子的产生算符。将 $H$ 用 $a$ 和 $a^\dagger$ 表示，并画出对应的本征能谱。
+  \item 引入非线性效应，将电路中的电感替换为约瑟夫森结。给定哈密顿量
+  \[
+  H = 4E_C(\hat{n} - n_g)^2 - \frac{E_J}{2}\sum_{n\ge 0}\bigl(\ketbra{n}{n+1} + \ketbra{n+1}{n}\bigr).
+  \]
+  两项分别表示电路的电能和约瑟夫森结的耦合能。$E_C$ 和 $E_J$ 为只与材料有关的常数。$\hat{n}$ 是穿过约瑟夫森结的库伯对数目算符，$\ket{n}$ 是其本征态，$n_g$ 为可调参数。
+  \begin{wen}
+    \item 写出 $H$ 在 $\ket{0}$、$\ket{1}$ 张成的空间中的矩阵，并用 $2\times 2$ 单位矩阵和泡利算符的线性组合表示。
+    \item 若 $E_J / E_C \ll 1$，将第二项视为微扰。在 $n_g = 1/2$ 附近，用微扰论计算该二维子空间中的本征值和本征函数，近似到一级修正。
+  \end{wen}
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+考虑七个自旋为 $1/2$ 的粒子。量子纠错码的码态为下列六个算符本征值均为 $+1$ 的共同本征态。记 $X_i = \sigma_x^i$，$Z_i = \sigma_z^i$：
+\[
+X_1 X_3 X_5 X_7,\quad X_2 X_3 X_6 X_7,\quad X_4 X_5 X_6 X_7,\quad
+Z_1 Z_3 Z_5 Z_7,\quad Z_2 Z_3 Z_6 Z_7,\quad Z_4 Z_5 Z_6 Z_7.
+\]
+\begin{wen}
+  \item 证明这些算符相互对易。
+  \item 说明上述共同本征空间的维数为 $2$。
+  \item 若第一个粒子发生 $X_1$ 错误，这些算符的本征值会改变吗？能否据此区分第一个粒子与第二个粒子发生的单比特 $X$ 错误？为什么？
+  \item 能否据此区分第 $1, 2$ 个粒子同时发生 $X$ 错误和第 $5, 6$ 个粒子同时发生 $X$ 错误？为什么？
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}

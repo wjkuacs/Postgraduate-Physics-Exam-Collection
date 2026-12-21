@@ -1,0 +1,98 @@
+% ---------------------------------------------------------------------
+%  2025 年中国科学技术大学量子力学（828）真题
+%  来源：分类后原件/中国科学技术大学/量子力学/第二份真题&答案/25 量子力学真题.pdf
+%  OCR 草稿：xiaomi-ocr (mode="page")，已对照原始截图逐字逐式校对
+%  原始截图：原始截图/qz2025_p1.png ~ qz2025_p7.png
+% ---------------------------------------------------------------------
+\yearhead{2025}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+简答题：
+\begin{wen}
+  \item 量子力学基本假设？
+  \item 反射对称一维势场中运动的粒子，若采用变分法计算基态、第一激发态的能量，则粒子试探波函数应具有何种宇称？为什么？
+  \item 对物理量 $A$ 测量得到结果 $a$，若立即/等一会再对 $A$ 测量，结果分别如何？
+  \item 考虑 $H$ 的一维束缚态体系，设 $\{\ket{n}\}$ 为其本征态集合，且满足条件：$H\ket{n} = -\dfrac{\hbar\omega}{n^2}\ket{n}$，$\braket{m}{n} = \delta_{mn}$，$\sum_{n=1}^{\infty}\ketbra{n}{n} = 1$，设体系的初始波函数及 $t$ 时刻波函数分别为：
+  \[
+  \ket{\varphi(0)} = \frac{1}{\sqrt{3}}\bigl(\ket{1} + \ket{2} + \ii\ket{3}\bigr),\qquad
+  \ket{\varphi(t)} = \frac{1}{\sqrt{3}}\left(e^{-\ii\omega t}\ket{1} + e^{-\frac{\ii\omega t}{4}}\ket{2} + \ii e^{-\frac{\ii\omega t}{9}}\ket{3}\right),
+  \]
+  请问这两个量子态是否等价？它们是定态吗？
+  \item 具有旋转不变性的含时微扰项 $H'$，是否会导致未微扰哈密顿量 $H_0$ 的不同角动量本征态之间的跃迁？为什么？
+  \item 请画出氢原子基态中电子的径向概率分布示意图。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一维谐振子的哈密顿量为 $H = \dfrac{p^2}{2m} + \dfrac{m\omega^2}{2}x^2$，定义其能级升降算符为：
+\[
+a^\dagger = \frac{1}{\sqrt{2}}\left(\alpha x - \frac{\ii}{\alpha\hbar}p\right),\qquad
+a = \frac{1}{\sqrt{2}}\left(\alpha x + \frac{\ii}{\alpha\hbar}p\right),\qquad
+\text{其中 }\alpha = \sqrt{\frac{m\omega}{\hbar}};
+\]
+\begin{wen}
+  \item 计算降算符和升算符之间的对易关系 $[a, a^\dagger]$；
+  \item 将哈密顿量 $H$ 用 $a$ 和 $a^\dagger$ 表示，并计算 $a$、$a^\dagger$ 分别与 $H$ 的对易关系 $[a, H]$，$[a^\dagger, H]$；
+  \item 证明一维谐振子基态 $\ket{0}$（$a\ket{0} = 0$）满足如下两个关系式：
+  \[
+  \bra{0}e^{\ii kx}\ket{0} = \exp\left(-\frac{k^2}{2}\bra{0}x^2\ket{0}\right),\qquad
+  \bra{0}e^{\frac{\ii}{\hbar}lp}\ket{0} = \exp\left(-\frac{l^2}{2\hbar^2}\bra{0}p^2\ket{0}\right),
+  \]
+  其中 $x$ 和 $p$ 分别为位置算符和动量算符，$k, l$ 均为常数。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+一个电子在均匀恒定外磁场 $\vec{B} = (0, 0, B)$ 中运动，其哈密顿量为 $H = \dfrac{1}{2\mu}\left(\vec{p} + \dfrac{e}{c}\vec{A}\right)^2 + \dfrac{eB}{\mu c}s_z$，其中 $\vec{A}$ 为磁矢势，$s_z$ 为 $z$ 方向的自旋算符；
+\begin{wen}
+  \item 若选取磁矢势 $\vec{A} = (-By, 0, 0)$，写出此哈密顿量的表达式；
+  \item 给出此系统的一组力学量完全集；
+  \item 求解此定态问题，给出能量本征值。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+两个角量子数分别为 $j_1 = 1$，$j_2 = 2$ 的粒子间的耦合哈密顿量为 $H = \dfrac{\varepsilon}{\hbar^2}\vec{J}_1\cdot\vec{J}_2$，其中 $\varepsilon > 0$，求系统的本征能量及本征态（用单粒子体系的角动量本征态表示），并说明每个能级的简并度。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+考虑含自旋的一维系统，其哈密顿量为 $H = -\dfrac{\hbar^2}{2\mu}\dfrac{\dd^2}{\dd x^2} + \dfrac{1 + \sigma_z}{4}\mu\omega^2 x^2$，% 原卷扫描件符号略糊，作正号谐振势
+其中 $\mu$ 为粒子质量，$\sigma_z$ 为自旋泡利算符。设 $t = 0$ 时粒子系统处于量子态：
+\[
+\psi(x, 0) = \left(\frac{\mu\omega}{\pi\hbar}\right)^{1/4}\exp\left(-\frac{\mu\omega x^2}{2\hbar}\right)\otimes\frac{1}{\sqrt{2}}(\ket{\uparrow} - \ket{\downarrow}),
+\]
+式中 $\ket{\uparrow}, \ket{\downarrow}$ 分别为 $\sigma_z$ 的本征值为 $1$ 和 $-1$ 的本征态：
+\begin{wen}
+  \item $\psi(x, 0)$ 是否是系统的定态？
+  \item 计算 $t = 0$ 时刻体系能量平均值；
+  \item 计算 $t$（$> 0$）时刻粒子自旋处于量子态 \textsf{【原卷留空】} 的概率。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+若泡利算符为 $\sigma_x = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$，$\sigma_y = \begin{pmatrix} 0 & -\ii \\ \ii & 0 \end{pmatrix}$，$\sigma_z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$，
+\begin{wen}
+  \item 计算泡利算符之间的对易关系；
+  \item 二能级系统中的量子态可表示为 $\sigma_x$ 本征态的叠加。若定义算符 $\rho =$ \textsf{【原卷留空】}，请证明：$\rho$ 可以表示成泡利算符与单位算符 $I$ 的线性组合，且系数为常数；
+  \item 设自旋系统中自旋算符表示为：$\sigma_n = \vec{n}\cdot\vec{\sigma}$（$\vec{n}$ 为三维空间中的单位矢量），求此算符的本征值与本征态。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+设对处于某个量子态 $\ket{\psi}$ 的粒子进行了力学量 $\sqrt{\vec{L}^2}$ 与 $L_z$（$\vec{L}$ 为角动量算符）的测量，
+\begin{wen}
+  \item 说明这两个力学量的测量值与测量顺序无关；
+  \item 若测量到结果 $(0, 0)$（前一个为 $\sqrt{\vec{L}^2}$ 的值，后一个为 $L_z$ 的值）的概率为 $75\%$，而测得 $(\sqrt{2}\hbar, -\hbar)$ 的概率为 $25\%$，请写出量子态 $\ket{\psi}$ 的形式；
+  \item 测得结果 $(\sqrt{2}\hbar, -\hbar)$ 后，再对算符 $L_x$（注：原卷印作 $L$）进行测量，其测量结果可能有哪些？概率分别是多少？
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}

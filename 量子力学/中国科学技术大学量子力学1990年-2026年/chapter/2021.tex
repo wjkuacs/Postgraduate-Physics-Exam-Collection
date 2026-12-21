@@ -1,0 +1,102 @@
+% ---------------------------------------------------------------------
+%  2021 年中国科学技术大学量子力学（828）真题（回忆版）
+%  来源：分类后原件/中国科学技术大学/量子力学/第二份真题&答案/21 量子力学真题.pdf
+%  OCR 草稿：xiaomi-ocr (mode="page")，已对照原始截图逐字逐式校对
+%  原始截图：原始截图/qz2021_p1.png、qz2021_p2.png、qz2021_p3.png
+% ---------------------------------------------------------------------
+\yearhead{2021}
+
+\begin{timu}
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）玻尔的氢原子模型虽然解决了前人“葡萄干面包”原子模型的困难，但有人质疑绕轨道运动的电子会通过电磁辐射释放能量，从而使电子落入原子核。
+\begin{wen}
+  \item 请通过不确定性关系估计电子能否落入原子核。设原子核尺寸为 $1\,\mathrm{fm} = 10^{-15}\,\mathrm{m}$。电子的能量 $E = \sqrt{p^2 c^2 + m_e^2 c^4}$，$m_e$ 为电子静止质量。
+  \item 请用原子的定态波函数说明电子能否落入原子核内。
+  \item 只考虑 Coulomb 势，不考虑自旋轨道相互作用，写出氢原子基态波函数。
+  \item 写出各量子数符号及含义。并定性画出基态氢原子波函数中电子轨道半径与概率关系。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）一维自由粒子在初态时波函数为
+\[
+\psi(x) = (2\pi)^{-1/4}(2\sigma)^{-1/2}\exp\left\{-\frac{(x - x_0)^2}{4\sigma^2}\right\},
+\]
+$\sigma$ 为常复数，在 $t$ 时刻波函数为
+\[
+\psi(x, t) = (2\pi)^{-1/4}(2\sigma(t))^{-1/2}\exp\left\{-\frac{(x - x_0)^2}{4\sigma^2(t)} + \ii f\sigma(t) + \ii h\right\},
+\]
+其中 $\sigma(t) = \left(1 + \dfrac{\hbar^2 t^2}{4m^2\sigma^2}\right)^{1/2}\sigma$，含 $\sigma$ 和时间 $t$ 的函数，$f$ 和 $h$ 都是函数，$f$ 是 $\sigma(t)$ 的函数。现 $t = 0$ 时刻波函数为
+\[
+\psi(x) = \exp\left\{-\frac{\alpha(x + x_0)^2}{2}\right\} + \exp\left\{-\frac{\alpha(x - x_0)^2}{2}\right\},
+\]
+$\alpha$ 为常复数。
+\begin{wen}
+  \item 写出 $t$ 时刻的波函数。
+  \item 求 $t$ 时刻的位置在 $x$ 的概率密度。
+  \item 求位置和动量的平均值。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）由 $\hat{L}^2$ 和 $\hat{L}_z$ 的共同本征态 $\ket{lm}$ 表示的系统，任意方向的角动量 $\hat{L}_n = n_x L_x + n_y L_y + n_z L_z$，若波函数 $\ket{\psi} = a\ket{1,1} + b\ket{1,0} + c\ket{1,-1}$ 为 $\hat{L}_n$ 的本征态。
+\begin{wen}
+  \item 求 $\hat{L}_n$ 对应 $\ket{\psi}$ 的本征值。
+  \item 测得 $L_z$ 的可能值及相应概率。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（25 分）在中心势
+\[
+V(r) = \begin{cases}
+  \infty, & 0 < r < b, \\
+  -\gamma\delta(r - a), & r > b,
+\end{cases}
+\]
+其中 $a > b$，粒子处于此势中，求存在束缚态的条件。
+
+（注：原回忆版注明此题与《量子力学习题与解答》陈鄂生第四章第 2 题极类似。）
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）
+\begin{wen}
+  \item 化简 $e^{\ii\alpha\sigma_z}\sigma_x e^{-\ii\alpha\sigma_z}$。
+  \item 波函数 $\ket{\psi} = \dfrac{1}{\sqrt{2}}(\ket{+} - \ket{-})$，其中 $\ket{+}$ 为 $\sigma_x$ 表象自旋朝上，$\ket{-}$ 为 $\sigma_x$ 表象下自旋朝下。求 $\sigma_z$ 表象下自旋朝上的概率。
+  \item 在 (2) 问下，当波函数绕 $z$ 轴旋转 $90^\circ$ 后，$\sigma_z$ 表象下自旋朝上的概率。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（20 分）
+\[
+H = \frac{p_z^2}{2\mu} + \frac{1}{2}\mu\omega^2 z^2 + \frac{p_x^2 + p_y^2}{2\mu} + \frac{1}{2}\mu\omega^2\rho^2 = H_{z} + H_{\rho},
+\]
+% 原卷回忆版分母省写 \mu，且 \rho 误写为 \rho = x^2+y^2（应为 \rho^2 = x^2+y^2）
+$\rho^2 = x^2 + y^2$，$E = \left(n_{z} + n_{\rho} + \dfrac{3}{2}\right)\hbar\omega$，其中 $E_{z} = \left(n_{z} + \dfrac{1}{2}\right)\hbar\omega$，$E_{\rho} = (n_{\rho} + 1)\hbar\omega$。现在 $z$ 方向加均匀磁场，取矢势 $\vec{A} = \left(-\dfrac{By}{2},\, \dfrac{Bx}{2},\, 0\right)$。
+\begin{wen}
+  \item 写出加入磁场后的哈密顿量。
+  \item 加入磁场后的能量本征值。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（30 分）
+\[
+H = H_0 + H',\qquad H_0 = \begin{pmatrix} E_1 & 0 \\ 0 & E_2 \end{pmatrix},\qquad H' = \begin{pmatrix} 0 & b \\ b & 0 \end{pmatrix}.
+\]
+\begin{wen}
+  \item 用微扰论求解（精确到 $b$ 的最低阶）。
+  \item 精确求解本征态和本征值。
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}
