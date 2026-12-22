@@ -1,13 +1,24 @@
 # AGENTS.md — 物理考研真题整理与 LaTeX 重制工作流
 
-本文件记录本项目（`d:\Work\考完物理真题整理`）的目录约定、原件分类规则，以及使用 **xiaomi-ocr**（本地 MCP / Ollama）扫描真题并补全至现有 LaTeX 重制版的标准流程。
+本文件记录本项目（`d:\Work\考研物理真题整理`）的强制规范、目录约定、原件分类规则，以及将扫描 PDF 补全至现有 LaTeX 重制版的标准流程。
 
 ---
 
-## 一、目录结构
+## 一、核心强制规范
+
+> **强制要求：扫描 PDF 转为 LaTeX 时，必须使用 `xiaomi-ocr`。**
+
+1. **指定 OCR 工具**：凡是将扫描版 PDF（含图片型 PDF、手写扫描件及含公式的印刷体 PDF）转换为 LaTeX 时，**必须**通过本地 `xiaomi-ocr`（MCP 工具 `ocr_image` / `ocr_pdf` 或直接调用 `mcp_ocr_server.ocr_image`）完成识别。
+2. **禁止擅自替代**：**严禁**跳过 `xiaomi-ocr` 直接仅凭视觉目测抄写，也**严禁**改用 `pytesseract`、`pdfplumber` 或其他 OCR 工具/方案替代。
+3. **故障处理原则**：若本地 Ollama 服务未监听或 MCP 工具未挂载，按第三节第 3 步启动服务或直接用脚本调用 `mcp_ocr_server.ocr_image`；若仍失败，须立即停止并向用户报告原因，**不得**擅自降级为其他识别方式。
+4. **强制人工/视觉校对**：`xiaomi-ocr` 输出仅作为初始草稿，**必须**对照 200 dpi 原始截图逐字逐式校对后，才能写入 `chapter/YYYY.tex`。
+
+---
+
+## 二、目录结构与原件分类规则
 
 ```text
-考完物理真题整理/
+考研物理真题整理/
 ├── 原件/                      # 原始下载的 PDF / DOCX（只读保留，禁止删改）
 ├── 分类后原件/                # 按「学校 / 科目」分类复制后的原件
 │   └── <学校全称>/
@@ -27,7 +38,7 @@
 
 ---
 
-## 二、真题补全标准流程（xiaomi-ocr + LaTeX 重制）
+## 三、真题补全标准流程（`xiaomi-ocr` + LaTeX 重制）
 
 ### 第 1 步：盘点可补全年份
 1. 查看目标重制版 `chapter/` 目录下已有的 `YYYY.tex`。
@@ -48,7 +59,7 @@ for pnum, year in [(4, 1991), (5, 1992)]:  # pnum 为 1-based PDF 页码
     pix.save(os.path.join(out_dir, f"qz{year}_p1.png"))
 ```
 
-### 第 3 步：启动本地 Ollama 并调用 `xiaomi-ocr` 扫描
+### 第 3 步：启动本地 Ollama 并调用 `xiaomi-ocr` 扫描（强制）
 1. 本机 MCP 配置（`~/.gemini/antigravity/mcp_config.json`）已接入 `xiaomi-ocr`：
    - 解释器：`C:\Users\UserName\.xiaomi-ocr-venv\Scripts\python.exe`
    - 服务脚本：`D:\Program Files\Xiaomi-OCR-0\skills\xiaomi-ocr\mcp_ocr_server.py`
@@ -60,7 +71,7 @@ for pnum, year in [(4, 1991), (5, 1992)]:  # pnum 为 1-based PDF 页码
 3. 扫描模式选择：
    - **单栏排版的印刷体真题、手写扫描件、复杂公式混排页**：优先使用 `mode="page"`（避免版面切分截断行内公式或手写连笔）。
    - **规则多栏印刷文档**：可使用 `mode="region"`。
-4. 通过 `xiaomi-ocr` 的 `ocr_image` / `ocr_pdf` 工具（或在脚本中复用 `mcp_ocr_server.ocr_image`）获取初始 Markdown OCR 草稿。若当前会话未挂载 MCP 工具，按如下环境直接调用：
+4. 调用 `xiaomi-ocr` 的 `ocr_image` / `ocr_pdf` 工具获取初始 Markdown OCR 草稿。若当前会话未挂载 MCP 工具，按如下环境直接调用：
 
 ```powershell
 $env:XIAOMI_OCR_LOCAL_URL = "http://127.0.0.1:11434/v1"
@@ -80,7 +91,7 @@ print(res.get("markdown", res) if isinstance(res, dict) else res)
 ```
 
 ### 第 4 步：对照 200 dpi 截图逐题人工/视觉校对（强制）
-> **重要**：Ollama BF16 后端的公式识别可能出现上下标错位、算符 `\hat{}` 丢失、字母形近替换（如 `\varphi`/`\psi`、`[\cdot,\cdot]`/`\{\cdot,\cdot\}`、`\ket`/`\bra`、`+`/`-`）或中文漏字。**必须**将 OCR 草稿与 `原始截图/` 下的原图逐字逐式核对后，才能写入 `chapter/YYYY.tex`。
+> **重要**：Ollama BF16 后端的公式识别可能出现上下标错位、算符 `\hat{}` 丢失、字母形近替换（如 `\varphi`/`\psi`、`[\cdot,\cdot]`/`\{\cdot,\cdot\}`、`\ket`/`\bra`、`+`/`-`）或中文漏字。**必须**将 `xiaomi-ocr` 的 OCR 草稿与 `原始截图/` 下的原图逐字逐式核对后，才能写入 `chapter/YYYY.tex`。
 
 核对重点：
 - 只录**题干**，严禁混入「解：」「答案」「分析」「联立」等解答内容；原题自带的「提示：……」保留。
@@ -113,7 +124,7 @@ print(res.get("markdown", res) if isinstance(res, dict) else res)
 
 ---
 
-## 三、当前已完成进度（吉林大学示例）
+## 四、当前已完成进度（吉林大学示例）
 
 - **分类归档**：`原件/` 共 193 个文件已分类复制到 `分类后原件/`（共 189 个，跳过 4 个 MD5 完全一致的重复副本）。
 - **吉林大学普通物理**：现有 `普通物理/吉林大学普通物理2000年-2026年/`（`分类后原件/吉林大学/普通物理/` 仅含 2017 年，已覆盖，暂无新增年份）。
