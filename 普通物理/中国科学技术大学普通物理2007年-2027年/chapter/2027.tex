@@ -1,0 +1,146 @@
+% ---------------------------------------------------------------------
+%  2027 年中国科学技术大学普通物理 A（617）真题（回忆整理版）
+%  来源：用户提供的 B 站“天河物理考研”视频截图（8 张），
+%        原始截图存档于 原始截图/phys2027_p1.png -- phys2027_p8.png。
+%  识别：经 xiaomi-ocr（mode="page"）识别并逐题对照原图人工校对。
+%  说明：仅收录题干与必要几何示意图；不含视频配图中的考点标题与解答提示。
+% ---------------------------------------------------------------------
+\yearhead{2027}
+
+\begin{timu}
+
+% 原图：原始截图/phys2027_p1.png
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+质量为 $M$、半径为 $R$ 的均匀实心球，沿直径 $AB$ 开有光滑细通道。质量为 $m$ 的质点在 $AB$ 延长线上的 $P$ 点（$PA = R$）由静止释放，只受实心球的万有引力，取无穷远为势能零点。求：
+\begin{wen}
+  \item 质点距球心为 $r$ 时的势能（$r > R$、$r < R$ 都考虑）；
+  \item 质点到达球心 $O$ 时的速度 $v_0$；
+  \item 质点第一次从 $P$ 到 $A$ 的时间；
+  \item 质点第一次从 $A$ 到 $O$ 的时间。
+\end{wen}
+\begin{figbox}[scale=0.85]
+  \draw[line width=0.7pt] (0,0) circle (1.2);
+  \draw[thinl] (-1.2,0.08) -- (1.2,0.08);
+  \draw[thinl] (-1.2,-0.08) -- (1.2,-0.08);
+  \draw[dashl] (-2.6,0) -- (-1.2,0);
+  \fill (-2.4,0) circle (1.5pt) node[above=2pt,lbl] {$P$};
+  \fill (0,0) circle (1.2pt) node[below=4pt,lbl] {$O$};
+  \node[above left,lbl] at (-1.18,0.08) {$A$};
+  \node[above right,lbl] at (1.18,0.08) {$B$};
+  \node[lbl] at (0,0.75) {$M$};
+  \draw[dim] (-2.4,-0.55) -- (-1.2,-0.55) node[midway,below=1pt,smlbl] {$R$};
+  \draw[dim] (-1.2,-0.55) -- (0,-0.55) node[midway,below=1pt,smlbl] {$R$};
+\end{figbox}
+\end{minipage}\vfill
+
+% 原图：原始截图/phys2027_p2.png
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）实验室系中，两个静质量为 $m$ 的粒子在同一直线上沿相反方向以同样大小的速度运动，相对论能量均为 $E_0$，真空光速为 $c$。
+\begin{wen}
+  \item 求一个粒子相对另一粒子的速度大小；
+  \item 求 $E/E_0$，$E$ 为其中一个粒子相对另一粒子的相对论能量；
+  \item 若 $E_0 = 30\,\mathrm{GeV}$，$mc^2 = 1\,\mathrm{GeV}$，求 $E$。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+% 原图：原始截图/phys2027_p3.png
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+均质球（质量 $m$、半径 $r$）在倾角 $\alpha$ 的斜面体（质量 $M$）上由静止释放后做无滑滚动，重力加速度为 $g$。
+\begin{wen}
+  \item 斜面固定，求球心加速度大小；
+  \item 斜面体静止放在光滑水平面上，求斜面体的加速度。
+\end{wen}
+\begin{figbox}[scale=0.85]
+  \draw[ground] (-0.6,0) -- (4.6,0);
+  \foreach \x in {-0.4,0.0,...,4.4} {
+    \draw[thinl] (\x,0) -- (\x-0.18,-0.18);
+  }
+  \coordinate (O) at (0,0);
+  \coordinate (C) at (3.8,0);
+  \coordinate (T) at (0,2.2);
+  \draw[line width=0.7pt] (O) -- (C) -- (T) -- cycle;
+  \draw pic[draw,angle radius=0.65cm,"$\alpha$",angle eccentricity=1.35,font=\small] {angle = T--C--O};
+  \node[lbl] at (0.65,0.55) {$M$};
+  % Ball resting on incline: angle = atan(2.2/3.8) ≈ 30.07 deg
+  \path let \p1 = ($(T)-(C)$), \n1 = {veclen(\x1,\y1)} in
+    coordinate (P) at ($(T)!0.32!(C)$);
+  \pgfmathsetmacro{\ang}{atan2(2.2,3.8)}
+  \pgfmathsetmacro{\rad}{0.42}
+  \coordinate (Bcenter) at ($(P)+(\ang:0)+(90-\ang:\rad)$);
+  \draw[ball,fill=black!5] (Bcenter) circle (\rad);
+  \node[above=2pt,lbl] at ($(Bcenter)+(0,\rad)$) {$m,\,r$};
+\end{figbox}
+\end{minipage}\vfill
+
+% 原图：原始截图/phys2027_p4.png
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（15 分）
+\begin{wen}
+  \item 写出积分与微分形式的焦耳定律，指出公式中物理量含义；
+  \item 简述金属导体焦耳定律的微观机制。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+% 原图：原始截图/phys2027_p5.png
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+无限长圆柱内有均匀磁场，$B = kt$（$k$ 为常数），金属杆 $CD$ 长 $L$、距轴 $a$。
+\begin{wen}
+  \item 圆柱内涡旋电场分布；
+  \item 求金属杆 $CD$ 中的感应电动势及 $CD$ 两端电势差 $U_{CD}$；
+  \item 若 $C$、$D$ 间无杆，求 $C$、$D$ 的电势差 $U'_{CD}$。
+\end{wen}
+\begin{figbox}[scale=0.85]
+  \draw[line width=0.7pt] (0,0) circle (1.65);
+  \foreach \x/\y in {-0.9/0.9,0/0.9,0.9/0.9,-1.2/0.3,-0.55/0.3,0.55/0.3,1.2/0.3,-0.9/-0.3,0.9/-0.3,-0.55/-1.15,0.55/-1.15} {
+    \node[smlbl,black!65] at (\x,\y) {$\times$};
+  }
+  \fill (0,0) circle (1.2pt) node[above=2pt,smlbl] {$O$};
+  \draw[line width=1.4pt] (-1.28,-0.75) -- (1.28,-0.75);
+  \node[above=2pt,lbl] at (-1.18,-0.75) {$C$};
+  \node[above=2pt,lbl] at (1.18,-0.75) {$D$};
+  \draw[dashl] (0,0) -- (0,-0.75) node[midway,right=2pt,smlbl] {$a$};
+  \draw[dim] (-1.28,-1.02) -- (1.28,-1.02) node[midway,below=1pt,smlbl] {$L$};
+  \node[above=3pt,lbl] at (0,1.65) {$B = kt$};
+\end{figbox}
+\end{minipage}\vfill
+
+% 原图：原始截图/phys2027_p6.png
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+平板电容器（圆形极板半径 $R$）两板接电压 $U = kt$（$k$ 为常数），忽略边缘效应，求电容器内部的
+\begin{wen}
+  \item 位移电流密度；
+  \item 磁感应强度；
+  \item 能流密度；
+  \item 总电磁能量。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+% 原图：原始截图/phys2027_p7.png
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+毕克林发现氦离子 $\mathrm{He}^+$ 的一个光谱线系与氢原子的巴耳末系类似，称为毕克林系。
+\begin{wen}
+  \item 写出这一线系的光谱波长表达式，求线系限的波长（$\mathrm{nm}$）；
+  \item $\mathrm{He}^+$ 处于基态，求电离能（$\mathrm{eV}$）；
+  \item 画 $\mathrm{He}^+$ 处于基态 $n = 1$ 与激发态 $n = 2$、$n = 3$ 的能级图，用原子态符号标识能级，不考虑兰姆移位；
+  \item $\mathrm{He}^+$ 从 $n = 3$ 向低能级跃迁会有多少条谱线？说明理由。
+\end{wen}
+\end{minipage}\vfill
+
+% 原图：原始截图/phys2027_p8.png
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+某原子两个电子处于 $p$、$d$ 轨道，用 $L$-$S$ 耦合，可以形成多种原子谱项。
+\begin{wen}
+  \item 所有原子谱项，用原子态符号表示；
+  \item 实验测得某三重态谱项的三个精细结构能级（从低到高依次为 $E_1$、$E_2$、$E_3$），相邻间隔为 $E_2 - E_1 = 30\,\mathrm{cm}^{-1}$，$E_3 - E_2 = 40\,\mathrm{cm}^{-1}$，试据此推断该谱项，用原子态符号表示，说明理由；
+  \item 若该谱项可以与 ${}^3\mathrm{D}$ 谱项发生电偶极跃迁，写出所有允许跃迁的表达式；
+  \item 从 (3) 问的跃迁中选取初态与末态 $J$ 均为最大的跃迁，该谱线在均匀外磁场中会如何分裂？平行磁场方向可观测到多少条谱线？垂直磁场方向呢？
+\end{wen}
+\end{minipage}\vfill
+
+\end{timu}
