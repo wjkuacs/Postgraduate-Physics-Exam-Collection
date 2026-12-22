@@ -1,0 +1,110 @@
+% 来源：分类后原件/中国科学院大学/高等数学甲/601-高等数学甲-2001到2022-题目版.pdf（p49--51）
+% OCR 草稿：xiaomi-ocr (mode="page")，已对照原始截图逐字逐式校对
+% 原始截图：原始截图/math2007_p1.png、math2007_p2.png、math2007_p3.png
+
+\yearhead{2007}
+
+\noindent\textbf{\large 一、填空题（本题满分 30 分，每小题 6 分）}
+\begin{timu}
+
+\item $\lim\limits_{x\to 0}\dfrac{\tan x - \sin x}{\ln(1 + x^3)} = \underline{\hspace{3cm}}$。
+
+\item 设函数 $f(x, y)$ 可微，$f(0, 0) = 0,\; f'_x(0, 0) = m,\; f'_y(0, 0) = n,\; \phi(t) = f(t, f(t, t))$，则 $\phi'(0) = \underline{\hspace{3cm}}$。
+
+\item $\int \dfrac{\dd x}{1 + \sqrt[3]{x + 2}} = \underline{\hspace{3cm}}$。
+
+\item 微分方程 $x^2 y' + xy = y^2$ 满足 $y(1) = 2$ 的解为 $\underline{\hspace{3cm}}$。
+% 存疑：原卷写作“通解”。
+
+\item 设 $\Sigma$ 是曲面 $x^2 + y^2 + z^2 = a^2$ 的外侧，$\cos\alpha, \cos\beta, \cos\gamma$ 是其外法向量的方向余弦，则 $\iint_\Sigma \dfrac{x\cos\alpha + y\cos\beta + z\cos\gamma}{(x^2 + y^2 + z^2)^{\frac{1}{2}}}\,\dd S = \underline{\hspace{3cm}}$。
+
+\end{timu}
+
+\noindent\textbf{\large 二、选择题（本题满分 30 分，每小题 6 分）}
+\begin{timu}
+
+\item 设 $f(x) = \begin{cases} \frac{\sin(x-1)}{e^{x-1}}\left(\frac{1}{x} - b\right), & x \neq 1, \\ 2, & x = 1, \end{cases}$ 若 $f(x)$ 在 $x = 1$ 处连续，则（\quad）\\
+A. $a = 0, b = 1$\qquad B. $a = 1, b = -1$\qquad C. $a = -1, b = 1$\qquad D. $a = 1, b = 0$
+% 存疑：原卷分子或分母疑漏参数 a（如 \frac{\sin a(x-1)}{e^{x-1}}）。
+
+\item 设 $f(x), g(x)$ 都在 $x_0$ 处二阶可导，且 $f(x_0) = g(x_0) = 0,\; f'(x_0)\cdot g'(x_0) > 0$，则（\quad）\\
+A. $x_0$ 不是 $f(x)\cdot g(x)$ 的驻点\\
+B. $x_0$ 是 $f(x)\cdot g(x)$ 的驻点，但不是 $f(x)\cdot g(x)$ 的极值点\\
+C. $x_0$ 是 $f(x)\cdot g(x)$ 的驻点，且是它的极小值点\\
+D. $x_0$ 是 $f(x)\cdot g(x)$ 的驻点，且是它的极大值点
+% 存疑：原卷 C、D 均印作“不是 $f(x)\cdot g(x)$ 的驻点”。
+
+\item 已知连续函数 $f(x)$ 满足 $f(x) = f(2a - x)$（$a \neq 0$），$c$ 为任意常数，$\int_{-c}^c f(a - x)\,\dd x = (\quad)$\\
+A. $2\int_0^c f(2a - x)\,\dd x$\qquad B. $2\int_{-c}^c f(2a - x)\,\dd x$\qquad C. $0$\qquad D. $2\int_0^c f(a - x)\,\dd x$
+
+\item 点 $P_1(-2, 3, 1)$ 关于直线 $L : x = y = z$ 的对称点 $P_2$ 的坐标是（\quad）\\
+A. $\left(-\frac{2}{3}, 1, \frac{1}{3}\right)$\qquad
+B. $\left(\frac{2}{3}, -1, -\frac{1}{3}\right)$\qquad
+C. $\left(-\frac{10}{3}, \frac{5}{3}, -\frac{1}{3}\right)$\qquad
+D. $\left(\frac{10}{3}, -\frac{5}{3}, \frac{1}{3}\right)$
+
+\item 设 $f(x)$ 在区间 $[-\pi, \pi]$ 上连续，且满足 $f(x + \pi) = -f(x)$，则 $f(x)$ 的傅里叶系数 $a_{2n}$（$n = 1, 2 \cdots$）等于（\quad）\\
+A. $0$\qquad B. $\pi$\qquad C. $\dfrac{1}{\pi}$\qquad D. $\dfrac{4}{\pi}$
+
+\end{timu}
+
+\newpage
+\noindent\textbf{\large 三、解答与证明题}
+\begin{timu}[start=3]
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（本题满分 10 分）已知 $f(x)$ 在 $(-\infty, +\infty)$ 内有二阶连续导数，且 $f(0) = 0$，又
+\[
+  \varphi(x) = \begin{cases} f'(0), & x = 0, \\ \dfrac{e^x}{x}f(x), & x \neq 0, \end{cases}
+\]
+求 $\varphi'(x)$。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（本题满分 10 分）求满足 $x = \int_0^x f(t)\,\dd t + \int_0^x tf(t - x)\,\dd t$ 的可微函数 $f(x)$。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（本题满分 10 分）若 $u = f(zyx),\; f(0) = 0,\; f'(1) = 1$，且 $\dfrac{\partial^3 u}{\partial x\,\partial y\,\partial z} = x^2 y^2 z^2 f'''(xyz)$，求函数 $u$。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（本题满分 10 分）设 $L$ 是分段光滑的简单闭曲线，且点 $(2, 0), (-2, 0)$ 均在闭曲线 $L$ 所围成区域的内部，计算曲线积分
+\[
+  I = \oint_L \left[\frac{y}{(2 - x)^2 + y^2} + \frac{y}{(2 + x)^2 + y^2}\right]\dd x + \left[\frac{2 - x}{(2 - x)^2 + y^2} + \frac{2 + x}{(2 + x)^2 + y^2}\right]\dd y,
+\]
+其中 $L$ 取正向。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（本题满分 10 分）求方程 $4x^2 y''' - 4x^3 y'' + 4x^2 y' = 1$ 的形如 $y = ax^{-1}$ 的特解，进而求该方程的通解。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（本题满分 10 分）在曲线 $\dfrac{x^2}{4} + y^2 = 1$ 上找到一个位于第一象限的点，使得该曲线在该点处的切线与该曲线以及 $x$ 轴和 $y$ 轴所围成的图形面积最小，并求此最小面积。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（本题满分 10 分）当 $0 < K = \sqrt{a^2 + b^2} < r < R$，$D : r^2 \leqslant x^2 + y^2 \leqslant R^2$，证明
+\[
+  \frac{\pi(R^2 - r^2)}{R + K} \leqslant \iint_D \frac{\dd\sigma}{\sqrt{(x - a)^2 + (y - b)^2}} \leqslant \frac{\pi(R^2 - r^2)}{r - K}.
+\]
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（本题满分 10 分）设函数 $f(x)$ 在区间 $[0, 1]$ 上可导，且 $f(0) = 0,\; f(1) = 1$，证明在区间 $[0, 1]$ 上存在两点 $x_1, x_2$，使得 $\dfrac{1}{f'(x_1)} + \dfrac{1}{f'(x_2)} = 2$。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（本题满分 10 分）设级数 $\sum\limits_{n=1}^{\infty} u_n$ 的各项 $u_n > 0,\; n = 1, 2, \cdots$，$\{v_n\}$ 为一正实数数列，记 $a_n = \dfrac{u_n v_n}{u_{n+1}} - v_{n+1}$，证明：如果 $\lim\limits_{n\to\infty} a_n = a$，且 $a$ 为有限正数或者正无穷，则 $\sum\limits_{n=1}^{\infty} u_n$ 收敛。
+\end{minipage}\vfill
+
+\end{timu}

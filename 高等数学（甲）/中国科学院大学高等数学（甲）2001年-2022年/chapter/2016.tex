@@ -1,0 +1,119 @@
+% 来源：分类后原件/中国科学院大学/高等数学甲/601-高等数学甲-2001到2022-题目版.pdf（p22--24）
+% 原始截图：原始截图/math2016_p1.png、math2016_p2.png、math2016_p3.png
+
+\yearhead{2016}
+
+\noindent\textbf{\large 一、选择题（本题满分 50 分，每小题 5 分）}
+\begin{timu}
+
+\item 对于函数 $f(x)$，当 $x$ 是有理数时，$f(x) = \sin\pi x$；当 $x$ 为无理数时，$f(x) = 0$，则正确的结论是（\quad）\\
+A. $f(x)$ 在 $(-\infty, +\infty)$ 内无界\qquad\qquad\qquad B. $f(x)$ 处处不连续\\
+C. $f(x)$ 在 $(-\infty, +\infty)$ 上处处连续\qquad\qquad\quad D. $f(x)$ 在整数点上连续
+
+\item 设 $f'(\sin^2 x) = \cos^2 x$，则 $f(x)$ 等于（\quad）\\
+A. $x - \dfrac{1}{2}x^2$\qquad B. $x + \dfrac{1}{2}x^2$\qquad C. $x - \dfrac{1}{2}x^2 - C$\qquad D. $\dfrac{1}{2}x^2 - x + C$
+
+\item 设 $y_1$ 和 $y_2$ 均为微分方程 $y'' + 2y' + y = 2xe^{-x}$ 的特解，则如下论断不正确的为（\quad）\\
+A. $\frac{1}{2}y_1 + \frac{1}{2}y_2$ 可能形如 $(c_1 x^3 + c_2 x^2)e^{-x}$，其中 $c_1, c_2$ 为常数\\
+B. $\frac{1}{2}y_1 - \frac{1}{2}y_2$ 可能形如 $(c_3 x + c_4)e^{-x}$，其中 $c_3, c_4$ 为常数\\
+C. $2y_1 + y_2$ 可能形如 $(c_5 x^3 + c_6 x^2)e^{-x}$，其中 $c_5, c_6$ 为常数\\
+D. $2y_1 - y_2$ 可能形如 $(c_7 x + c_8)e^{-x}$，其中 $c_7, c_8$ 为常数
+% 存疑：原卷 D 项第二个常数为 c_4（应为 c_8）。
+
+\item $\int_0^\pi \dfrac{x\sin x}{1 + \cos^2 x}\,\dd x = (\quad)$\\
+A. $\dfrac{\pi}{2}$\qquad B. $\dfrac{\pi}{4}$\qquad C. $\dfrac{\pi^2}{4}$\qquad D. $\dfrac{\pi^2}{6}$
+
+\item 已知实向量 $a, b$ 满足 $(a + b) \perp (a - b),\; |a + b| = 1,\; |a| = 1$，则 $|a \times b| = (\quad)$\\
+A. $\dfrac{\sqrt{3}}{2}$\qquad B. $1$\qquad C. $\dfrac{\sqrt{2}}{2}$\qquad D. $\dfrac{1}{6}$
+
+\item 设 $f(x)$ 为连续函数，$F(t) = \int_1^t \dd y \int_y^t f(x)\,\dd x$，则 $F'(2) = (\quad)$\\
+A. $2f(0)$\qquad B. $f(2)$\qquad C. $-f(2)$\qquad D. $0$
+
+\item 正项级数 $\sum\limits_{n=1}^{+\infty} a_n$ 收敛是级数 $\sum\limits_{n=1}^{+\infty} a_n^2$ 收敛的（\quad）\\
+A. 充要条件\qquad B. 充分条件，但非必要条件\qquad C. 必要条件，但非充分条件\qquad D. 既非充分条件，也非必要条件
+
+\item $\lim\limits_{x\to 0,\, y\to 0}\dfrac{x^2 y}{\sqrt[3]{x^8 + y^{12}}} = (\quad)$\\
+A. $0$\qquad B. $\dfrac{1}{\sqrt[3]{3}}$\qquad C. $\dfrac{1}{\sqrt[3]{2}}$\qquad D. 不存在
+
+\item 求 $\lim\limits_{x\to 0}\left(\dfrac{\sin x}{x}\right)^{\frac{1}{x^2}} = (\quad)$\\
+A. $e^{\frac{1}{6}}$\qquad B. $e^{-\frac{1}{6}}$\qquad C. $e^{\frac{1}{2}}$\qquad D. $e^{-\frac{1}{2}}$
+
+\item 若直线 $\begin{cases} x - y + z - 1 = 0, \\ 2x + y = 0 \end{cases}$ 与平面 $x + ky - z - 5 = 0$ 平行，则 $k$ 的取值为（\quad）\\
+A. $-1$\qquad B. $0$\qquad C. $2$\qquad D. $1$
+
+\end{timu}
+
+\newpage
+\noindent\textbf{\large 二、解答与证明题}
+\begin{timu}[start=2]
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（本题满分 10 分）若 $\lim\limits_{n\to\infty} x_n = a,\; \lim\limits_{n\to\infty} y_n = b$，计算下列极限
+\[
+  \lim_{n\to\infty}\frac{x_1 y_n + x_2 y_{n-1} + \cdots + x_n y_1}{n}
+\]
+并写出具体过程。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（本题满分 10 分）求满足下列初始值的常微分方程 $y = y(x)$：
+\[
+  \begin{cases} y'' = y'(2y + 2), \\ y(0) = -1, \\ y'(0) = 1 \end{cases}
+\]
+的解。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（本题满分 10 分）一空间物体由球面 $(x - 1)^2 + y^2 + z^2 = 1$ 的内侧和锥面 $x = \sqrt{y^2 + z^2}$ 朝向 $x$ 轴正向的一侧所界定，其在点 $(x, y, z)$ 的密度为 $\rho(x, y, z) = 1 - (y^2 + z^2)$，试求该物体的质量。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（本题满分 10 分）将函数 $f(x) = (\pi - |x|)^2$（$-\pi \leqslant x \leqslant \pi$）展开成傅里叶级数，并求 $\sum\limits_{n=1}^{+\infty}\dfrac{1}{n^2}$ 的和。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（本题满分 10 分）设函数 $f(x) = \int_0^x g(t)\,\dd t$，求 $\int_0^1 e^{-x^2} f(x)\,\dd x$ 的值，其中 $g(t) = 5t^4 + 3t^2 + 1$。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（本题满分 10 分）设在上半平面 $D = \{(x, y) \mid y > 0\}$ 内，函数 $f(x, y)$ 具有连续偏导数，且对任意的 $t > 0$ 都有 $f(tx, ty) = t^{-2} f(x, y)$。证明：对 $D$ 内的任意分段光滑的有向简单闭曲线 $L$，都有
+\[
+  \oint_L yf(x, y)\,\dd x - xf(x, y)\,\dd y = 0.
+\]
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（本题满分 10 分）计算曲面积分
+\[
+  I = \iint_\Sigma xz\,\dd y\,\dd z + 2yz\,\dd z\,\dd x + 3xy\,\dd x\,\dd y,
+\]
+其中，$\Sigma$ 为曲面 $z = 1 - x^2 - \dfrac{1}{4}y^2$（$0 \leqslant z \leqslant 1$）的上侧。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（本题满分 10 分）函数 $f(x)$ 在 $(0, \infty)$ 上可导，且 $\lim\limits_{x\to\infty} f'(x) = 0$，证明：
+\[
+  \lim_{x\to\infty}\frac{f(x)}{x} = 0.
+\]
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（本题满分 10 分）已知函数 $f(x)$ 在 $(-\infty, +\infty)$ 上连续，且 $F(x) = \dfrac{1}{2\delta}\int_{-\delta}^{\delta} f(x + t)\,\dd t$，其中 $\delta > 0$。证明：$F'(x)$ 存在且连续，其中 $x \in (-\infty, +\infty)$。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+（本题满分 10 分）设函数 $f(x)$ 在 $[a, b]$ 上二阶可导，$f'(a) = f'(b) = 0$。证明：存在一点 $\xi \in (a, b)$，使得
+\[
+  |f''(\xi)| \geqslant \frac{4}{(b - a)^2}|f(b) - f(a)|.
+\]
+\end{minipage}\vfill
+
+\end{timu}

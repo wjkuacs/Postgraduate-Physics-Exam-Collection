@@ -1,0 +1,127 @@
+% 来源：分类后原件/中国科学院大学/高等数学甲/601-高等数学甲-2001到2022-题目版.pdf（p4--6）
+% 原始截图：原始截图/math2022_p1.png、math2022_p2.png、math2022_p3.png
+
+\yearhead{2022}
+
+\noindent\textbf{\large 一、选择题}
+\begin{timu}
+
+\item $f(x) = \arcsin\!\left(\dfrac{4}{\pi}x - 1\right)$，求 $f[f(x)]$ 的定义域（\quad）\\
+A. $\left[\dfrac{\pi}{4}, \dfrac{\pi}{2}\right]$\qquad
+B. $\left[\dfrac{\pi}{4}, \dfrac{\pi}{2}\right]$\qquad
+C. $\left[\dfrac{\pi}{8}, \dfrac{\pi}{4}\right]$\qquad
+D. $\left[0, \dfrac{\pi}{2}\right]$
+% 存疑：原卷 A 与 B 选项完全相同。
+
+\item 求极限 $\lim\limits_{x\to 0}\tan^2 x\left(\dfrac{1}{\sin x} + \dfrac{1}{x^2}\right) = (\quad)$\\
+A. $0$\qquad B. $1$\qquad C. $2$\qquad D. 不存在
+
+\item 若函数 $g(x)$ 二阶可导，且满足 $g(0) = g'(0) = 0$，$f(x) = \begin{cases} \frac{g(x)}{x}, & x \neq 0, \\ 0, & x = 0, \end{cases}$ 讨论 $f(x)$ 和 $f'(x)$ 在 $x = 0$ 处的连续性（\quad）\\
+A. $f(x)$ 连续，$f'(x)$ 连续\qquad\qquad
+B. $f(x)$ 连续，$f'(x)$ 不连续，$f'(0)$ 存在\\
+C. $f(x)$ 连续，$f'(0)$ 不存在\qquad\qquad
+D. $f(x)$ 不连续
+
+\item $f(x) = \lim\limits_{n\to+\infty}\dfrac{e^x + x^{2n}}{2 - x^{2n}}$，则 $f(x)$ 的间断点为（\quad）\\
+A. $-1$\qquad B. $1$\qquad C. $\pm 1$\qquad D. 无间断点
+
+\item 直线：$\dfrac{x - 1}{2} = \dfrac{y - 2}{-2} = \dfrac{z - 3}{-1}$ 和直线 $\begin{cases} x + 2y - 3 = 0, \\ 3y + z + 2 = 0 \end{cases}$ 间夹角的余弦值 $\cos\theta$ 为（\quad）\\
+A. $\dfrac{1}{\sqrt{8}}$\qquad B. $\dfrac{1}{\sqrt{10}}$\qquad C. $\dfrac{1}{\sqrt{12}}$\qquad D. $\dfrac{1}{\sqrt{14}}$
+
+\item 正项级数 $\sum\limits_{n=1}^{+\infty} a_n$ 收敛，则下列级数：\textcircled{\scriptsize 1} $\sum\limits_{n=1}^{+\infty}(-1)^n a_n$，\textcircled{\scriptsize 2} $\sum\limits_{n=1}^{+\infty}(a_n)^2$，\textcircled{\scriptsize 3} $\sum\limits_{n=1}^{+\infty}\sin(a_n)$，\textcircled{\scriptsize 4} $\sum\limits_{n=1}^{+\infty}\ln(1 + a_n)$ 中一定收敛的级数个数为（\quad）\\
+A. $1$\qquad B. $2$\qquad C. $3$\qquad D. $4$
+
+\item 判断曲线：$y = x\sin\dfrac{1}{x}$ 的渐近线（\quad）\\
+A. 只有垂直渐近线\qquad\qquad B. 只有水平渐近线\\
+C. 有垂直渐近线和水平渐近线\qquad D. 只有斜渐近线
+
+\item 函数 $f(x, y) = \dfrac{x^2 y^2}{x^2 y^2 + (x - y)^2}$，则 $f(x, y)$ 在点 $(0, 0)$ 处（\quad）\\
+A. 累次极限都存在，重极限存在\qquad\qquad B. 累次极限都存在，重极限不存在\\
+C. 累次极限存在其中一个，重极限不存在\qquad D. 至少一个累次极限不存在
+
+\item 函数 $z(x, y)$ 满足 $\dfrac{x}{z} = \ln\dfrac{z}{y}$，则 $\dd z = (\quad)$\\
+A. $\dfrac{z(z\,\dd x + y\,\dd y)}{z(x+y)}$\qquad
+B. $\dfrac{z(y\,\dd x + z\,\dd y)}{y(x+z)}$\qquad
+C. $\dfrac{z(z\,\dd x + x\,\dd y)}{y(x+z)}$\qquad
+D. $\dfrac{z(x\,\dd x + y\,\dd y)}{z(x+y)}$
+
+\item 下列广义积分收敛的是（\quad）\\
+A. $\int_0^{+\infty}\dfrac{1}{x\left(e^{x/2} - 1\right)}\,\dd x$\qquad\qquad
+B. $\int_0^1 (\ln x)^{100}\,\dd x$\\
+C. $\int_2^{+\infty}\dfrac{1}{x\ln x}\,\dd x$\qquad\qquad\qquad
+D. $\int_0^{+\infty}\dfrac{1}{1 + x + \sin x}\,\dd x$
+
+\end{timu}
+
+\newpage
+\noindent\textbf{\large 二、解答与证明题}
+\begin{timu}[start=2]
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+$u(x) = \begin{cases} 1, & x > 0, \\ 0, & x \leqslant 0, \end{cases}$ 求极限 $\lim\limits_{x\to 0}\left[\dfrac{1 + e^{\frac{1}{x}}}{1 - e^{\frac{2}{x}}} + u(x)\right]$。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+函数 $y(x)$ 满足微分方程 $y'' = e^{2y} + e^y$，且 $y(0) = 0$，$y'(0) = 2$，求 $y(x)$。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+设函数 $y(x)$ 满足参数方程 $\begin{cases} x = 1 + t^2, \\ y = \cos t, \end{cases}$ 求下列极限：
+\begin{wen}
+  \item $\dfrac{\dd y}{\dd x}$ 和 $\dfrac{\dd^2 y}{\dd x^2}$；
+  \item $\lim\limits_{x\to 1^+}\dfrac{\dd y}{\dd x}$ 和 $\lim\limits_{x\to 1^+}\dfrac{\dd^2 y}{\dd x^2}$。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+证明：$u(x, y) = f(x)g(y)$ 成立的充分必要条件是 $u\dfrac{\partial^2 u}{\partial x\,\partial y} = \dfrac{\partial u}{\partial x}\dfrac{\partial u}{\partial y}$。
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+计算半圆 $(x - 1)^2 + y^2 = 1$，$y > 0$，绕 $y$ 轴旋转所得到的旋转体的体积。
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+曲线 $C : \dfrac{x^2}{4} + \dfrac{y^2}{9} = 1$，计算积分
+\[
+  I = \oint_C e^{xy}\bigl\{[y\sin(xy) + \cos(x + y)]\,\dd x + [x\sin(xy) + \cos(x + y)]\,\dd y\bigr\}.
+\]
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+\begin{wen}
+  \item 在 $[-\pi, \pi]$ 上把函数 $f(x) = x$ 展开为傅里叶级数；
+  \item 证明：$\displaystyle\sum_{n=0}^{+\infty}\frac{(-1)^n}{2n + 1} = \frac{\pi}{4}$。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+若 $f(x)$ 和 $g(x)$ 在 $[a, b]$ 上满足二阶可导，并且有 $g''(x) \neq 0$，$f(a) = f(b) = g(a) = g(b) = 0$，试证明：
+\begin{wen}
+  \item $\forall x \in (a, b),\; g(x) \neq 0$；
+  \item $\exists \xi \in (a, b),\; \dfrac{f(\xi)}{g(\xi)} = \dfrac{f''(\xi)}{g''(\xi)}$。
+\end{wen}
+\end{minipage}\vfill
+
+\newpage
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+设 $I_n = \displaystyle\int_0^1 \frac{x^n}{1 + x}\,\dd x$，证明：
+\begin{wen}
+  \item $I_{n+1} = -I_n + \dfrac{1}{n + 1}$；
+  \item $\lim\limits_{n\to+\infty} I_n = 0$；
+  \item 用 (1) 和 (2) 的结论证明 $\displaystyle\sum_{n=1}^{+\infty}\frac{(-1)^{n-1}}{n} = \ln 2$。
+\end{wen}
+\end{minipage}\vfill
+
+\item \begin{minipage}[t][0.43\textheight][t]{\linewidth}
+函数 $f(x, y, z) = x^2 + y^2 + z^2$，求其在满足条件 $ax + by + cz = 1$ 下的最小值。
+\end{minipage}\vfill
+
+\end{timu}
